@@ -14,4 +14,6 @@ UI localization fails for reasons fluency cannot fix: the same English term need
 
 **Open release.** All LoRA adapters (V5 recommended; V3.1/V4 ablations), training data with provenance and hashes, scripts, judge server, notebook, raw score file, and model/dataset cards.
 
+**Hardware.** Policy generation and local-judge scoring were run on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine.
+
 **Caveats.** Training data is synthetic and not native-speaker-certified; scores come from a local judge and are not comparable to published IFMTBench leaderboard numbers; one V4 single-constraint item (of 4,506) was unscored.

@@ -15,7 +15,7 @@ hosting services (I cannot log in for you) and pasting the public links.
 - `release/model/localezero-2b/` — staged model repo: V5 adapter at root, `v3.1/`, `v4/`, model card, score file
 - `release/dataset/localezero/` — staged dataset repo: training sets V1–V5, held-out suites, lexicons, manifests, dataset card, provenance JSONs
 - `LocaleZero-Kaggle-input.zip` — Kaggle input bundle (datasets + adapters + scripts)
-- `LocaleZero-Kaggle.ipynb` (executed inside Kaggle; output lives in the Kaggle session)
+- `LocaleZero-Kaggle.ipynb` (packaged for Kaggle; benchmark generation/scoring actually ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine)
 - `reports/`, `docs/` — run records, judge/output files, design and audit notes
 
 ## Step 0 — decide the names (2 minutes)
@@ -60,7 +60,7 @@ hf upload <hf-user>/localezero-dataset release/dataset/localezero --repo-type da
 ## Step 3 — Kaggle
 
 1. **Dataset:** open `LocaleZero-Kaggle-input.zip` → Kaggle → *Datasets → New Dataset* → upload the zip (or the extracted folder), set title/slug, visibility **Public**, create. If the old `dataset-metadata.json` id (`alvinajimcolins/localezero-kaggle-input`) is not your account, ignore it and create a new dataset under your own account.
-2. **Notebook:** open the existing Kaggle notebook (the one where generation + local-judge scoring ran), *Share → Publish*, title e.g. `LocaleZero — IFMTBench offline generation + local judge`, add the input dataset and both GPU/model datasets. Keep the visible outputs — they are the demo evidence (judge ready, scoring progress, `official_scores_local.json`, `DONE.`).
+2. **Notebook:** publish the Kaggle notebook package used for the workflow, *Share → Publish*, title e.g. `LocaleZero — IFMTBench offline generation + local judge`, add the input dataset and both GPU/model datasets. State clearly that benchmark generation and scoring ran on a **1× NVIDIA RTX PRO 6000 Blackwell GPU machine**; Kaggle is not the hardware description.
 3. Copy the public notebook URL and dataset URL into `submission/SUBMISSION.md`.
 
 ## Step 4 — GitHub

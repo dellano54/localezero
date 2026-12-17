@@ -43,7 +43,7 @@ Upload-ready staging lives in `release/model/localezero-2b` (V5 at root, `v3.1/`
 | `scripts/run_bench_gpu.py` | Offline GPU generation for base / V3.1 / V4 / V5 across local, fresh, external, pilot and full splits |
 | `scripts/judge_server.py`, `scripts/judge_and_score.py` | Local OpenAI-compatible judge server + one-shot background start, health wait, md5 check, official scoring, `official_scores_local.json` |
 | `scripts/score_official.py`, `scripts/upload_adaption.py`, `scripts/fetch_adaption.py` | Official-evaluator API wrapper and Adaption dataset helpers |
-| `scripts/build_kaggle_bundle.py`, `build_kaggle_notebook.py`, `LocaleZero-Kaggle.ipynb` | Kaggle offline flow. Note: the checked-in notebook still has the earlier online API-judge Part 3; the local-judge flow actually used is `scripts/judge_server.py` + `scripts/judge_and_score.py` |
+| `scripts/build_kaggle_bundle.py`, `build_kaggle_notebook.py`, `LocaleZero-Kaggle.ipynb` | Kaggle input/notebook packaging. Generation and scoring ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine. The checked-in notebook still has the earlier online API-judge Part 3; the local-judge flow actually used is `scripts/judge_server.py` + `scripts/judge_and_score.py` |
 | `LocaleZero-V5.zip`, `LocaleZero-V4.zip`, `LocaleZero-V3.1.zip`, `LocaleZero-V2.zip`, `LocaleZero-V3.zip` | LoRA adapter archives (PEFT) |
 | `reports/`, `docs/` | Per-version run records, score CSVs, design/audit notes, older README checkpoint (`docs/checkpoint-2026-12-12.md`) |
 | `submission/`, `release/` | Write-up, cards, score file, and upload-ready staging |
@@ -55,7 +55,7 @@ from peft import PeftModel
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 base_id = "Qwen/Qwen3.5-2B"
-adapter = "<hf-user>/localezero-2b"          # V5 at repo root; V3.1 at v3.1/; V4 at v4/
+adapter = "dme5245/localezero-2b"          # V5 at repo root; V3.1 at v3.1/; V4 at v4/
 tok = AutoTokenizer.from_pretrained(base_id, padding_side="left")
 model = AutoModelForImageTextToText.from_pretrained(base_id, dtype="bfloat16", device_map="auto").eval()
 model = PeftModel.from_pretrained(model, adapter)
@@ -72,7 +72,7 @@ out = model.generate(**inputs, do_sample=False, max_new_tokens=256)
 print(tok.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True))
 ```
 
-## Reproduce scoring (Kaggle offline GPU session)
+## Reproduce scoring (1× RTX PRO 6000 Blackwell GPU machine)
 
 ```bash
 # after Part 1 cache + Part 2 generation exist under /kaggle/working/localezero

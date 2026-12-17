@@ -7,16 +7,15 @@
 
 ## Links
 
-> Fill the `TBD` cells after publishing; see [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md).
 > Staged, upload-ready copies live in `release/`.
 
 | Artifact | Link | Status |
 |---|---|---|
 | Model (HF, LoRA adapters V5 + V3.1 + V4) | [`dme5245/localezero-2b`](https://huggingface.co/dme5245/localezero-2b) | staged in `release/model/localezero-2b` |
 | Dataset (HF, training data + provenance) | [`dme5245/localezero-dataset`](https://huggingface.co/datasets/dme5245/localezero-dataset) | staged in `release/dataset/localezero` |
-| Kaggle notebook (offline GPU generation + local judge) | `TBD` | notebook run in Kaggle session |
+| Kaggle notebook (reproducible input/notebook packaging) | `TBD` | benchmark generation/scoring ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine |
 | Kaggle dataset (input bundle) | [`machinet5/localezero-kaggle-input`](https://www.kaggle.com/datasets/machinet5/localezero-kaggle-input) | `LocaleZero-Kaggle-input.zip` built |
-| GitHub repo | [`dellano54/localezero`](https://github.com/dellano54/localezero) | local git repo, no commit yet |
+| GitHub repo | [`dellano54/localezero`](https://github.com/dellano54/localezero) | public, commit `c844851` |
 | Score file (official evaluator, local judge) | [`submission/official_scores_local.json`](official_scores_local.json) | ready |
 
 ---
@@ -122,8 +121,8 @@ V5 composition: Hindi 3,513 · Spanish 3,414 · other targets 1,217. SHA-256: `f
 
 - **Framework:** Adaption AutoScientist (instruction LoRA) on `Qwen/Qwen3.5-2B`; adapters are standard PEFT `adapter_config.json` + `adapter_model.safetensors`.
 - **Cost:** every training run was recorded at **0 credits** using the first-month AutoScientist voucher. Invent data generation is metered separately (pilot quote 10 credits; broad dataset estimate ~150 credits) — check the Adaption usage dashboard for the billed total.
-- **Generation benchmarks:** `scripts/run_bench_gpu.py` (in the Kaggle notebook, offline GPU): loads the 2B base once, hot-swaps adapters with verified LoRA hooks, greedy decoding (`do_sample=False`), `enable_thinking=False`, `padding_side='left'`; caps: local/fresh 96 tokens, external 768, pilot/full 4,096; batch 8 for quick suite, 16 for full splits; resumable per-prompt output files.
-- **Scoring:** Tencent `run_eval.py` unmodified, called from `scripts/judge_and_score.py` inside the Kaggle GPU session against the local judge server on `127.0.0.1:8877` (§7.1).
+- **Generation benchmarks:** `scripts/run_bench_gpu.py` on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine: loads the 2B base once, hot-swaps adapters with verified LoRA hooks, greedy decoding (`do_sample=False`), `enable_thinking=False`, `padding_side='left'`; caps: local/fresh 96 tokens, external 768, pilot/full 4,096; batch 8 for quick suite, 16 for full splits; resumable per-prompt output files.
+- **Scoring:** Tencent `run_eval.py` unmodified, called from `scripts/judge_and_score.py` on the same 1× RTX PRO 6000 Blackwell machine against the local judge server on `127.0.0.1:8877` (§7.1). Kaggle is used for input/notebook packaging and artifact transfer, not as the hardware description.
 
 ---
 
@@ -134,7 +133,7 @@ V5 composition: Hindi 3,513 · Spanish 3,414 · other targets 1,217. SHA-256: `f
 - **Policy runtime:** `Qwen/Qwen3.5-2B` (bf16) + LoRA adapters, swapped via forward hooks (`scripts/run_bench_gpu.py`); chat template with `enable_thinking=False`.
 - **Official evaluator:** IFMTBench `data/test_single_constraint.jsonl` (4,506 rows), `data/test_multi_constraint.jsonl` (2,838 rows), plus the 84-prompt pilot (12 unique origins per class × 7 classes, seed 20261214, from `test_single_constraint.jsonl`). Responses are matched to inputs by `md5`; because generated rows use `md5 = sha256(input)`, the driver writes `runs/kaggle/inputs_hashed_single.jsonl` / `inputs_hashed_multi.jsonl` and asserts input/response md5 sets are equal before each scoring job.
 - **Judge:** a **local Qwen3.5-35B-A3B** (bf16, ~71.9 GB, `local_files_only`) exposed through `scripts/judge_server.py`, a dependency-free OpenAI-compatible HTTP server (`/v1/chat/completions`). The official evaluator sees `LLM_API_BASE=http://127.0.0.1:8877/v1`, `LLM_MODEL_NAME=Qwen3.5-35B-A3B`, `LLM_TEMPERATURE=0.0`, `LLM_MAX_TOKENS=256`, 16 workers, 3 retries. Judge decoding: greedy, `enable_thinking=False`, max 256 new tokens, batched 16, prompt-key cache, OOM batch split.
-- **Why local:** the GPU session continued directly after generation without internet. The server writes to `runs/kaggle/judge_server.log`; model loading took several minutes.
+- **Why local:** the RTX PRO 6000 Blackwell machine continued directly after generation without internet. The server writes to `runs/kaggle/judge_server.log`; model loading took several minutes.
 - **Not the leaderboard judge.** The published IFMTBench leaderboard uses a different judge/harness. These numbers are **internal, self-reported scores under a disclosed local judge** and must not be presented as leaderboard results or compared to published IFMTBench percentages.
 
 ### 7.2 Official IFMTBench — primary results (local Qwen3.5-35B-A3B judge)
@@ -246,11 +245,11 @@ python scripts/build_v5.py
 ```
 Hashes to verify: `data/manifest.json`, `data/manifest-v2.json`, `data/manifest-v3.json`, `data/v5-report.json`.
 
-### 9.3 Reproducing generation and scoring (Kaggle offline GPU flow)
+### 9.3 Reproducing generation and scoring (1× RTX PRO 6000 Blackwell machine)
 
 1. **Part 1 (online, cache):** extract `LocaleZero-Kaggle-input.zip` to `/kaggle/working/localezero`; download wheels (transformers + HF stack), `Qwen/Qwen3.5-2B`, and IFMTBench evaluator + splits into `cache/`; verify `cache_manifest.json`.
 2. **Part 2 (offline GPU):** install from wheelhouse (`--no-index`), set `HF_HUB_OFFLINE=1`, `TRANSFORMERS_OFFLINE=1`; run quick suite (`local fresh external pilot`) and then `full` (single + multi) via `scripts/run_bench_gpu.py` for `base`, `V3.1`, `V4`, `V5`. Outputs: `runs/kaggle/generation/<label>/{pilot,single,multi}.jsonl`.
-3. **Part 3 (local judge, no internet):** write `scripts/judge_server.py` and `scripts/judge_and_score.py` into `localezero/scripts/`, run `python /kaggle/working/localezero/scripts/judge_and_score.py`. It hashes `test_single_constraint.jsonl` / `test_multi_constraint.jsonl` into `runs/kaggle/inputs_hashed_{single,multi}.jsonl`, starts the judge in the background (`runs/kaggle/judge_server.log`), waits up to 30 min for `/health`, asserts md5 coverage, runs official `run_eval.py` per label/split, and writes `runs/kaggle/official_scores_local.json`.
+3. **Part 3 (local judge, no internet):** on the 1× RTX PRO 6000 Blackwell machine, write `scripts/judge_server.py` and `scripts/judge_and_score.py` into `localezero/scripts/`, run `python /kaggle/working/localezero/scripts/judge_and_score.py`. It hashes `test_single_constraint.jsonl` / `test_multi_constraint.jsonl` into `runs/kaggle/inputs_hashed_{single,multi}.jsonl`, starts the judge in the background (`runs/kaggle/judge_server.log`), waits up to 30 min for `/health`, asserts md5 coverage, runs official `run_eval.py` per label/split, and writes `runs/kaggle/official_scores_local.json`.
 
 Note: the checked-in `LocaleZero-Kaggle.ipynb` still carries the earlier **online API-judge** Part 3 variant (`scripts/score_official.py` with Adaption's endpoint); the local-judge flow actually used for this submission is `scripts/judge_server.py` + `scripts/judge_and_score.py`. The Kaggle output archive remains the authoritative record of the executed cells.
 
@@ -261,7 +260,7 @@ from peft import PeftModel
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 base_id = "Qwen/Qwen3.5-2B"
-adapter = "<hf-user>/localezero-2b"          # V5 at repo root; V3.1 at v3.1/, V4 at v4/
+adapter = "dme5245/localezero-2b"          # V5 at repo root; V3.1 at v3.1/, V4 at v4/
 tok = AutoTokenizer.from_pretrained(base_id, padding_side="left")
 model = AutoModelForImageTextToText.from_pretrained(base_id, dtype="bfloat16", device_map="auto").eval()
 model = PeftModel.from_pretrained(model, adapter)

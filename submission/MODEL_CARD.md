@@ -114,7 +114,7 @@ from peft import PeftModel
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 base_id = "Qwen/Qwen3.5-2B"
-adapter = "REPLACE_WITH_HF_REPO_ID"      # V5 at repo root; V3.1 at v3.1/; V4 at v4/
+adapter = "dme5245/localezero-2b"      # V5 at repo root; V3.1 at v3.1/; V4 at v4/
 tok = AutoTokenizer.from_pretrained(base_id, padding_side="left")
 model = AutoModelForImageTextToText.from_pretrained(base_id, dtype="bfloat16", device_map="auto").eval()
 model = PeftModel.from_pretrained(model, adapter)
@@ -131,7 +131,7 @@ out = model.generate(**inputs, do_sample=False, max_new_tokens=256)
 print(tok.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True))
 ```
 
-The adapters were trained with `enable_thinking=False`, greedy decoding and left padding. The official scoring run used transformers 5.x with torch CUDA on a Blackwell GPU; PEFT 0.15.1 exported the adapters.
+The adapters were trained with `enable_thinking=False`, greedy decoding and left padding. Policy generation and official scoring were run on a **1× NVIDIA RTX PRO 6000 Blackwell GPU machine** using Transformers 5.x with PyTorch CUDA; PEFT 0.15.1 exported the adapters. Kaggle is used for notebook/input packaging and result transfer, not as the benchmark hardware.
 
 ## Files, environment and citation
 
