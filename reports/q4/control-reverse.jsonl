@@ -1,0 +1,96 @@
+{"id": "Spanish-plot-10-0", "output": "Marca la opción <strong>Parcela de terreno</strong> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-letter-11-1", "output": "{customer} के लिए साइडबार में <b>पत्र</b> दिखाएं।", "stop": "eos", "tokens": 22}
+{"id": "Hindi-speaker-11-0", "output": "{customer} के लिए साइडबार में <b>वक्ता</b> दिखाएँ।", "stop": "eos", "tokens": 26}
+{"id": "Hindi-plant-11-0", "output": "{customer} के लिए साइडबार में <strong>पौधा</strong> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Hindi-plant-10-1", "output": "{app} में <strong>कारखाना</strong> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 30}
+{"id": "Spanish-speaker-11-0", "output": "Muestra la opción <b>Ponente</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Spanish-sheet-11-0", "output": "Muestra la opción <b>Sábana</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Spanish-margin-10-0", "output": "Marca la opción <i>Margen de página</i> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-plot-11-0", "output": "{customer} के लिए साइडबार में <i>भूखंड</i> दिखाएँ।", "stop": "eos", "tokens": 27}
+{"id": "Spanish-speaker-10-1", "output": "Marca la opción <b>Ponente</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-lead-10-0", "output": "{app} में <em>संभावित ग्राहक</em> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 34}
+{"id": "Hindi-speaker-10-1", "output": "{app} में <b>स्पीकर</b> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 24}
+{"id": "Hindi-plant-11-1", "output": "{customer} के लिए साइडबार में <strong>कारखाना</strong> दिखाएं।", "stop": "eos", "tokens": 24}
+{"id": "Hindi-letter-10-1", "output": "{app} में <b>पत्र</b> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 28}
+{"id": "Spanish-card-10-1", "output": "Marca la opción <i>Tarjeta de pago</i> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Spanish-margin-11-0", "output": "Muestra la opción <i>Margen de página</i> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}
+{"id": "Spanish-pool-11-1", "output": "Muestra la opción <i>Grupo de recursos</i> en la barra lateral para {customer}.", "stop": "eos", "tokens": 22}
+{"id": "Hindi-margin-11-0", "output": "{customer} के लिए साइडबार में <em>मार्जिन</em> दिखाएँ।", "stop": "eos", "tokens": 27}
+{"id": "Spanish-letter-10-1", "output": "Marca la opción <b>Letra</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-margin-10-1", "output": "{app} में <b>लाभ मार्जिन</b> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 26}
+{"id": "Spanish-bar-10-0", "output": "Marca la opción <strong>Compás</strong> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-bar-11-1", "output": "{customer} के लिए साइडबार में <strong>दंड</strong> दिखाएं।", "stop": "eos", "tokens": 22}
+{"id": "Spanish-sheet-10-0", "output": "Marca la opción <b>Sábana</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-pool-11-1", "output": "{customer} के साइडबार में <strong>संसाधन समूह</strong> (pool) दिखाएं।", "stop": "eos", "tokens": 30}
+{"id": "Spanish-plant-11-1", "output": "Muestra la opción <strong>Fábrica</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-sheet-10-1", "output": "{app} में <em>कार्यपत्रक</em> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 31}
+{"id": "Spanish-plot-11-0", "output": "Muestra la opción <strong>Parcela de terreno</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}
+{"id": "Spanish-route-10-0", "output": "Marca la opción <b>Ruta de viaje</b> como favorita en {app}.", "stop": "eos", "tokens": 19}
+{"id": "Spanish-speaker-11-1", "output": "Muestra la opción <b>Ponente</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-card-11-0", "output": "{customer} के लिए साइडबार में <em>भुगतान कार्ड</em> दिखाएं।", "stop": "eos", "tokens": 26}
+{"id": "Hindi-sheet-10-0", "output": "{app} में <em>चादर</em> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 24}
+{"id": "Spanish-letter-11-1", "output": "Muestra la opción <strong>Letra</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-course-11-1", "output": "{customer} के लिए साइडबार में <strong>पाठ्यक्रम</strong> दिखाएं।", "stop": "eos", "tokens": 24}
+{"id": "Hindi-card-10-0", "output": "{app} में <i>भुगतान कार्ड</i> को पसंद बनाएं।", "stop": "eos", "tokens": 25}
+{"id": "Spanish-speaker-10-0", "output": "Marca la opción <b>Ponente</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Spanish-bar-10-1", "output": "Marca la opción <strong>Barra del gráfico</strong> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Spanish-plot-11-1", "output": "Muestra la opción <strong>Trama</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Spanish-course-10-1", "output": "Marca la opción <i>Plato</i> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-bar-10-1", "output": "{app} में <i>दंड</i> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 28}
+{"id": "Spanish-plant-10-0", "output": "Marca la opción <i>Planta vegetal</i> como favorita en {app}.", "stop": "eos", "tokens": 19}
+{"id": "Hindi-route-11-0", "output": "{customer} के लिए साइडबार में <strong>मार्ग</strong> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Spanish-route-11-1", "output": "Muestra la opción <em>Ruta web</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Spanish-course-10-0", "output": "Marca la opción <i>Curso</i> como favorita en {app}.", "stop": "eos", "tokens": 17}
+{"id": "Hindi-margin-11-1", "output": "{customer} के लिए साइडबार में <em>लाभ मार्जिन</em> दिखाएं।", "stop": "eos", "tokens": 25}
+{"id": "Hindi-plot-10-1", "output": "{app} में <b>कथानक</b> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 30}
+{"id": "Hindi-course-10-0", "output": "{app} में <em>पाठ्यक्रम</em> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 30}
+{"id": "Spanish-plant-10-1", "output": "Marca la opción <i>Fábrica</i> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-card-11-1", "output": "{customer} के लिए साइडबार में <em>भुगतान कार्ड</em> दिखाएं।", "stop": "eos", "tokens": 26}
+{"id": "Spanish-course-11-0", "output": "Muestra la opción <b>Curso</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-plant-10-0", "output": "{app} में <strong>पौधा</strong> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 29}
+{"id": "Hindi-sheet-11-1", "output": "{customer} के लिए साइडबार में <em> कार्यपत्रक </em> दिखाएं।", "stop": "eos", "tokens": 24}
+{"id": "Spanish-route-11-0", "output": "Muestra la opción <em>Ruta de viaje</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 22}
+{"id": "Hindi-bar-10-0", "output": "{app} में <i>ताल खंड</i> (bar) को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 33}
+{"id": "Spanish-pool-10-0", "output": "Marca la opción <b>Piscina</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Spanish-card-11-0", "output": "Muestra la opción <em>Tarjeta de felicitación</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 25}
+{"id": "Spanish-lead-10-1", "output": "Marca la opción <i>Plomo</i> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Spanish-pool-10-1", "output": "Marca la opción <b>Grupo de recursos</b> como favorita en {app}.", "stop": "eos", "tokens": 19}
+{"id": "Hindi-course-10-1", "output": "{app} में <em>पाठ्यक्रम</em> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 30}
+{"id": "Spanish-letter-10-0", "output": "Marca la opción <b>Letra</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-lead-11-1", "output": "{customer} के साइडबार में <strong>सीसा</strong> दिखाएं।", "stop": "eos", "tokens": 21}
+{"id": "Hindi-plot-11-1", "output": "{customer} के लिए साइडबार में <i>कथानक</i> दिखाएँ।", "stop": "eos", "tokens": 27}
+{"id": "Spanish-sheet-11-1", "output": "Muestra la opción <b>Hoja de cálculo</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}
+{"id": "Hindi-card-10-1", "output": "{app} में <i>भुगतान कार्ड</i> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 27}
+{"id": "Hindi-course-11-0", "output": "{customer} के लिए साइडबार में <strong>पाठ्यक्रम</strong> दिखाएं।", "stop": "eos", "tokens": 24}
+{"id": "Spanish-margin-10-1", "output": "Marca la opción <i>Margen de beneficio</i> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-plot-10-0", "output": "{app} में <b>भूखंड</b> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 30}
+{"id": "Spanish-pool-11-0", "output": "Muestra la opción <i>Piscina</i> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-pool-10-0", "output": "{app} में <strong>स्विमिंग पूल</strong> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 32}
+{"id": "Hindi-letter-11-0", "output": "{customer} के लिए साइडबार में <b>अक्षर</b> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Spanish-lead-10-0", "output": "Marca la opción <i>Cliente potencial</i> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Hindi-letter-10-0", "output": "{app} में <b>अक्षर</b> को पसंद बनाएं।", "stop": "eos", "tokens": 22}
+{"id": "Hindi-route-11-1", "output": "{customer} के लिए साइडबार में <strong>मार्ग</strong> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Spanish-letter-11-0", "output": "Muestra la opción <strong>Letra</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Spanish-lead-11-0", "output": "Muestra la opción <em>Cliente potencial</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-speaker-10-0", "output": "{app} में <b>वक्ता</b> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 24}
+{"id": "Spanish-margin-11-1", "output": "Muestra la opción <i>Margen de beneficio</i> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}
+{"id": "Hindi-speaker-11-1", "output": "{customer} के लिए साइडबार में <b>स्पीकर</b> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Spanish-course-11-1", "output": "Muestra la opción <b>Plato</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-sheet-11-0", "output": "{customer} के लिए साइडबार में <em>चादर</em> दिखाएं।", "stop": "eos", "tokens": 23}
+{"id": "Spanish-plot-10-1", "output": "Marca la opción <strong>Trama</strong> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Spanish-plant-11-0", "output": "Muestra la opción <strong>Planta vegetal</strong> en la barra lateral para {customer}.", "stop": "eos", "tokens": 22}
+{"id": "Spanish-route-10-1", "output": "Marca la opción <b>Ruta web</b> como favorita en {app}.", "stop": "eos", "tokens": 18}
+{"id": "Spanish-lead-11-1", "output": "Muestra la opción <em>Plomo</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-margin-10-0", "output": "{app} में <b>मार्जिन</b> को पसंद बना लें।", "stop": "eos", "tokens": 24}
+{"id": "Spanish-bar-11-0", "output": "Muestra la opción <b>Compás</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 21}
+{"id": "Hindi-route-10-1", "output": "{app} में <strong>रूट</strong> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 24}
+{"id": "Hindi-lead-10-1", "output": "{app} में <em>सीसा</em> को पसंदीदा बनाएं।", "stop": "eos", "tokens": 23}
+{"id": "Hindi-lead-11-0", "output": "{customer} के लिए साइडबार में <strong>संभावित ग्राहक</strong> दिखाएं।", "stop": "eos", "tokens": 28}
+{"id": "Hindi-route-10-0", "output": "{app} में <strong>मार्ग</strong> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 29}
+{"id": "Spanish-card-10-0", "output": "Marca la opción <i>Tarjeta de felicitación</i> como favorita en {app}.", "stop": "eos", "tokens": 22}
+{"id": "Hindi-pool-11-0", "output": "{customer} के साइडबार में <strong>स्विमिंग पूल</strong> दिखाएं।", "stop": "eos", "tokens": 25}
+{"id": "Spanish-sheet-10-1", "output": "Marca la opción <b>Hoja de cálculo</b> como favorita en {app}.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-bar-11-0", "output": "{customer} के लिए साइडबार में <strong>ताल खंड</strong> (bar) दिखाएँ।", "stop": "eos", "tokens": 29}
+{"id": "Hindi-pool-10-1", "output": "{app} में <strong>संसाधन समूह</strong> को पसंद के रूप में चिह्नित करें।", "stop": "eos", "tokens": 34}
+{"id": "Spanish-bar-11-1", "output": "Muestra la opción <b>Barra del gráfico</b> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}
+{"id": "Spanish-card-11-1", "output": "Muestra la opción <em>Tarjeta de pago</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 23}

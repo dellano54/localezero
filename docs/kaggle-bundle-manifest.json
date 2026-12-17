@@ -1,0 +1,16 @@
+{
+  "zip": "LocaleZero-Kaggle-input.zip",
+  "sha256": "5ed2b51a7d6000e3441a2f245d705f818fe9b97a22d8d7a02d2e8f82eda10ac1",
+  "entries": {
+    "scripts/run_bench_gpu.py": "2b5a83b95344bec959dbeb9602fe9c36aa7e13e88c7c7f5134cd68aebc901db4",
+    "scripts/score_official.py": "9cfa69ccb16646a3d9cdc95666a0ad6f4287a2fc458878fcf70c6c0fa54d6512",
+    "scripts/fetch_adaption.py": "3d90992d4ffb177afd3e1870681395fc9cbe1c660f54b32ba7cca3f8ec99ddcc",
+    "data/test.jsonl": "8eb7e506a6c9ae2f0b29f1fc7295b89e795eda924d75d0749922f88d9f2bb6fa",
+    "data/v3-holdout.jsonl": "12e27b8a40593b7f4d9058dc2a6d6adcc15ae6e12adbca3e51512c39c2ed4a92",
+    "data/spanish.json": "be0aed9d353d50a5ddc9643ebad216ae4402d69aea9b171b3dfdc95dc5a8dce2",
+    "adapters/IFMTBench-adapters.zip": "bb63b68d808b354dcc20d12e9f2c923baba22d03b679b92f00b54bdab9f15a31",
+    "adapters/LocaleZero-V5.zip": "3da1a4e4ec3003ac854ec8c4e6c2b29b88e2e4b366b674d2fdc01876773d1697",
+    "LocaleZero-Kaggle.ipynb": "0b45107c85101baddc773cfffd8ab51828fdb681b29d7883f3ea90194345a294",
+    "README-KAGGLE.txt": "f90de156292af80f8e01c7397949728d2cd7e4e112a32794cf5619c7ca4629bb"
+  }
+}

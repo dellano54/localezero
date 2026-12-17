@@ -1,0 +1,96 @@
+{"id": "Spanish-plot-10-0", "output": "Glosario para la parcela de terreno: real estate = Parcela de terreno; novel outline = Trama.", "stop": "eos", "tokens": 24}
+{"id": "Hindi-letter-11-1", "output": "पत्र के अक्षरों का खेल", "stop": "eos", "tokens": 10}
+{"id": "Hindi-speaker-11-0", "output": "वक्ता के लिए शब्दकोश: ऑडियो आउटपुट = स्पीकर; वक्ता के लिए शब्दकोश = वक्ता।", "stop": "eos", "tokens": 41}
+{"id": "Hindi-plant-11-0", "output": "पौधा कारखाना", "stop": "eos", "tokens": 8}
+{"id": "Hindi-plant-10-1", "output": "Screen context: कारखाना का कारखाना।\nGlossary for plant: पौधा = पौधा; manufacturing map = कारखाना = कारखाना।\nChoose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string.\nSource: Mark <strong>plant</strong> as a favorite in {app}.", "stop": "eos", "tokens": 87}
+{"id": "Spanish-speaker-11-0", "output": "Glosario para el ponente: agenda de conferencia = Ponente; salida de audio = Altavoz.", "stop": "eos", "tokens": 24}
+{"id": "Spanish-sheet-11-0", "output": "<font color=\"red\">Hoja de cálculo</font> para <b>Sábana</b> en el panel lateral para {customer}.", "stop": "eos", "tokens": 31}
+{"id": "Spanish-margin-10-0", "output": "Glosario para margen: page layout = Margen de página; profit analytics = Análisis de margen de beneficio.", "stop": "eos", "tokens": 24}
+{"id": "Hindi-plot-11-0", "output": "कथानक = कथानक; भूखंड = भूखंड।", "stop": "eos", "tokens": 21}
+{"id": "Spanish-speaker-10-1", "output": "Glosario para el ponente: agenda de conferencia = Ponente; salida de audio = Altavoz.", "stop": "eos", "tokens": 24}
+{"id": "Hindi-lead-10-0", "output": "मार्क <em>lead</em> को {app} में पसंदीदा बनाएं।", "stop": "eos", "tokens": 24}
+{"id": "Hindi-speaker-10-1", "output": "वक्ता को {app} में पसंदीदा बनाएं", "stop": "eos", "tokens": 16}
+{"id": "Hindi-plant-11-1", "output": "पौधा कारखाना", "stop": "eos", "tokens": 8}
+{"id": "Hindi-letter-10-1", "output": "पत्र के पत्रगार के रूप में {app} में पसंदीदा बनाएं", "stop": "eos", "tokens": 22}
+{"id": "Spanish-card-10-1", "output": "Glosario para tarjeta: pagos app = Tarjeta de pago; saludo diseñador = Tarjeta de felicitación.", "stop": "eos", "tokens": 25}
+{"id": "Spanish-margin-11-0", "output": "Glosario para margen: layout de página = Margen de página; análisis de beneficio = Margen de beneficio.", "stop": "eos", "tokens": 25}
+{"id": "Spanish-pool-11-1", "output": "Glosario para el pool: cloud computing = Grupo de recursos; swim club = Piscina.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-margin-11-0", "output": "पेज लैयूट के लिए ग्लोसरी: हाशिया = हाशिया; लाभ मार्जिन = लाभ मार्जिन।", "stop": "eos", "tokens": 35}
+{"id": "Spanish-letter-10-1", "output": "Selecciona la opción correspondiente. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena de texto localizada completa.\nFuente: Marca <b>carta</b> como favorita en {app}.", "stop": "eos", "tokens": 56}
+{"id": "Hindi-margin-10-1", "output": "Screen context: profit analytics. Glossary for margin: profit analytics = लाभ मार्जिन; page layout = हाशिया. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Mark <b>margin</b> as a favorite in {app}.", "stop": "eos", "tokens": 70}
+{"id": "Spanish-bar-10-0", "output": "Glosario para la barra del gráfico: diseñador de gráficos = Barra del gráfico; notación musical = Compás. Elige el sentido correspondiente. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena localizada completa.\nFuente: Marca <strong>barra</strong> como favorita en {app}.", "stop": "eos", "tokens": 78}
+{"id": "Hindi-bar-11-1", "output": "\"चार्ट डिज़ाइनर\" = \"दंड\"; \"म्यूजिक नोटेशन\" = \"ताल खंड\".", "stop": "eos", "tokens": 30}
+{"id": "Spanish-sheet-10-0", "output": "Glosario para la hoja: inventario de lavandería = Sábana; editor de hoja de cálculo = Hoja de cálculo.", "stop": "eos", "tokens": 30}
+{"id": "Hindi-pool-11-1", "output": "स्क्रीन संदर्भ: क्लाउड कंप्यूटिंग। गLOSSरी for pool: स्विमिंग पूल = स्विमिंग पूल; क्लाउड कंप्यूटिंग = संसाधन समूह। चयन करें संबंधित अर्थ। उसका अनुवाद प्रारंभिक टैगों के भीतर सीधे उपयोग करें। संरक्षित चरों को बदलें।", "stop": "limit", "tokens": 96}
+{"id": "Spanish-plant-11-1", "output": "Glosario para la planta: mapa de fabricación = Fábrica; catálogo botánico = Planta vegetal.", "stop": "eos", "tokens": 22}
+{"id": "Hindi-sheet-10-1", "output": "\"Screen context: spreadsheet editor.\nGlossary for sheet: laundry inventory = चादर; spreadsheet editor = कार्यपत्रक.\nChoose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string.\nSource: Mark <em>sheet</em> as a favorite in {app}.\"", "stop": "eos", "tokens": 76}
+{"id": "Spanish-plot-11-0", "output": "Glosario para parcela de terreno: trama = Trama; real estate = Parcela de terreno.", "stop": "eos", "tokens": 22}
+{"id": "Spanish-route-10-0", "output": "Selecciona la opción correcta. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena de texto localizada completa.\nFuente: Marca <b>ruta</b> como favorita en {app}.", "stop": "eos", "tokens": 54}
+{"id": "Spanish-speaker-11-1", "output": "<font color=\"#000000\">Ponente</font> en la barra lateral para {customer}.", "stop": "eos", "tokens": 26}
+{"id": "Hindi-card-11-0", "output": "\"भुगतान कार्ड\"", "stop": "eos", "tokens": 9}
+{"id": "Hindi-sheet-10-0", "output": "Screen context: laundry inventory.\nGlossary for sheet: laundry inventory = चादर; spreadsheet editor = कार्यपत्रक.\nChoose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string.\nSource: Mark <em>sheet</em> as a favorite in {app}.", "stop": "eos", "tokens": 74}
+{"id": "Spanish-letter-11-1", "output": "<strong>carta</strong> en la barra lateral para {customer}", "stop": "eos", "tokens": 17}
+{"id": "Hindi-course-11-1", "output": "\"पाठ्यक्रम\"", "stop": "eos", "tokens": 7}
+{"id": "Hindi-card-10-0", "output": "\"भुगतान कार्ड\"", "stop": "eos", "tokens": 9}
+{"id": "Spanish-speaker-10-0", "output": "Glosario para el ponente: agenda de conferencia = Ponente; salida de audio = Altavoz.", "stop": "eos", "tokens": 24}
+{"id": "Spanish-bar-10-1", "output": "Glosario para la barra del gráfico: chart designer = Diseñador de gráficos; music notation = Compás. Elige el sentido correspondiente. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena localizada completa.\nFuente: Mark <strong>bar</strong> como favorito en {app}.", "stop": "eos", "tokens": 77}
+{"id": "Spanish-plot-11-1", "output": "Glosario para la trama: Trama = Trama; real estate = Parcela de terreno.", "stop": "eos", "tokens": 22}
+{"id": "Spanish-course-10-1", "output": "Glosario para curso: menú de restaurante = Plato; portal de aprendizaje = Curso.", "stop": "eos", "tokens": 19}
+{"id": "Hindi-bar-10-1", "output": "\"Screen context: chart designer. Glossary for bar: chart designer = दंड; music notation = ताल खंड. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Mark <i>bar</i> as a favorite in {app}.\"", "stop": "eos", "tokens": 71}
+{"id": "Spanish-plant-10-0", "output": "Glosario para catálogo botánico: Planta vegetal; mapa de fabricación: Fábrica.", "stop": "eos", "tokens": 19}
+{"id": "Hindi-route-11-0", "output": "\"मार्ग\"", "stop": "eos", "tokens": 6}
+{"id": "Spanish-route-11-1", "output": "<em>Ruta</em> en el panel lateral para {customer}", "stop": "eos", "tokens": 16}
+{"id": "Spanish-course-10-0", "output": "Glosario para el curso: menú de restaurante = Plato; portal de aprendizaje = Curso.", "stop": "eos", "tokens": 20}
+{"id": "Hindi-margin-11-1", "output": "\"सावधानी के लिए लाभ मार्जिन\"", "stop": "eos", "tokens": 13}
+{"id": "Hindi-plot-10-1", "output": "Screen context: नवलेख का विवरण।\nविवरण के लिए शब्दावली: नवलेख का विवरण = कथानक; भूखंड = भूखंड।\nसही अर्थ चुनें। अपने मूल टैग्स में उसका अनुवाद सीधे रखें। चरों को बदलें नहीं। केवल पूरे स्थानीय प्रारूप वाप", "stop": "limit", "tokens": 96}
+{"id": "Hindi-course-10-0", "output": "\"पाठ्यक्रम\" का चयन करें।", "stop": "eos", "tokens": 13}
+{"id": "Spanish-plant-10-1", "output": "Glosario para planta: catálogo botánico = catálogo de plantas; mapa de fábrica = mapa de fábrica.", "stop": "eos", "tokens": 23}
+{"id": "Hindi-card-11-1", "output": "\"भुगतान कार्ड\"", "stop": "eos", "tokens": 9}
+{"id": "Spanish-course-11-0", "output": "Glosario para el curso: portal de aprendizaje = Curso; menú del restaurante = Plato. Seleccione el sentido correspondiente. Utilice su traducción literal dentro de los etiquetas originales. Mantenga los variables sin cambios. Devuelva solo la cadena de texto localizada completa.\n\nFuente: Muestre <b>curso</b> en el panel lateral para {customer}.", "stop": "eos", "tokens": 79}
+{"id": "Hindi-plant-10-0", "output": "पौधा का पंजीकरण", "stop": "eos", "tokens": 9}
+{"id": "Hindi-sheet-11-1", "output": "\"Sheet\" के संदर्भ में कार्यपत्रक (Spreadsheet Editor) का व्याकरण: कार्यपत्रक = कार्यपत्रक; चादर = चादर।", "stop": "eos", "tokens": 40}
+{"id": "Spanish-route-11-0", "output": "Glosario para la ruta: framework web = Ruta web; aplicación de navegación = Ruta de viaje. Seleccione el sentido correspondiente. Utilice su traducción literal dentro de los etiquetas originales. Mantenga los variables sin cambios. Devuelva solo la cadena de texto localizada completa.\n\nFuente: Muestre <em>ruta</em> en la barra lateral para {customer}.", "stop": "eos", "tokens": 81}
+{"id": "Hindi-bar-10-0", "output": "\"Screen context: music notation.\nGlossary for bar: chart designer = दंड; music notation = ताल खंड.\nChoose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string.\nSource: Mark <i>bar</i> as a favorite in {app}.\"", "stop": "eos", "tokens": 75}
+{"id": "Spanish-pool-10-0", "output": "Glosario para piscina: cloud computing = Grupo de recursos; swim club = Piscina. Elige el sentido correspondiente. Usa su traducción literal dentro de los etiquetas originales. Fuente: Marca <b>pool</b> como favorito en {app}.", "stop": "eos", "tokens": 53}
+{"id": "Spanish-card-11-0", "output": "<em>tarjeta de felicitación</em> para {customer} en la barra lateral.", "stop": "eos", "tokens": 22}
+{"id": "Spanish-lead-10-1", "output": "Glosario para el plomo: pipeline de ventas = Cliente potencial; glosario de química = Plomo.", "stop": "eos", "tokens": 25}
+{"id": "Spanish-pool-10-1", "output": "Glosario para piscina: cloud computing = Grupo de recursos; swim club = Piscina.", "stop": "eos", "tokens": 19}
+{"id": "Hindi-course-10-1", "output": "Screen context: restaurant menu. Glossary for course: restaurant menu = व्यंजन; learning portal = पाठ्यक्रम. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Mark <em>course</em> as a favorite in {app}.", "stop": "eos", "tokens": 70}
+{"id": "Spanish-letter-10-0", "output": "Glosario para la letra: alphabet game = Letra; archivo postal = Carta. Elige el sentido correspondiente. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena de texto localizada completa.\n\nFuente: Marca <b>letter</b> como favorito en {app}.", "stop": "eos", "tokens": 73}
+{"id": "Hindi-lead-11-1", "output": "सीसा: सलाहकारों की सूची = संभावित ग्राहक; सीसा: ग्लोसरी = सीसा", "stop": "eos", "tokens": 32}
+{"id": "Hindi-plot-11-1", "output": "कथानक: नवलेख का सारांश = भूखंड: भूखंड", "stop": "eos", "tokens": 25}
+{"id": "Spanish-sheet-11-1", "output": "<font color=\"#000000\"><b>Hoja de cálculo</b></font> en la barra lateral para {customer}.", "stop": "eos", "tokens": 31}
+{"id": "Hindi-card-10-1", "output": "भुगतान कार्ड", "stop": "eos", "tokens": 7}
+{"id": "Hindi-course-11-0", "output": "\"पाठ्यक्रम\"", "stop": "eos", "tokens": 7}
+{"id": "Spanish-margin-10-1", "output": "Glosario para margen: diseño de página = Margen de página; análisis de beneficio = Análisis de margen.", "stop": "eos", "tokens": 24}
+{"id": "Hindi-plot-10-0", "output": "\"भूखंड\" को {app} में पसंद के रूप में चुनें।", "stop": "eos", "tokens": 22}
+{"id": "Spanish-pool-11-0", "output": "<code>pool</code> en la barra lateral para {customer}.", "stop": "eos", "tokens": 16}
+{"id": "Hindi-pool-10-0", "output": "स्विमिंग पूल का पसंदीदा {app} में चुना गया है।", "stop": "eos", "tokens": 22}
+{"id": "Hindi-letter-11-0", "output": "\"अक्षर\" का शब्द पत्र के रूप में प्रदर्शित करें।", "stop": "eos", "tokens": 21}
+{"id": "Spanish-lead-10-0", "output": "{app} como favorito para {lead}.", "stop": "eos", "tokens": 10}
+{"id": "Hindi-letter-10-0", "output": "पत्र अक्षर को {app} में पसंदीदा बनाएं", "stop": "eos", "tokens": 18}
+{"id": "Hindi-route-11-1", "output": "\"Screen context: web framework. Glossary for route: navigation app = मार्ग; web framework = रूट. चयन करें संबंधित अर्थ। उसका अनुवाद प्रारंभिक टैगों के भीतर सीधे रूप से उपयोग करें। चरों को बदलें नहीं। केवल पूरे स्थानीयकृत स्ट्रिंग वापस दें।\n\nस्रोत: <strong>route</strong>", "stop": "limit", "tokens": 96}
+{"id": "Spanish-letter-11-0", "output": "Glosario para la letra: alphabet game = Letra; archivo postal = Carta. Seleccione el sentido correspondiente. Utilice su traducción literal dentro de los etiquetas originales. Mantenga los variables sin cambios. Devuelva solo la cadena de texto localizada completa.\n\nFuente: Muestre <strong>letra</strong> en el panel lateral para {customer}.", "stop": "eos", "tokens": 79}
+{"id": "Spanish-lead-11-0", "output": "<em>Cliente potencial</em> en el panel lateral para {customer}.", "stop": "eos", "tokens": 17}
+{"id": "Hindi-speaker-10-0", "output": "वक्ता को {app} में पसंदीदा बनाएं", "stop": "eos", "tokens": 16}
+{"id": "Spanish-margin-11-1", "output": "<%\n  // Translate the label \"margin\" into Spanish\n  // The glossary specifies \"margen de beneficio\" for \"profit analytics\"\n  // However, the source text is \"margin\", not \"profit analytics\".\n  // We must choose the matching sense.\n  // In the context of \"margin\" (margen), the most direct translation is \"margen\".\n  // But looking at the glossary provided:\n", "stop": "limit", "tokens": 96}
+{"id": "Hindi-speaker-11-1", "output": "स्पीकर के लिए शब्दकोश: audio output = स्पीकर; conference agenda = वक्ता।", "stop": "eos", "tokens": 26}
+{"id": "Spanish-course-11-1", "output": "<code>Curso</code> en la barra lateral para {customer}.", "stop": "eos", "tokens": 16}
+{"id": "Hindi-sheet-11-0", "output": "\"Screen context: laundry inventory. Glossary for sheet: spreadsheet editor = कार्यपत्रक; laundry inventory = चादर. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Display <em>sheet</em> in the sidebar for {customer}.\"", "stop": "eos", "tokens": 72}
+{"id": "Spanish-plot-10-1", "output": "Glosario para la trama: real estate = Parcela de terreno; novel outline = Trama.", "stop": "eos", "tokens": 22}
+{"id": "Spanish-plant-11-0", "output": "Glosario para plantas: mapa de fabricación = Fábrica; catálogo botánico = Planta vegetal. Seleccione el sentido correspondiente. Utilice su traducción literal dentro de los etiquetas originales. Mantenga los variables sin cambios. Devuelva solo la cadena de texto localizada completa.\n\nFuente: Muestre <strong>planta</strong> en el panel lateral para {customer}.", "stop": "eos", "tokens": 81}
+{"id": "Spanish-route-10-1", "output": "Selecciona la opción correcta. Usa su traducción literal dentro de los etiquetas originales. Mantén los variables sin cambios. Devuelve solo la cadena de texto localizada completa.\nFuente: Marca <b>ruta</b> como favorita en {app}.", "stop": "eos", "tokens": 54}
+{"id": "Spanish-lead-11-1", "output": "Glosario para plomo: pipeline de ventas = Cliente potencial; glossario de química = Plomo.", "stop": "eos", "tokens": 23}
+{"id": "Hindi-margin-10-0", "output": "\"Screen context: page layout. Glossary for margin: profit analytics = लाभ मार्जिन; page layout = हाशिया. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Mark <b>margin</b> as a favorite in {app}.\"", "stop": "eos", "tokens": 72}
+{"id": "Spanish-bar-11-0", "output": "Barra del gráfico para {customer}", "stop": "eos", "tokens": 9}
+{"id": "Hindi-route-10-1", "output": "मैपिंग ऐप में <strong>रूट</strong> को पसंदीदा बनाएं", "stop": "eos", "tokens": 25}
+{"id": "Hindi-lead-10-1", "output": "\"Screen context: chemistry glossary. Glossary for lead: chemistry glossary = सीसा; sales pipeline = संभावित ग्राहक. Choose the matching sense. Use its translation verbatim inside the original tags. Keep variables unchanged. Return only the full localized string. Source: Mark <em>lead</em> as a favorite in {app}.\"", "stop": "eos", "tokens": 76}
+{"id": "Hindi-lead-11-0", "output": "संभावित ग्राहक: सीसा", "stop": "eos", "tokens": 12}
+{"id": "Hindi-route-10-0", "output": "मार्ग के रूप में {app} में पसंदीदा बनाएं", "stop": "eos", "tokens": 18}
+{"id": "Spanish-card-10-0", "output": "Marca la tarjeta de felicitación como favorita en {app}.", "stop": "eos", "tokens": 14}
+{"id": "Hindi-pool-11-0", "output": "स्विमिंग पूल", "stop": "eos", "tokens": 7}
+{"id": "Spanish-sheet-10-1", "output": "Glosario para la hoja: inventario de la lavandería = Sábana; editor de hoja de cálculo = Hoja de cálculo.", "stop": "eos", "tokens": 31}
+{"id": "Hindi-bar-11-0", "output": "\"दर्पण संदर्भ: संगीत नोटेशन। बार के लिए शब्दावली: chart designer = दंड; music notation = ताल खंड। सही अनुवाद चुनें। अपने मूल टैग्स के भीतर उस अनुवाद को वाक्य के रूप में उपयोग करें। संरक्षित चरों को बदलें। केवल पूरा स्थानीयकृत स्ट्रिंग वाप", "stop": "limit", "tokens": 96}
+{"id": "Hindi-pool-10-1", "output": "संसाधन समूह का चयन करें।", "stop": "eos", "tokens": 15}
+{"id": "Spanish-bar-11-1", "output": "Barra del gráfico para {customer}", "stop": "eos", "tokens": 9}
+{"id": "Spanish-card-11-1", "output": "Tarjeta de felicitación", "stop": "eos", "tokens": 7}

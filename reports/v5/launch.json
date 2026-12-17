@@ -1,0 +1,50 @@
+{
+  "dataset": {
+    "local_path": "data/LocaleZero-v5-ifmt.jsonl",
+    "rows": 8144,
+    "sha256": "fcc70af82a198305c9eb9c3c4ee479e391760480f7be1a3fdb4b6b760806314d",
+    "adaption_processed_dataset_id": "e9a5d249-922e-4097-8cea-4a9241328de6"
+  },
+  "autoscientist": {
+    "experiment_id": "9167e8d0-a5e6-4ab5-8c2f-4d1f9df7040b",
+    "previous_failed_experiment_id": "3bb33086-a637-4962-a20f-7625830879b4",
+    "dataset_id": "e9a5d249-922e-4097-8cea-4a9241328de6",
+    "model": "Qwen/Qwen3.5-2B",
+    "status": "succeeded",
+    "created_at": "2026-12-16T17:27:29.858Z",
+    "idempotency_key": "lz-v5-20261216-r2",
+    "first_attempt_error": "Temporary training data storage provider outage (run 3bb33086-a637-4962-a20f-7625830879b4 failed before start)",
+    "max_iterations": 1,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "column_mapping": {
+      "prompt": "original_prompt",
+      "completion": "original_completion"
+    },
+    "hyperparams": {
+      "lora_r": 16,
+      "n_epochs": 3,
+      "batch_size": 8,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.01,
+      "learning_rate": 0.0001,
+      "max_grad_norm": 1,
+      "train_on_inputs": false,
+      "lr_scheduler_type": "cosine",
+      "scheduler_num_cycles": 0.5,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "training_type": "lora"
+    },
+    "completed_at": "2026-12-16T17:44:41.561Z",
+    "best_win_rate": 0.8333,
+    "iterations_completed": 1,
+    "download_available": true,
+    "adapter_zip": "LocaleZero-V5.zip",
+    "adapter_sha256": "3da1a4e4ec3003ac854ec8c4e6c2b29b88e2e4b366b674d2fdc01876773d1697",
+    "final_eval_loss": 0.17626953125,
+    "global_step": 63
+  }
+}

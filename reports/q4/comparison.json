@@ -1,0 +1,76 @@
+{
+  "control": {
+    "original": {
+      "all": {
+        "rows": 96,
+        "pairs": 48,
+        "both_pass": 36,
+        "term_inside_tag": 84,
+        "structure": 96,
+        "has_surrounding_text": 96,
+        "passes": 84,
+        "reference_exact": 48
+      },
+      "Hindi": {
+        "rows": 48,
+        "pairs": 24,
+        "both_pass": 15,
+        "term_inside_tag": 39,
+        "structure": 48,
+        "has_surrounding_text": 48,
+        "passes": 39,
+        "reference_exact": 3
+      },
+      "Spanish": {
+        "rows": 48,
+        "pairs": 24,
+        "both_pass": 21,
+        "term_inside_tag": 45,
+        "structure": 48,
+        "has_surrounding_text": 48,
+        "passes": 45,
+        "reference_exact": 45
+      },
+      "stop": {
+        "eos": 96
+      }
+    },
+    "reversed": {
+      "all": {
+        "rows": 96,
+        "pairs": 48,
+        "both_pass": 36,
+        "term_inside_tag": 84,
+        "structure": 96,
+        "has_surrounding_text": 96,
+        "passes": 84,
+        "reference_exact": 47
+      },
+      "Hindi": {
+        "rows": 48,
+        "pairs": 24,
+        "both_pass": 16,
+        "term_inside_tag": 40,
+        "structure": 48,
+        "has_surrounding_text": 48,
+        "passes": 40,
+        "reference_exact": 3
+      },
+      "Spanish": {
+        "rows": 48,
+        "pairs": 24,
+        "both_pass": 20,
+        "term_inside_tag": 44,
+        "structure": 48,
+        "has_surrounding_text": 48,
+        "passes": 44,
+        "reference_exact": 44
+      },
+      "stop": {
+        "eos": 96
+      }
+    },
+    "both_contexts_both_orders": 31,
+    "order_changed_pass_fail": 10
+  }
+}

@@ -1,0 +1,5 @@
+model,test,n,passed,pairs,term,structure,exact,unchanged_despite_action_change,at_limit
+V2,local,96,96,48,96,96,32,,0
+V2,fresh,288,288,144,288,288,36,17,0
+V3.1,local,96,96,48,96,96,44,,0
+V3.1,fresh,288,284,141,288,284,29,8,0

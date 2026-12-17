@@ -1,0 +1,32 @@
+{
+  "all": {
+    "rows": 96,
+    "pairs": 48,
+    "both_pass": 0,
+    "term_inside_tag": 3,
+    "structure": 26,
+    "has_surrounding_text": 79,
+    "passes": 1,
+    "reference_exact": 0
+  },
+  "Hindi": {
+    "rows": 48,
+    "pairs": 24,
+    "both_pass": 0,
+    "term_inside_tag": 1,
+    "structure": 11,
+    "has_surrounding_text": 42,
+    "passes": 0,
+    "reference_exact": 0
+  },
+  "Spanish": {
+    "rows": 48,
+    "pairs": 24,
+    "both_pass": 0,
+    "term_inside_tag": 2,
+    "structure": 15,
+    "has_surrounding_text": 37,
+    "passes": 1,
+    "reference_exact": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "dataset_id": "99417897-66a5-4f2c-86c9-0f8a412ea7aa",
+  "model": "Qwen/Qwen3.5-2B",
+  "column_mapping": {
+    "prompt": "original_prompt",
+    "completion": "original_completion"
+  },
+  "hyperparams": {
+    "lora_r": 16,
+    "n_epochs": 3,
+    "batch_size": 8,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "learning_rate": 0.0001,
+    "max_grad_norm": 1,
+    "train_on_inputs": false,
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+    "training_type": "lora"
+  },
+  "training_method": "instruction",
+  "augmentation_domain_rows": 0,
+  "augmentation_general_rows": 0,
+  "max_iterations": 1,
+  "target_win_rate": 0.7,
+  "idempotency_key": "localezero-v31-match-v2-5df24fc2"
+}

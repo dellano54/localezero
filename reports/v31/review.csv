@@ -1,0 +1,577 @@
+﻿model,id,frame,clear_instruction,source,output,reference
+V3.1,Hindi-match-10-0,107,False,Lock <strong>match</strong> until {time}.,<strong>मैच</strong> को {time} से जाहां तक को प्रतिरत करें।,<strong>मैच</strong> को {time} तक लॉक रखें।
+V3.1,Hindi-wave-0-1,64,False,Export <i>wave</i> from {space} with comments.,{space} में <i>तरंग</i> को समीक्षा करेंे के लिए सहेजाजक की रूप में खुलाएँ।,{space} से <i>तरंग</i> को टिप्पणियों सहित निर्यात करें।
+V2,Spanish-match-0-0,59,True,Export <strong>match</strong> from {space} with comments.,Exporta la opción <strong>Partido</strong> de {space} con comentarios.,Exporta la opción <strong>Partido</strong> de {space} con comentarios.
+V2,Spanish-wave-9-0,4,True,Back up <i>wave</i> daily for {client}.,Guarda una copia de <i>Ola</i> diaria para {client}.,Haz una copia de seguridad de la opción <i>Ola</i> a diario para {client}.
+V2,Spanish-match-8-1,31,False,Back up <i>match</i> once for {client}.,Copia los archivos de la opción <i>Coincidencia</i> para {client}.,Haz una copia de seguridad de la opción <i>Coincidencia</i> una vez para {client}.
+V2,Hindi-star-2-0,177,False,Place <strong>star</strong> above {section}.,{section} से <strong>तारा</strong> की तुलने में ले जाएँ।,<strong>तारा</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-star-8-1,38,False,Back up <em>star</em> once for {client}.,Guarda una copia de seguridad de la opción <em>Estrella de cine</em> para {client}.,Haz una copia de seguridad de la opción <em>Estrella de cine</em> una vez para {client}.
+V3.1,Spanish-draft-10-0,101,False,Lock <em>draft</em> until {time}.,Cierra la opción <em>Borrador</em> hasta {time}.,Mantén la opción <em>Borrador</em> bloqueada hasta {time}.
+V2,Hindi-wave-9-0,27,False,Back up <strong>wave</strong> daily for {client}.,{client} के लिए <strong>लहर</strong> दिने बाद अपडेट करें।,{client} के लिए रोज़ <strong>लहर</strong> का बैकअप लें।
+V3.1,Hindi-star-9-1,15,False,Back up <b>star</b> daily for {client}.,{client} के लिए <b>फ़िल्म सितारा</b> को दर्ज कोसाएँ।,{client} के लिए रोज़ <b>फ़िल्म सितारा</b> का बैकअप लें।
+V3.1,Hindi-draft-5-0,152,False,Notify {admin} when <em>draft</em> is unavailable.,{admin} के लिए <em>मसौदा</em> को उपलेह करें।,<em>मसौदा</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-wave-11-1,201,True,Unlock <strong>wave</strong> at {time}.,Desbloquea la opción <strong>Onda</strong> a {time}.,Desbloquea la opción <strong>Onda</strong> a las {time}.
+V3.1,Hindi-star-11-0,205,False,Unlock <strong>star</strong> at {time}.,<strong>तारा</strong> को {time} से अनिकल करें।,{time} पर <strong>तारा</strong> को अनलॉक करें।
+V3.1,Hindi-crane-4-0,128,False,Notify {admin} when <em>crane</em> is available.,{admin} के लिए <em>सारस</em> को नोटिफिकेशन दें।,<em>सारस</em> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Hindi-star-2-1,181,False,Place <strong>star</strong> above {section}.,{section} से <strong>फ़िल्म सितारा</strong> को रखें।,<strong>फ़िल्म सितारा</strong> को {section} के ऊपर रखें।
+V2,Spanish-draft-4-1,123,True,Notify {admin} when <b>draft</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Corriente de aire</b>.,Avisa a {admin} cuando la opción <b>Corriente de aire</b> esté disponible.
+V2,Hindi-draft-10-0,115,False,Lock <b>draft</b> until {time}.,<b>मसौदा</b> को लॉक करें {time} को में।,<b>मसौदा</b> को {time} तक लॉक रखें।
+V2,Hindi-star-10-0,119,False,Lock <strong>star</strong> until {time}.,{time} में <strong>तारा</strong> लॉक करें।,<strong>तारा</strong> को {time} तक लॉक रखें।
+V2,Hindi-match-5-1,161,False,Notify {admin} when <em>match</em> is unavailable.,{admin} को <em>मिलान</em> नहीं मिले जाएँ।,<em>मिलान</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-draft-0-0,59,True,Export <b>draft</b> from {space} with comments.,Exporta la opción <b>Borrador</b> de {space} con comentarios.,Exporta la opción <b>Borrador</b> de {space} con comentarios.
+V2,Spanish-crane-0-0,59,True,Export <b>crane</b> from {space} with comments.,Exporta la opción <b>Grulla</b> de {space} con comentarios.,Exporta la opción <b>Grulla</b> de {space} con comentarios.
+V3.1,Hindi-star-8-0,54,False,Back up <b>star</b> once for {client}.,{client} के लिए <b>तारा</b> को एक पूर्वाज्झा करें।,{client} के लिए एक बार <b>तारा</b> का बैकअप लें।
+V3.1,Spanish-wave-7-1,96,True,Find <em>wave</em> in the header of {document}.,Busca la opción <em>Onda</em> en la cabecera de {document}.,Busca la opción <em>Onda</em> en el encabezado de {document}.
+V3.1,Hindi-draft-3-1,192,False,Place <strong>draft</strong> below {section}.,{section} से <strong>हवा का झोंका</strong> को यादूरुख करें।,<strong>हवा का झोंका</strong> को {section} के नीचे रखें।
+V2,Hindi-wave-10-1,116,False,Lock <b>wave</b> until {time}.,<b>तरंग</b> को लॉक करें {time} से जाते में।,<b>तरंग</b> को {time} तक लॉक रखें।
+V3.1,Spanish-star-10-1,99,True,Lock <b>star</b> until {time}.,Bloquea la opción <b>Estrella de cine</b> hasta {time}.,Mantén la opción <b>Estrella de cine</b> bloqueada hasta {time}.
+V3.1,Hindi-crane-8-1,56,False,Back up <b>crane</b> once for {client}.,{client} के लिए <b>क्रेन</b> को एक पूर्वाहले के लिए सावाहत देएँ।,{client} के लिए एक बार <b>क्रेन</b> का बैकअप लें।
+V3.1,Spanish-wave-2-0,167,False,Place <strong>wave</strong> above {section}.,Plaza la opción <strong>Ola</strong> arriba de {section}.,Coloca la opción <strong>Ola</strong> encima de {section}.
+V2,Hindi-sample-6-0,95,False,Find <i>sample</i> in the footer of {document}.,{document} में <i>ध्वनि नमूना</i> खोजें।,{document} के पादलेख में <i>ध्वनि नमूना</i> खोजें।
+V3.1,Spanish-wave-7-0,96,True,Find <em>wave</em> in the header of {document}.,Busca la opción <em>Ola</em> en la cabecera de {document}.,Busca la opción <em>Ola</em> en el encabezado de {document}.
+V2,Spanish-sample-8-1,34,False,Back up <strong>sample</strong> once for {client}.,Copia y guarda la opción <strong>Muestra estadística</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra estadística</strong> una vez para {client}.
+V2,Hindi-match-10-0,120,False,Lock <strong>match</strong> until {time}.,{time} से बढ़ते को <strong>मैच</strong> लॉक करें।,<strong>मैच</strong> को {time} तक लॉक रखें।
+V2,Spanish-sample-5-0,148,True,Notify {admin} when <i>sample</i> is unavailable.,Notifica a {admin} cuando la opción <i>Muestra de audio</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Muestra de audio</i> no esté disponible.
+V2,Hindi-match-0-1,61,False,Export <b>match</b> from {space} with comments.,{space} में <b>मिलान</b> एक्ट करें।,{space} से <b>मिलान</b> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-star-9-1,29,False,Back up <b>star</b> daily for {client}.,{client} के लिए <b>फ़िल्म सितारा</b> बैकअप ले होएँ।,{client} के लिए रोज़ <b>फ़िल्म सितारा</b> का बैकअप लें।
+V3.1,Spanish-draft-1-1,71,True,Export <b>draft</b> from {space} without comments.,Exporta la opción <b>Corriente de aire</b> de {space} sin comentarios.,Exporta la opción <b>Corriente de aire</b> de {space} sin comentarios.
+V3.1,Hindi-crane-3-1,190,False,Place <i>crane</i> below {section}.,{section} से <i>क्रेन</i> को यादुर के तल रखें।,<i>क्रेन</i> को {section} के नीचे रखें।
+V2,Hindi-wave-0-1,61,False,Export <i>wave</i> from {space} with comments.,{space} में <i>तरंग</i> एक्ट करें।,{space} से <i>तरंग</i> को टिप्पणियों सहित निर्यात करें।
+V2,Spanish-sample-10-0,102,False,Lock <b>sample</b> until {time}.,Fija la opción <b>Muestra de audio</b> hasta {time}.,Mantén la opción <b>Muestra de audio</b> bloqueada hasta {time}.
+V2,Hindi-star-7-0,98,False,Find <i>star</i> in the header of {document}.,{document} में <i>तारा</i> खोजें।,{document} के शीर्षलेख में <i>तारा</i> खोजें।
+V2,Spanish-draft-6-0,88,True,Find <b>draft</b> in the footer of {document}.,Busca la opción <b>Borrador</b> en el pie de página de {document}.,Busca la opción <b>Borrador</b> en el pie de página de {document}.
+V3.1,Hindi-sample-1-1,81,False,Export <b>sample</b> from {space} without comments.,{space} में <b>नमूना समूह</b> को सहेजेसे कोमेंट की सहेजेसे।,{space} से <b>नमूना समूह</b> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-wave-6-0,88,True,Find <em>wave</em> in the footer of {document}.,Busca la opción <em>Ola</em> en el pie de página de {document}.,Busca la opción <em>Ola</em> en el pie de página de {document}.
+V3.1,Hindi-match-8-1,57,False,Back up <i>match</i> once for {client}.,{client} के लिए <i>मिलान</i> को एक पूर्वाहे के लिए साहेगी करें।,{client} के लिए एक बार <i>मिलान</i> का बैकअप लें।
+V3.1,Spanish-sample-10-1,99,True,Lock <b>sample</b> until {time}.,Bloquea la opción <b>Muestra estadística</b> hasta {time}.,Mantén la opción <b>Muestra estadística</b> bloqueada hasta {time}.
+V3.1,Spanish-wave-8-0,38,False,Back up <i>wave</i> once for {client}.,Guarda una copia de seguridad de la opción <i>Ola</i> para {client}.,Haz una copia de seguridad de la opción <i>Ola</i> una vez para {client}.
+V3.1,Hindi-star-4-0,138,False,Notify {admin} when <strong>star</strong> is available.,{admin} को <strong>तारा</strong> को होसाएँ।,<strong>तारा</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-crane-11-1,201,True,Unlock <i>crane</i> at {time}.,Desbloquea la opción <i>Grúa</i> a {time}.,Desbloquea la opción <i>Grúa</i> a las {time}.
+V3.1,Spanish-match-3-1,184,False,Place <b>match</b> below {section}.,Plaza la opción <b>Coincidencia</b> debajo de {section}.,Coloca la opción <b>Coincidencia</b> debajo de {section}.
+V2,Spanish-star-3-0,184,False,Place <strong>star</strong> below {section}.,Plaza la opción <strong>Estrella</strong> debajo de {section}.,Coloca la opción <strong>Estrella</strong> debajo de {section}.
+V2,Spanish-draft-3-0,184,False,Place <strong>draft</strong> below {section}.,Plaza la opción <strong>Borrador</strong> debajo de {section}.,Coloca la opción <strong>Borrador</strong> debajo de {section}.
+V2,Hindi-wave-6-1,95,False,Find <strong>wave</strong> in the footer of {document}.,{document} में <strong>तरंग</strong> खोजें।,{document} के पादलेख में <strong>तरंग</strong> खोजें।
+V3.1,Spanish-crane-3-0,184,False,Place <strong>crane</strong> below {section}.,Plaza la opción <strong>Grulla</strong> debajo de {section}.,Coloca la opción <strong>Grulla</strong> debajo de {section}.
+V3.1,Spanish-wave-10-1,99,True,Lock <strong>wave</strong> until {time}.,Bloquea la opción <strong>Onda</strong> hasta {time}.,Mantén la opción <strong>Onda</strong> bloqueada hasta {time}.
+V3.1,Hindi-star-8-1,55,False,Back up <b>star</b> once for {client}.,{client} के लिए <b>फ़िल्म सितारा</b> को एक पूर्वाझर करें।,{client} के लिए एक बार <b>फ़िल्म सितारा</b> का बैकअप लें।
+V2,Hindi-wave-1-1,73,False,Export <i>wave</i> from {space} without comments.,"{space} में <i>तरंग</i> एक्ट करें, कॉमेंट नहीं।",{space} से <i>तरंग</i> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-sample-6-0,88,True,Find <b>sample</b> in the footer of {document}.,Busca la opción <b>Muestra de audio</b> en el pie de página de {document}.,Busca la opción <b>Muestra de audio</b> en el pie de página de {document}.
+V3.1,Spanish-wave-11-1,201,True,Unlock <strong>wave</strong> at {time}.,Desbloquea la opción <strong>Onda</strong> a {time}.,Desbloquea la opción <strong>Onda</strong> a las {time}.
+V2,Hindi-wave-8-0,45,False,Back up <strong>wave</strong> once for {client}.,{client} के लिए <strong>लहर</strong> एक बाक़ups तैयार करें।,{client} के लिए एक बार <strong>लहर</strong> का बैकअप लें।
+V3.1,Hindi-wave-7-1,97,True,Find <strong>wave</strong> in the header of {document}.,{document} के हीडर में <strong>तरंग</strong> खोजें।,{document} के शीर्षलेख में <strong>तरंग</strong> खोजें।
+V3.1,Spanish-draft-4-0,121,True,Notify {admin} when <b>draft</b> is available.,Notifica a {admin} cuando está disponible la opción <b>Borrador</b>.,Avisa a {admin} cuando la opción <b>Borrador</b> esté disponible.
+V3.1,Hindi-crane-10-1,109,False,Lock <i>crane</i> until {time}.,<i>क्रेन</i> को {time} से जाहाज करें।,<i>क्रेन</i> को {time} तक लॉक रखें।
+V3.1,Hindi-crane-2-0,180,False,Place <i>crane</i> above {section}.,{section} से <i>सारस</i> को याद हें।,<i>सारस</i> को {section} के ऊपर रखें।
+V2,Spanish-star-8-0,32,False,Back up <em>star</em> once for {client}.,Copia los archivos de seguridad de la opción <em>Estrella</em> para {client}.,Haz una copia de seguridad de la opción <em>Estrella</em> una vez para {client}.
+V3.1,Hindi-crane-1-1,84,False,Export <strong>crane</strong> from {space} without comments.,{space} में <strong>क्रेन</strong> को साझाहत ही ने को कोशिश करें।,{space} से <strong>क्रेन</strong> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Hindi-wave-6-1,94,True,Find <strong>wave</strong> in the footer of {document}.,{document} के फुटर में <strong>तरंग</strong> खोजें।,{document} के पादलेख में <strong>तरंग</strong> खोजें।
+V3.1,Spanish-match-4-1,121,True,Notify {admin} when <i>match</i> is available.,Notifica a {admin} cuando está disponible la opción <i>Coincidencia</i>.,Avisa a {admin} cuando la opción <i>Coincidencia</i> esté disponible.
+V2,Spanish-star-11-0,201,True,Unlock <b>star</b> at {time}.,Desbloquea la opción <b>Estrella</b> a {time}.,Desbloquea la opción <b>Estrella</b> a las {time}.
+V2,Spanish-draft-4-0,123,True,Notify {admin} when <b>draft</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Borrador</b>.,Avisa a {admin} cuando la opción <b>Borrador</b> esté disponible.
+V3.1,Spanish-match-6-1,89,True,Find <b>match</b> in the footer of {document}.,Busca la opción <b>Coincidencia</b> en el pie de {document}.,Busca la opción <b>Coincidencia</b> en el pie de página de {document}.
+V3.1,Hindi-match-11-0,204,False,Unlock <strong>match</strong> at {time}.,<strong>मैच</strong> को {time} से अनलॉक करें।,{time} पर <strong>मैच</strong> को अनलॉक करें।
+V2,Spanish-wave-5-0,148,True,Notify {admin} when <i>wave</i> is unavailable.,Notifica a {admin} cuando la opción <i>Ola</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Ola</i> no esté disponible.
+V2,Spanish-wave-6-1,88,True,Find <em>wave</em> in the footer of {document}.,Busca la opción <em>Onda</em> en el pie de página de {document}.,Busca la opción <em>Onda</em> en el pie de página de {document}.
+V3.1,Hindi-crane-5-1,155,False,Notify {admin} when <em>crane</em> is unavailable.,{admin} को <em>क्रेन</em> को अपना करने से अनाजुर प्रास के समुप्रति सूचना दें।,<em>क्रेन</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Spanish-sample-9-0,3,False,Back up <strong>sample</strong> daily for {client}.,Guarda las opciones <strong>Muestra de audio</strong> diariamente para {client}.,Haz una copia de seguridad de la opción <strong>Muestra de audio</strong> a diario para {client}.
+V3.1,Spanish-sample-7-1,96,True,Find <b>sample</b> in the header of {document}.,Busca la opción <b>Muestra estadística</b> en la cabecera de {document}.,Busca la opción <b>Muestra estadística</b> en el encabezado de {document}.
+V3.1,Hindi-draft-4-0,127,False,Notify {admin} when <em>draft</em> is available.,{admin} के लिए <em>मसौदा</em> को चिह्नित करें।,<em>मसौदा</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-star-5-1,164,False,Notify {admin} when <strong>star</strong> is unavailable.,{admin} को <strong>फ़िल्म सितारा</strong> नहीं हो सका जाँचें।,<strong>फ़िल्म सितारा</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-sample-6-1,95,False,Find <i>sample</i> in the footer of {document}.,{document} में <i>नमूना समूह</i> खोजें।,{document} के पादलेख में <i>नमूना समूह</i> खोजें।
+V3.1,Hindi-crane-0-0,60,False,Export <strong>crane</strong> from {space} with comments.,<strong>सारस</strong> को {space} में कोमेंट सहेजें।,{space} से <strong>सारस</strong> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-match-0-0,61,False,Export <b>match</b> from {space} with comments.,{space} में <b>मैच</b> एक्ट करें।,{space} से <b>मैच</b> को टिप्पणियों सहित निर्यात करें।
+V3.1,Hindi-wave-9-0,10,False,Back up <strong>wave</strong> daily for {client}.,<strong>लहर</strong> को {client} के लिए <strong>हटाव पूर्ना</strong> करें।,{client} के लिए रोज़ <strong>लहर</strong> का बैकअप लें।
+V2,Spanish-match-3-0,184,False,Place <b>match</b> below {section}.,Plaza la opción <b>Partido</b> debajo de {section}.,Coloca la opción <b>Partido</b> debajo de {section}.
+V3.1,Hindi-star-3-1,191,False,Place <strong>star</strong> below {section}.,{section} से <strong>फ़िल्म सितारा</strong> को यादुर्ज करें।,<strong>फ़िल्म सितारा</strong> को {section} के नीचे रखें।
+V3.1,Hindi-crane-4-1,126,False,Notify {admin} when <em>crane</em> is available.,{admin} के लिए <em>क्रेन</em> को अपना करने से साथ हुए।,<em>क्रेन</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-wave-10-1,102,False,Lock <strong>wave</strong> until {time}.,Fija la opción <strong>Onda</strong> hasta {time}.,Mantén la opción <strong>Onda</strong> bloqueada hasta {time}.
+V3.1,Spanish-star-10-0,99,True,Lock <b>star</b> until {time}.,Bloquea la opción <b>Estrella</b> hasta {time}.,Mantén la opción <b>Estrella</b> bloqueada hasta {time}.
+V3.1,Hindi-match-7-1,97,True,Find <em>match</em> in the header of {document}.,{document} के हीडर में <em>मिलान</em> खोजें।,{document} के शीर्षलेख में <em>मिलान</em> खोजें।
+V3.1,Spanish-draft-0-1,59,True,Export <b>draft</b> from {space} with comments.,Exporta la opción <b>Corriente de aire</b> de {space} con comentarios.,Exporta la opción <b>Corriente de aire</b> de {space} con comentarios.
+V3.1,Spanish-match-10-0,99,True,Lock <b>match</b> until {time}.,Bloquea la opción <b>Partido</b> hasta {time}.,Mantén la opción <b>Partido</b> bloqueada hasta {time}.
+V2,Hindi-draft-6-1,95,False,Find <i>draft</i> in the footer of {document}.,{document} में <i>हवा का झोंका</i> खोजें।,{document} के पादलेख में <i>हवा का झोंका</i> खोजें।
+V2,Hindi-wave-11-0,207,False,Unlock <b>wave</b> at {time}.,{time} में <b>लहर</b> खोलें।,{time} पर <b>लहर</b> को अनलॉक करें।
+V2,Hindi-sample-9-1,23,False,Back up <b>sample</b> daily for {client}.,{client} के लिए <b>नमूना समूह</b> दरेजी में बैकअप लेएँ।,{client} के लिए रोज़ <b>नमूना समूह</b> का बैकअप लें।
+V2,Spanish-wave-8-0,36,False,Back up <i>wave</i> once for {client}.,Copia y guarda una versión de la opción <i>Ola</i> para {client}.,Haz una copia de seguridad de la opción <i>Ola</i> una vez para {client}.
+V3.1,Hindi-star-2-0,181,False,Place <strong>star</strong> above {section}.,{section} से <strong>तारा</strong> को रखें।,<strong>तारा</strong> को {section} के ऊपर रखें।
+V3.1,Hindi-match-2-0,179,False,Place <em>match</em> above {section}.,{section} से <em>मैच</em> को उसे डुलें।,<em>मैच</em> को {section} के ऊपर रखें।
+V2,Hindi-sample-3-0,198,False,Place <strong>sample</strong> below {section}.,{section} से <strong>ध्वनि नमूना</strong> ले जाएँ।,<strong>ध्वनि नमूना</strong> को {section} के नीचे रखें।
+V2,Spanish-crane-11-0,201,True,Unlock <i>crane</i> at {time}.,Desbloquea la opción <i>Grulla</i> a {time}.,Desbloquea la opción <i>Grulla</i> a las {time}.
+V2,Spanish-draft-11-0,201,True,Unlock <em>draft</em> at {time}.,Desbloquea la opción <em>Borrador</em> a {time}.,Desbloquea la opción <em>Borrador</em> a las {time}.
+V3.1,Spanish-star-5-0,147,True,Notify {admin} when <em>star</em> is unavailable.,Notifica a {admin} cuando la opción <em>Estrella</em> no está disponible.,Avisa a {admin} cuando la opción <em>Estrella</em> no esté disponible.
+V2,Hindi-sample-9-0,21,False,Back up <b>sample</b> daily for {client}.,{client} के लिए <b>ध्वनि नमूना</b> दरेजी प्राति रखें।,{client} के लिए रोज़ <b>ध्वनि नमूना</b> का बैकअप लें।
+V3.1,Hindi-wave-10-1,114,False,Lock <b>wave</b> until {time}.,<b>तरंग</b> को {time} से बढ़ते तक बंद रखें।,<b>तरंग</b> को {time} तक लॉक रखें।
+V3.1,Hindi-star-7-0,97,True,Find <i>star</i> in the header of {document}.,{document} के हीडर में <i>तारा</i> खोजें।,{document} के शीर्षलेख में <i>तारा</i> खोजें।
+V2,Hindi-match-9-1,28,False,Back up <i>match</i> daily for {client}.,{client} के लिए <i>मिलान</i> दिने बाद प्रति रखें।,{client} के लिए रोज़ <i>मिलान</i> का बैकअप लें।
+V3.1,Spanish-star-6-0,88,True,Find <i>star</i> in the footer of {document}.,Busca la opción <i>Estrella</i> en el pie de página de {document}.,Busca la opción <i>Estrella</i> en el pie de página de {document}.
+V3.1,Hindi-draft-9-1,18,False,Back up <strong>draft</strong> daily for {client}.,{client} के लिए <strong>हवा का झोंका</strong> को दिनाले को पूर्वातिका रेखा बनाएँ।,{client} के लिए रोज़ <strong>हवा का झोंका</strong> का बैकअप लें।
+V3.1,Spanish-crane-2-0,168,False,Place <strong>crane</strong> above {section}.,Plaza la opción <strong>Grulla</strong> sobre {section}.,Coloca la opción <strong>Grulla</strong> encima de {section}.
+V2,Spanish-wave-7-1,96,True,Find <em>wave</em> in the header of {document}.,Busca la opción <em>Onda</em> en la cabecera de {document}.,Busca la opción <em>Onda</em> en el encabezado de {document}.
+V3.1,Hindi-star-11-1,205,False,Unlock <strong>star</strong> at {time}.,<strong>फ़िल्म सितारा</strong> को {time} से अनिकल करें।,{time} पर <strong>फ़िल्म सितारा</strong> को अनलॉक करें।
+V2,Spanish-match-4-0,122,True,Notify {admin} when <i>match</i> is available.,Notifica a {admin} cuando esté disponible <i>Partido</i>.,Avisa a {admin} cuando la opción <i>Partido</i> esté disponible.
+V3.1,Spanish-draft-6-1,88,True,Find <b>draft</b> in the footer of {document}.,Busca la opción <b>Corriente de aire</b> en el pie de página de {document}.,Busca la opción <b>Corriente de aire</b> en el pie de página de {document}.
+V3.1,Hindi-wave-3-1,193,False,Place <strong>wave</strong> below {section}.,{section} से <strong>तरंग</strong> को याहे रखें।,<strong>तरंग</strong> को {section} के नीचे रखें।
+V3.1,Spanish-star-2-1,167,False,Place <strong>star</strong> above {section}.,Plaza la opción <strong>Estrella de cine</strong> arriba de {section}.,Coloca la opción <strong>Estrella de cine</strong> encima de {section}.
+V3.1,Hindi-match-0-1,69,False,Export <b>match</b> from {space} with comments.,{space} में <b>मिलान</b> को सहेजेँ।,{space} से <b>मिलान</b> को टिप्पणियों सहित निर्यात करें।
+V3.1,Spanish-draft-6-0,88,True,Find <b>draft</b> in the footer of {document}.,Busca la opción <b>Borrador</b> en el pie de página de {document}.,Busca la opción <b>Borrador</b> en el pie de página de {document}.
+V2,Spanish-draft-7-1,96,True,Find <b>draft</b> in the header of {document}.,Busca la opción <b>Corriente de aire</b> en la cabecera de {document}.,Busca la opción <b>Corriente de aire</b> en el encabezado de {document}.
+V3.1,Hindi-star-10-0,104,False,Lock <strong>star</strong> until {time}.,<strong>तारा</strong> को {time} से जाह़र्यता करें।,<strong>तारा</strong> को {time} तक लॉक रखें।
+V2,Hindi-sample-5-0,154,False,Notify {admin} when <b>sample</b> is unavailable.,{admin} को <b>ध्वनि नमूना</b> की तुलने करें जाएँ।,<b>ध्वनि नमूना</b> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-wave-10-0,108,False,Lock <b>wave</b> until {time}.,<b>लहर</b> को {time} से जाहां तक बंद रोकें।,<b>लहर</b> को {time} तक लॉक रखें।
+V3.1,Spanish-wave-6-1,89,True,Find <em>wave</em> in the footer of {document}.,Busca la opción <em>Onda</em> en el pie de {document}.,Busca la opción <em>Onda</em> en el pie de página de {document}.
+V2,Hindi-sample-10-0,117,False,Lock <strong>sample</strong> until {time}.,{time} को दरिका करें <strong>ध्वनि नमूना</strong>।,<strong>ध्वनि नमूना</strong> को {time} तक लॉक रखें।
+V3.1,Spanish-sample-1-1,71,True,Export <strong>sample</strong> from {space} without comments.,Exporta la opción <strong>Muestra estadística</strong> de {space} sin comentarios.,Exporta la opción <strong>Muestra estadística</strong> de {space} sin comentarios.
+V3.1,Spanish-wave-0-0,59,True,Export <em>wave</em> from {space} with comments.,Exporta la opción <em>Ola</em> de {space} con comentarios.,Exporta la opción <em>Ola</em> de {space} con comentarios.
+V2,Spanish-sample-1-0,71,True,Export <strong>sample</strong> from {space} without comments.,Exporta la opción <strong>Muestra de audio</strong> de {space} sin comentarios.,Exporta la opción <strong>Muestra de audio</strong> de {space} sin comentarios.
+V2,Hindi-crane-8-0,44,False,Back up <b>crane</b> once for {client}.,{client} के लिए <b>सारस</b> एक प्रति रखें।,{client} के लिए एक बार <b>सारस</b> का बैकअप लें।
+V3.1,Spanish-crane-0-1,59,True,Export <b>crane</b> from {space} with comments.,Exporta la opción <b>Grúa</b> de {space} con comentarios.,Exporta la opción <b>Grúa</b> de {space} con comentarios.
+V3.1,Spanish-crane-10-0,99,True,Lock <i>crane</i> until {time}.,Bloquea la opción <i>Grulla</i> hasta {time}.,Mantén la opción <i>Grulla</i> bloqueada hasta {time}.
+V2,Spanish-wave-8-1,30,False,Back up <i>wave</i> once for {client}.,Copia los archivos <i>Onda</i> una vez para {client}.,Haz una copia de seguridad de la opción <i>Onda</i> una vez para {client}.
+V3.1,Hindi-sample-6-0,92,False,Find <i>sample</i> in the footer of {document}.,{document} के फुटर के साथ <i>ध्वनि नमूना</i> खोजें।,{document} के पादलेख में <i>ध्वनि नमूना</i> खोजें।
+V2,Hindi-crane-3-1,195,False,Place <i>crane</i> below {section}.,{section} से <i>क्रेन</i> डालें।,<i>क्रेन</i> को {section} के नीचे रखें।
+V3.1,Hindi-star-6-0,93,False,Find <i>star</i> in the footer of {document}.,{document} के फुटर के ही <i>तारा</i> खोजें।,{document} के पादलेख में <i>तारा</i> खोजें।
+V2,Spanish-crane-9-0,9,False,Back up <em>crane</em> daily for {client}.,Guarda una copia de seguridad de la opción <em>Grulla</em> para {client}.,Haz una copia de seguridad de la opción <em>Grulla</em> a diario para {client}.
+V3.1,Hindi-wave-11-0,202,False,Unlock <b>wave</b> at {time}.,<b>लहर</b> को {time} में अनिकल करें।,{time} पर <b>लहर</b> को अनलॉक करें।
+V2,Spanish-star-9-0,2,False,Back up <em>star</em> daily for {client}.,Guarda la opción <em>Estrella</em> diariamente para {client}.,Haz una copia de seguridad de la opción <em>Estrella</em> a diario para {client}.
+V3.1,Hindi-star-0-1,62,False,Export <em>star</em> from {space} with comments.,{space} में <em>फ़िल्म सितारा</em> को समसायते सहेजें।,{space} से <em>फ़िल्म सितारा</em> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-crane-6-0,95,False,Find <i>crane</i> in the footer of {document}.,{document} में <i>सारस</i> खोजें।,{document} के पादलेख में <i>सारस</i> खोजें।
+V2,Spanish-sample-4-1,123,True,Notify {admin} when <i>sample</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Muestra estadística</i>.,Avisa a {admin} cuando la opción <i>Muestra estadística</i> esté disponible.
+V2,Hindi-draft-8-0,50,False,Back up <strong>draft</strong> once for {client}.,{client} के लिए <strong>मसौदा</strong> की एक बैकअप ले जाएँ।,{client} के लिए एक बार <strong>मसौदा</strong> का बैकअप लें।
+V3.1,Hindi-star-5-0,150,False,Notify {admin} when <strong>star</strong> is unavailable.,<strong>तारा</strong> को उपलेहन करेंे के लिए {admin} को नोटिफिकेशन दें।,<strong>तारा</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-draft-5-1,157,False,Notify {admin} when <em>draft</em> is unavailable.,{admin} को <em>हवा का झोंका</em> को अपना केवल न करें।,<em>हवा का झोंका</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-sample-11-0,205,False,Unlock <strong>sample</strong> at {time}.,<strong>ध्वनि नमूना</strong> को {time} से अनिकल करें।,{time} पर <strong>ध्वनि नमूना</strong> को अनलॉक करें।
+V2,Spanish-wave-4-1,122,True,Notify {admin} when <i>wave</i> is available.,Notifica a {admin} cuando esté disponible <i>Onda</i>.,Avisa a {admin} cuando la opción <i>Onda</i> esté disponible.
+V2,Spanish-match-7-0,96,True,Find <b>match</b> in the header of {document}.,Busca la opción <b>Partido</b> en la cabecera de {document}.,Busca la opción <b>Partido</b> en el encabezado de {document}.
+V2,Spanish-crane-1-1,71,True,Export <b>crane</b> from {space} without comments.,Exporta la opción <b>Grúa</b> de {space} sin comentarios.,Exporta la opción <b>Grúa</b> de {space} sin comentarios.
+V3.1,Spanish-wave-5-1,147,True,Notify {admin} when <i>wave</i> is unavailable.,Notifica a {admin} cuando la opción <i>Onda</i> no está disponible.,Avisa a {admin} cuando la opción <i>Onda</i> no esté disponible.
+V2,Spanish-crane-8-0,38,False,Back up <em>crane</em> once for {client}.,Guarda una copia de seguridad de la opción <em>Grulla</em> para {client}.,Haz una copia de seguridad de la opción <em>Grulla</em> una vez para {client}.
+V3.1,Hindi-sample-9-1,11,False,Back up <b>sample</b> daily for {client}.,<b>नमूना समूह</b> को {client} के लिए दर्ज को प्रति रखें।,{client} के लिए रोज़ <b>नमूना समूह</b> का बैकअप लें।
+V3.1,Spanish-sample-8-1,38,False,Back up <strong>sample</strong> once for {client}.,Guarda una copia de seguridad de la opción <strong>Muestra estadística</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra estadística</strong> una vez para {client}.
+V3.1,Hindi-sample-5-0,158,False,Notify {admin} when <b>sample</b> is unavailable.,{admin} को <b>ध्वनि नमूना</b> को उपलब नह्दे तो नोटिफिकेशन दें।,<b>ध्वनि नमूना</b> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-match-2-1,181,False,Place <em>match</em> above {section}.,{section} से <em>मिलान</em> को रखें।,<em>मिलान</em> को {section} के ऊपर रखें।
+V2,Hindi-match-8-1,49,False,Back up <i>match</i> once for {client}.,{client} के लिए <i>मिलान</i> की एक बैकअप ले करें।,{client} के लिए एक बार <i>मिलान</i> का बैकअप लें।
+V2,Spanish-star-1-1,71,True,Export <strong>star</strong> from {space} without comments.,Exporta la opción <strong>Estrella de cine</strong> de {space} sin comentarios.,Exporta la opción <strong>Estrella de cine</strong> de {space} sin comentarios.
+V3.1,Spanish-match-2-1,167,False,Place <b>match</b> above {section}.,Plaza la opción <b>Coincidencia</b> arriba de {section}.,Coloca la opción <b>Coincidencia</b> encima de {section}.
+V3.1,Hindi-star-5-1,149,False,Notify {admin} when <strong>star</strong> is unavailable.,<strong>फ़िल्म सितारा</strong> को उपलादने के लिए {admin} को नोटिफिकेशन दें।,<strong>फ़िल्म सितारा</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-sample-9-0,9,False,Back up <strong>sample</strong> daily for {client}.,Guarda una copia de seguridad de la opción <strong>Muestra de audio</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra de audio</strong> a diario para {client}.
+V2,Hindi-wave-6-0,95,False,Find <strong>wave</strong> in the footer of {document}.,{document} में <strong>लहर</strong> खोजें।,{document} के पादलेख में <strong>लहर</strong> खोजें।
+V2,Hindi-match-8-0,49,False,Back up <i>match</i> once for {client}.,{client} के लिए <i>मैच</i> की एक बैकअप ले करें।,{client} के लिए एक बार <i>मैच</i> का बैकअप लें।
+V2,Hindi-draft-2-1,182,False,Place <strong>draft</strong> above {section}.,{section} से <strong>हवा का झोंका</strong> डालें।,<strong>हवा का झोंका</strong> को {section} के ऊपर रखें।
+V3.1,Hindi-match-6-1,94,True,Find <em>match</em> in the footer of {document}.,{document} के फुटर में <em>मिलान</em> खोजें।,{document} के पादलेख में <em>मिलान</em> खोजें।
+V3.1,Hindi-sample-6-1,92,False,Find <i>sample</i> in the footer of {document}.,{document} के फुटर के साथ <i>नमूना समूह</i> खोजें।,{document} के पादलेख में <i>नमूना समूह</i> खोजें।
+V2,Spanish-wave-3-0,184,False,Place <strong>wave</strong> below {section}.,Plaza la opción <strong>Ola</strong> debajo de {section}.,Coloca la opción <strong>Ola</strong> debajo de {section}.
+V2,Spanish-draft-6-1,88,True,Find <b>draft</b> in the footer of {document}.,Busca la opción <b>Corriente de aire</b> en el pie de página de {document}.,Busca la opción <b>Corriente de aire</b> en el pie de página de {document}.
+V3.1,Hindi-sample-7-1,97,True,Find <i>sample</i> in the header of {document}.,{document} के हीडर में <i>नमूना समूह</i> खोजें।,{document} के शीर्षलेख में <i>नमूना समूह</i> खोजें।
+V2,Spanish-star-4-0,123,True,Notify {admin} when <em>star</em> is available.,Notifica a {admin} cuando esté disponible la opción <em>Estrella</em>.,Avisa a {admin} cuando la opción <em>Estrella</em> esté disponible.
+V2,Spanish-draft-11-1,201,True,Unlock <em>draft</em> at {time}.,Desbloquea la opción <em>Corriente de aire</em> a {time}.,Desbloquea la opción <em>Corriente de aire</em> a las {time}.
+V2,Hindi-draft-10-1,118,False,Lock <b>draft</b> until {time}.,{time} को वर्तने के लिए <b>हवा का झोंका</b> लॉक करें।,<b>हवा का झोंका</b> को {time} तक लॉक रखें।
+V2,Hindi-wave-11-1,207,False,Unlock <b>wave</b> at {time}.,{time} में <b>तरंग</b> खोलें।,{time} पर <b>तरंग</b> को अनलॉक करें।
+V3.1,Spanish-sample-0-1,59,True,Export <strong>sample</strong> from {space} with comments.,Exporta la opción <strong>Muestra estadística</strong> de {space} con comentarios.,Exporta la opción <strong>Muestra estadística</strong> de {space} con comentarios.
+V3.1,Hindi-match-5-1,160,False,Notify {admin} when <em>match</em> is unavailable.,{admin} को <em>मिलान</em> को उपलेह करें।,<em>मिलान</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-draft-1-0,71,True,Export <b>draft</b> from {space} without comments.,Exporta la opción <b>Borrador</b> de {space} sin comentarios.,Exporta la opción <b>Borrador</b> de {space} sin comentarios.
+V2,Hindi-draft-9-1,26,False,Back up <strong>draft</strong> daily for {client}.,{client} के लिए <strong>हवा का झोंका</strong> दिना बाक अप कीते गे हैं।,{client} के लिए रोज़ <strong>हवा का झोंका</strong> का बैकअप लें।
+V2,Spanish-draft-10-0,101,False,Lock <em>draft</em> until {time}.,Cierra la opción <em>Borrador</em> hasta {time}.,Mantén la opción <em>Borrador</em> bloqueada hasta {time}.
+V2,Spanish-match-4-1,123,True,Notify {admin} when <i>match</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Coincidencia</i>.,Avisa a {admin} cuando la opción <i>Coincidencia</i> esté disponible.
+V2,Spanish-draft-8-1,36,False,Back up <b>draft</b> once for {client}.,Copia y guarda una versión de la opción <b>Corriente de aire</b> para {client}.,Haz una copia de seguridad de la opción <b>Corriente de aire</b> una vez para {client}.
+V3.1,Hindi-crane-5-0,160,False,Notify {admin} when <em>crane</em> is unavailable.,{admin} को <em>सारस</em> को उपलेह करें।,<em>सारस</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-match-11-1,204,False,Unlock <strong>match</strong> at {time}.,<strong>मिलान</strong> को {time} से अनलॉक करें।,{time} पर <strong>मिलान</strong> को अनलॉक करें।
+V3.1,Hindi-wave-5-1,151,False,Notify {admin} when <strong>wave</strong> is unavailable.,<strong>तरंग</strong> को उपलेहन करें।,<strong>तरंग</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Spanish-sample-4-0,121,True,Notify {admin} when <i>sample</i> is available.,Notifica a {admin} cuando está disponible la opción <i>Muestra de audio</i>.,Avisa a {admin} cuando la opción <i>Muestra de audio</i> esté disponible.
+V3.1,Hindi-draft-3-0,189,False,Place <strong>draft</strong> below {section}.,{section} से <strong>मसौदा</strong> को याद करें।,<strong>मसौदा</strong> को {section} के नीचे रखें।
+V3.1,Spanish-draft-7-0,96,True,Find <b>draft</b> in the header of {document}.,Busca la opción <b>Borrador</b> en la cabecera de {document}.,Busca la opción <b>Borrador</b> en el encabezado de {document}.
+V2,Hindi-crane-9-1,24,False,Back up <b>crane</b> daily for {client}.,{client} के लिए <b>क्रेन</b> दर्कजी प्रतिक्ति करें।,{client} के लिए रोज़ <b>क्रेन</b> का बैकअप लें।
+V2,Spanish-star-1-0,71,True,Export <strong>star</strong> from {space} without comments.,Exporta la opción <strong>Estrella</strong> de {space} sin comentarios.,Exporta la opción <strong>Estrella</strong> de {space} sin comentarios.
+V2,Hindi-sample-11-0,207,False,Unlock <strong>sample</strong> at {time}.,{time} में <strong>ध्वनि नमूना</strong> खोलें।,{time} पर <strong>ध्वनि नमूना</strong> को अनलॉक करें।
+V3.1,Spanish-draft-3-1,184,False,Place <strong>draft</strong> below {section}.,Plaza la opción <strong>Corriente de aire</strong> debajo de {section}.,Coloca la opción <strong>Corriente de aire</strong> debajo de {section}.
+V3.1,Spanish-star-8-0,38,False,Back up <em>star</em> once for {client}.,Guarda una copia de seguridad de la opción <em>Estrella</em> para {client}.,Haz una copia de seguridad de la opción <em>Estrella</em> una vez para {client}.
+V3.1,Spanish-sample-2-1,167,False,Place <i>sample</i> above {section}.,Plaza la opción <i>Muestra estadística</i> arriba de {section}.,Coloca la opción <i>Muestra estadística</i> encima de {section}.
+V2,Spanish-wave-10-0,102,False,Lock <strong>wave</strong> until {time}.,Fija la opción <strong>Ola</strong> hasta {time}.,Mantén la opción <strong>Ola</strong> bloqueada hasta {time}.
+V3.1,Spanish-match-8-1,38,False,Back up <i>match</i> once for {client}.,Guarda una copia de seguridad de la opción <i>Coincidencia</i> para {client}.,Haz una copia de seguridad de la opción <i>Coincidencia</i> una vez para {client}.
+V3.1,Hindi-draft-1-0,86,False,Export <em>draft</em> from {space} without comments.,{space} से <em>मसौदा</em> को सहेजे के लिए कोमेंट हिनाएँ।,{space} से <em>मसौदा</em> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-wave-2-0,176,False,Place <strong>wave</strong> above {section}.,{section} से <strong>लहर</strong> की तुलना करें।,<strong>लहर</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-draft-5-0,147,True,Notify {admin} when <b>draft</b> is unavailable.,Notifica a {admin} cuando la opción <b>Borrador</b> no está disponible.,Avisa a {admin} cuando la opción <b>Borrador</b> no esté disponible.
+V2,Hindi-crane-2-1,173,False,Place <i>crane</i> above {section}.,{section} को <i>क्रेन</i> ऊपर ले जाएँ।,<i>क्रेन</i> को {section} के ऊपर रखें।
+V2,Hindi-match-6-0,95,False,Find <em>match</em> in the footer of {document}.,{document} में <em>मैच</em> खोजें।,{document} के पादलेख में <em>मैच</em> खोजें।
+V3.1,Hindi-wave-4-1,124,False,Notify {admin} when <strong>wave</strong> is available.,<strong>तरंग</strong> को साझा करें।,<strong>तरंग</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-wave-1-0,71,True,Export <em>wave</em> from {space} without comments.,Exporta la opción <em>Ola</em> de {space} sin comentarios.,Exporta la opción <em>Ola</em> de {space} sin comentarios.
+V2,Spanish-match-11-1,201,True,Unlock <b>match</b> at {time}.,Desbloquea la opción <b>Coincidencia</b> a {time}.,Desbloquea la opción <b>Coincidencia</b> a las {time}.
+V2,Spanish-crane-2-1,168,False,Place <strong>crane</strong> above {section}.,Plaza la opción <strong>Grúa</strong> sobre {section}.,Coloca la opción <strong>Grúa</strong> encima de {section}.
+V2,Spanish-star-7-1,96,True,Find <i>star</i> in the header of {document}.,Busca la opción <i>Estrella de cine</i> en la cabecera de {document}.,Busca la opción <i>Estrella de cine</i> en el encabezado de {document}.
+V3.1,Spanish-wave-0-1,59,True,Export <em>wave</em> from {space} with comments.,Exporta la opción <em>Onda</em> de {space} con comentarios.,Exporta la opción <em>Onda</em> de {space} con comentarios.
+V2,Hindi-crane-11-1,207,False,Unlock <i>crane</i> at {time}.,{time} में <i>क्रेन</i> खोलें।,{time} पर <i>क्रेन</i> को अनलॉक करें।
+V2,Hindi-draft-7-0,98,False,Find <i>draft</i> in the header of {document}.,{document} में <i>मसौदा</i> खोजें।,{document} के शीर्षलेख में <i>मसौदा</i> खोजें।
+V3.1,Spanish-match-9-1,9,False,Back up <i>match</i> daily for {client}.,Guarda una copia de seguridad de la opción <i>Coincidencia</i> para {client}.,Haz una copia de seguridad de la opción <i>Coincidencia</i> a diario para {client}.
+V3.1,Hindi-sample-3-0,197,False,Place <strong>sample</strong> below {section}.,{section} से <strong>ध्वनि नमूना</strong> रखें।,<strong>ध्वनि नमूना</strong> को {section} के नीचे रखें।
+V3.1,Hindi-wave-4-0,125,False,Notify {admin} when <strong>wave</strong> is available.,<strong>लहर</strong> को साझा होई पुने <strong>लेट</strong> को नोटिफिकेशन देएँ।,<strong>लहर</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-match-7-1,96,True,Find <b>match</b> in the header of {document}.,Busca la opción <b>Coincidencia</b> en la cabecera de {document}.,Busca la opción <b>Coincidencia</b> en el encabezado de {document}.
+V3.1,Hindi-crane-7-1,97,True,Find <i>crane</i> in the header of {document}.,{document} के हीडर में <i>क्रेन</i> खोजें।,{document} के शीर्षलेख में <i>क्रेन</i> खोजें।
+V3.1,Spanish-match-3-0,184,False,Place <b>match</b> below {section}.,Plaza la opción <b>Partido</b> debajo de {section}.,Coloca la opción <b>Partido</b> debajo de {section}.
+V2,Hindi-sample-1-1,76,False,Export <b>sample</b> from {space} without comments.,"{space} में <b>नमूना समूह</b> एक्ट करें, बाद़ना नहीं।",{space} से <b>नमूना समूह</b> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-star-2-1,169,True,Place <strong>star</strong> above {section}.,Posiciona la opción <strong>Estrella de cine</strong> arriba de {section}.,Coloca la opción <strong>Estrella de cine</strong> encima de {section}.
+V3.1,Spanish-crane-8-0,38,False,Back up <em>crane</em> once for {client}.,Guarda una copia de seguridad de la opción <em>Grulla</em> para {client}.,Haz una copia de seguridad de la opción <em>Grulla</em> una vez para {client}.
+V2,Spanish-sample-10-1,102,False,Lock <b>sample</b> until {time}.,Fija la opción <b>Muestra estadística</b> hasta {time}.,Mantén la opción <b>Muestra estadística</b> bloqueada hasta {time}.
+V3.1,Hindi-sample-3-1,194,False,Place <strong>sample</strong> below {section}.,{section} से <strong>नमूना समूह</strong> को रखें।,<strong>नमूना समूह</strong> को {section} के नीचे रखें।
+V3.1,Spanish-match-7-1,96,True,Find <b>match</b> in the header of {document}.,Busca la opción <b>Coincidencia</b> en la cabecera de {document}.,Busca la opción <b>Coincidencia</b> en el encabezado de {document}.
+V2,Hindi-draft-8-1,46,False,Back up <strong>draft</strong> once for {client}.,{client} के लिए <strong>हवा का झोंका</strong> एक बाक़ups लेँ।,{client} के लिए एक बार <strong>हवा का झोंका</strong> का बैकअप लें।
+V2,Spanish-match-1-1,71,True,Export <strong>match</strong> from {space} without comments.,Exporta la opción <strong>Coincidencia</strong> de {space} sin comentarios.,Exporta la opción <strong>Coincidencia</strong> de {space} sin comentarios.
+V2,Hindi-sample-0-0,61,False,Export <b>sample</b> from {space} with comments.,{space} में <b>ध्वनि नमूना</b> एक्ट करें।,{space} से <b>ध्वनि नमूना</b> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-star-10-1,119,False,Lock <strong>star</strong> until {time}.,{time} में <strong>फ़िल्म सितारा</strong> लॉक करें।,<strong>फ़िल्म सितारा</strong> को {time} तक लॉक रखें।
+V2,Hindi-draft-3-1,195,False,Place <strong>draft</strong> below {section}.,{section} से <strong>हवा का झोंका</strong> डालें।,<strong>हवा का झोंका</strong> को {section} के नीचे रखें।
+V3.1,Spanish-sample-1-0,71,True,Export <strong>sample</strong> from {space} without comments.,Exporta la opción <strong>Muestra de audio</strong> de {space} sin comentarios.,Exporta la opción <strong>Muestra de audio</strong> de {space} sin comentarios.
+V3.1,Hindi-match-0-0,63,False,Export <b>match</b> from {space} with comments.,{space} में <b>मैच</b> को समीक्षा करेंे के लिए Export करें।,{space} से <b>मैच</b> को टिप्पणियों सहित निर्यात करें।
+V3.1,Hindi-draft-11-0,205,False,Unlock <b>draft</b> at {time}.,<b>मसौदा</b> को {time} से अनिकल करें।,{time} पर <b>मसौदा</b> को अनलॉक करें।
+V3.1,Spanish-wave-6-0,89,True,Find <em>wave</em> in the footer of {document}.,Busca la opción <em>Ola</em> en el pie de {document}.,Busca la opción <em>Ola</em> en el pie de página de {document}.
+V2,Spanish-crane-4-1,123,True,Notify {admin} when <b>crane</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Grúa</b>.,Avisa a {admin} cuando la opción <b>Grúa</b> esté disponible.
+V2,Spanish-match-10-1,101,False,Lock <b>match</b> until {time}.,Cierra la opción <b>Coincidencia</b> hasta {time}.,Mantén la opción <b>Coincidencia</b> bloqueada hasta {time}.
+V3.1,Spanish-star-3-0,184,False,Place <strong>star</strong> below {section}.,Plaza la opción <strong>Estrella</strong> debajo de {section}.,Coloca la opción <strong>Estrella</strong> debajo de {section}.
+V3.1,Hindi-sample-10-0,113,False,Lock <strong>sample</strong> until {time}.,<strong>ध्वनि नमूना</strong> को {time} से बढ़ते तक को प्रतिरत रखें।,<strong>ध्वनि नमूना</strong> को {time} तक लॉक रखें।
+V3.1,Spanish-draft-1-0,71,True,Export <b>draft</b> from {space} without comments.,Exporta la opción <b>Borrador</b> de {space} sin comentarios.,Exporta la opción <b>Borrador</b> de {space} sin comentarios.
+V2,Spanish-star-2-0,171,True,Place <strong>star</strong> above {section}.,Posiciona la opción <strong>Estrella</strong> sobre {section}.,Coloca la opción <strong>Estrella</strong> encima de {section}.
+V2,Spanish-draft-2-0,167,False,Place <strong>draft</strong> above {section}.,Plaza la opción <strong>Borrador</strong> arriba de {section}.,Coloca la opción <strong>Borrador</strong> encima de {section}.
+V3.1,Hindi-draft-2-0,181,False,Place <strong>draft</strong> above {section}.,{section} से <strong>मसौदा</strong> को रखें।,<strong>मसौदा</strong> को {section} के ऊपर रखें।
+V2,Spanish-match-0-1,59,True,Export <strong>match</strong> from {space} with comments.,Exporta la opción <strong>Coincidencia</strong> de {space} con comentarios.,Exporta la opción <strong>Coincidencia</strong> de {space} con comentarios.
+V2,Hindi-draft-4-0,129,False,Notify {admin} when <em>draft</em> is available.,{admin} को <em>मसौदा</em> की तुलने का नोटिफिकेशन दिजाएँ।,<em>मसौदा</em> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-sample-3-1,184,False,Place <i>sample</i> below {section}.,Plaza la opción <i>Muestra estadística</i> debajo de {section}.,Coloca la opción <i>Muestra estadística</i> debajo de {section}.
+V3.1,Hindi-star-3-0,190,False,Place <strong>star</strong> below {section}.,{section} से <strong>तारा</strong> को यादुर के तल रखें।,<strong>तारा</strong> को {section} के नीचे रखें।
+V3.1,Spanish-match-5-0,147,True,Notify {admin} when <i>match</i> is unavailable.,Notifica a {admin} cuando la opción <i>Partido</i> no está disponible.,Avisa a {admin} cuando la opción <i>Partido</i> no esté disponible.
+V3.1,Hindi-crane-6-0,94,True,Find <i>crane</i> in the footer of {document}.,{document} के फुटर में <i>सारस</i> खोजें।,{document} के पादलेख में <i>सारस</i> खोजें।
+V2,Hindi-match-1-0,75,False,Export <b>match</b> from {space} without comments.,"{space} में <b>मैच</b> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <b>मैच</b> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-wave-11-0,201,True,Unlock <strong>wave</strong> at {time}.,Desbloquea la opción <strong>Ola</strong> a {time}.,Desbloquea la opción <strong>Ola</strong> a las {time}.
+V2,Hindi-star-4-1,145,False,Notify {admin} when <strong>star</strong> is available.,{admin} को <strong>फ़िल्म सितारा</strong> बादले नोटिफिकेशन दिजाएँ।,<strong>फ़िल्म सितारा</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-draft-3-1,184,False,Place <strong>draft</strong> below {section}.,Plaza la opción <strong>Corriente de aire</strong> debajo de {section}.,Coloca la opción <strong>Corriente de aire</strong> debajo de {section}.
+V2,Hindi-star-1-0,75,False,Export <em>star</em> from {space} without comments.,"{space} में <em>तारा</em> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <em>तारा</em> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-sample-3-0,184,False,Place <i>sample</i> below {section}.,Plaza la opción <i>Muestra de audio</i> debajo de {section}.,Coloca la opción <i>Muestra de audio</i> debajo de {section}.
+V3.1,Hindi-crane-7-0,97,True,Find <i>crane</i> in the header of {document}.,{document} के हीडर में <i>सारस</i> खोजें।,{document} के शीर्षलेख में <i>सारस</i> खोजें।
+V2,Hindi-sample-2-0,183,False,Place <strong>sample</strong> above {section}.,{section} से <strong>ध्वनि नमूना</strong> बाद रखें।,<strong>ध्वनि नमूना</strong> को {section} के ऊपर रखें।
+V2,Hindi-draft-5-0,163,False,Notify {admin} when <em>draft</em> is unavailable.,{admin} को <em>मसौदा</em> नहीं में समाप्त हो जाएँ।,<em>मसौदा</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-draft-2-1,167,False,Place <strong>draft</strong> above {section}.,Plaza la opción <strong>Corriente de aire</strong> arriba de {section}.,Coloca la opción <strong>Corriente de aire</strong> encima de {section}.
+V3.1,Spanish-draft-2-1,167,False,Place <strong>draft</strong> above {section}.,Plaza la opción <strong>Corriente de aire</strong> arriba de {section}.,Coloca la opción <strong>Corriente de aire</strong> encima de {section}.
+V2,Spanish-match-1-0,71,True,Export <strong>match</strong> from {space} without comments.,Exporta la opción <strong>Partido</strong> de {space} sin comentarios.,Exporta la opción <strong>Partido</strong> de {space} sin comentarios.
+V2,Spanish-sample-2-0,169,True,Place <i>sample</i> above {section}.,Posiciona la opción <i>Muestra de audio</i> arriba de {section}.,Coloca la opción <i>Muestra de audio</i> encima de {section}.
+V2,Spanish-match-8-0,36,False,Back up <i>match</i> once for {client}.,Copia y guarda una versión de la opción <i>Partido</i> para {client}.,Haz una copia de seguridad de la opción <i>Partido</i> una vez para {client}.
+V2,Hindi-crane-4-1,143,False,Notify {admin} when <em>crane</em> is available.,{admin} को <em>क्रेन</em> बादल हो जाएँ।,<em>क्रेन</em> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-star-2-0,168,False,Place <strong>star</strong> above {section}.,Plaza la opción <strong>Estrella</strong> sobre {section}.,Coloca la opción <strong>Estrella</strong> encima de {section}.
+V3.1,Spanish-star-3-1,184,False,Place <strong>star</strong> below {section}.,Plaza la opción <strong>Estrella de cine</strong> debajo de {section}.,Coloca la opción <strong>Estrella de cine</strong> debajo de {section}.
+V2,Hindi-match-9-0,28,False,Back up <i>match</i> daily for {client}.,{client} के लिए <i>मैच</i> दिने बाद प्रति रखें।,{client} के लिए रोज़ <i>मैच</i> का बैकअप लें।
+V3.1,Hindi-match-4-1,136,False,Notify {admin} when <em>match</em> is available.,{admin} को <em>मिलान</em> को होई साझ करें।,<em>मिलान</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-crane-9-1,5,False,Back up <em>crane</em> daily for {client}.,Guarda una copia de <em>Grúa</em> para {client}.,Haz una copia de seguridad de la opción <em>Grúa</em> a diario para {client}.
+V3.1,Spanish-sample-11-1,201,True,Unlock <b>sample</b> at {time}.,Desbloquea la opción <b>Muestra estadística</b> a {time}.,Desbloquea la opción <b>Muestra estadística</b> a las {time}.
+V3.1,Hindi-star-6-1,91,False,Find <i>star</i> in the footer of {document}.,{document} के फुटर के जीते <i>फ़िल्म सितारा</i> खोजें।,{document} के पादलेख में <i>फ़िल्म सितारा</i> खोजें।
+V2,Spanish-sample-1-1,71,True,Export <strong>sample</strong> from {space} without comments.,Exporta la opción <strong>Muestra estadística</strong> de {space} sin comentarios.,Exporta la opción <strong>Muestra estadística</strong> de {space} sin comentarios.
+V2,Hindi-match-5-0,161,False,Notify {admin} when <em>match</em> is unavailable.,{admin} को <em>मैच</em> नहीं मिले जाएँ।,<em>मैच</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-draft-0-1,69,False,Export <em>draft</em> from {space} with comments.,{space} में <em>हवा का झोंका</em> को सहेजेँ।,{space} से <em>हवा का झोंका</em> को टिप्पणियों सहित निर्यात करें।
+V2,Spanish-star-6-0,88,True,Find <i>star</i> in the footer of {document}.,Busca la opción <i>Estrella</i> en el pie de página de {document}.,Busca la opción <i>Estrella</i> en el pie de página de {document}.
+V2,Hindi-sample-2-1,175,False,Place <strong>sample</strong> above {section}.,{section} से <strong>नमूना समूह</strong> की तहीँ ले जाएँ।,<strong>नमूना समूह</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-crane-4-1,123,True,Notify {admin} when <b>crane</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Grúa</b>.,Avisa a {admin} cuando la opción <b>Grúa</b> esté disponible.
+V2,Spanish-crane-8-1,37,False,Back up <em>crane</em> once for {client}.,Guarda una copia de <em>Grúa</em> para {client}.,Haz una copia de seguridad de la opción <em>Grúa</em> una vez para {client}.
+V3.1,Hindi-sample-1-0,80,False,Export <b>sample</b> from {space} without comments.,{space} में <b>ध्वनि नमूना</b> को सहेजेँ।,{space} से <b>ध्वनि नमूना</b> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Spanish-crane-5-0,147,True,Notify {admin} when <b>crane</b> is unavailable.,Notifica a {admin} cuando la opción <b>Grulla</b> no está disponible.,Avisa a {admin} cuando la opción <b>Grulla</b> no esté disponible.
+V2,Hindi-crane-8-1,58,False,Back up <b>crane</b> once for {client}.,{client} के लिए <b>क्रेन</b> को पासडार जाँचें।,{client} के लिए एक बार <b>क्रेन</b> का बैकअप लें।
+V2,Spanish-wave-9-1,5,False,Back up <i>wave</i> daily for {client}.,Guarda una copia de <i>Onda</i> para {client}.,Haz una copia de seguridad de la opción <i>Onda</i> a diario para {client}.
+V3.1,Spanish-crane-9-1,9,False,Back up <em>crane</em> daily for {client}.,Guarda una copia de seguridad de la opción <em>Grúa</em> para {client}.,Haz una copia de seguridad de la opción <em>Grúa</em> a diario para {client}.
+V3.1,Hindi-sample-5-1,159,False,Notify {admin} when <b>sample</b> is unavailable.,{admin} को <b>नमूना समूह</b> को उपलब हुन ने हटे बाद नोटिफिकेशन दें।,<b>नमूना समूह</b> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-star-6-0,95,False,Find <i>star</i> in the footer of {document}.,{document} में <i>तारा</i> खोजें।,{document} के पादलेख में <i>तारा</i> खोजें।
+V2,Spanish-crane-10-0,101,False,Lock <i>crane</i> until {time}.,Cierra la opción <i>Grulla</i> hasta {time}.,Mantén la opción <i>Grulla</i> bloqueada hasta {time}.
+V2,Hindi-sample-4-0,146,False,Notify {admin} when <b>sample</b> is available.,{admin} को <b>ध्वनि नमूना</b> बाद़ नोटिफिकेशन करें।,<b>ध्वनि नमूना</b> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-wave-0-1,59,True,Export <em>wave</em> from {space} with comments.,Exporta la opción <em>Onda</em> de {space} con comentarios.,Exporta la opción <em>Onda</em> de {space} con comentarios.
+V3.1,Hindi-match-4-0,130,False,Notify {admin} when <em>match</em> is available.,{admin} को <em>मैच</em> को चिह्नित करें।,<em>मैच</em> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-crane-6-1,88,True,Find <strong>crane</strong> in the footer of {document}.,Busca la opción <strong>Grúa</strong> en el pie de página de {document}.,Busca la opción <strong>Grúa</strong> en el pie de página de {document}.
+V2,Spanish-match-5-1,148,True,Notify {admin} when <i>match</i> is unavailable.,Notifica a {admin} cuando la opción <i>Coincidencia</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Coincidencia</i> no esté disponible.
+V3.1,Hindi-draft-4-1,137,False,Notify {admin} when <em>draft</em> is available.,{admin} को <em>हवा का झोंका</em> को होई साझ होये तो नोटिफिकेशन दें।,<em>हवा का झोंका</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-star-11-1,207,False,Unlock <strong>star</strong> at {time}.,{time} में <strong>फ़िल्म सितारा</strong> खोलें।,{time} पर <strong>फ़िल्म सितारा</strong> को अनलॉक करें।
+V2,Hindi-draft-1-0,77,False,Export <em>draft</em> from {space} without comments.,{space} में <em>मसौदा</em> एक्ट करें।,{space} से <em>मसौदा</em> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-crane-11-1,201,True,Unlock <i>crane</i> at {time}.,Desbloquea la opción <i>Grúa</i> a {time}.,Desbloquea la opción <i>Grúa</i> a las {time}.
+V2,Spanish-draft-7-0,96,True,Find <b>draft</b> in the header of {document}.,Busca la opción <b>Borrador</b> en la cabecera de {document}.,Busca la opción <b>Borrador</b> en el encabezado de {document}.
+V3.1,Hindi-draft-9-0,19,False,Back up <strong>draft</strong> daily for {client}.,{client} के लिए <strong>मसौदा</strong> को दिनाले को पूर्वाप्रति रखें।,{client} के लिए रोज़ <strong>मसौदा</strong> का बैकअप लें।
+V3.1,Hindi-wave-9-1,13,False,Back up <strong>wave</strong> daily for {client}.,<strong>तरंग</strong> को {client} के लिए दिने बाद अपना रखे।,{client} के लिए रोज़ <strong>तरंग</strong> का बैकअप लें।
+V3.1,Spanish-star-9-0,9,False,Back up <em>star</em> daily for {client}.,Guarda una copia de seguridad de la opción <em>Estrella</em> para {client}.,Haz una copia de seguridad de la opción <em>Estrella</em> a diario para {client}.
+V3.1,Spanish-crane-8-1,38,False,Back up <em>crane</em> once for {client}.,Guarda una copia de seguridad de la opción <em>Grúa</em> para {client}.,Haz una copia de seguridad de la opción <em>Grúa</em> una vez para {client}.
+V2,Hindi-crane-10-1,119,False,Lock <i>crane</i> until {time}.,{time} में <i>क्रेन</i> लॉक करें।,<i>क्रेन</i> को {time} तक लॉक रखें।
+V2,Spanish-draft-0-1,59,True,Export <b>draft</b> from {space} with comments.,Exporta la opción <b>Corriente de aire</b> de {space} con comentarios.,Exporta la opción <b>Corriente de aire</b> de {space} con comentarios.
+V2,Hindi-wave-3-0,195,False,Place <strong>wave</strong> below {section}.,{section} से <strong>लहर</strong> डालें।,<strong>लहर</strong> को {section} के नीचे रखें।
+V3.1,Spanish-crane-10-1,99,True,Lock <i>crane</i> until {time}.,Bloquea la opción <i>Grúa</i> hasta {time}.,Mantén la opción <i>Grúa</i> bloqueada hasta {time}.
+V3.1,Hindi-wave-7-0,97,True,Find <strong>wave</strong> in the header of {document}.,{document} के हीडर में <strong>लहर</strong> खोजें।,{document} के शीर्षलेख में <strong>लहर</strong> खोजें।
+V2,Hindi-sample-3-1,198,False,Place <strong>sample</strong> below {section}.,{section} से <strong>नमूना समूह</strong> ले जाएँ।,<strong>नमूना समूह</strong> को {section} के नीचे रखें।
+V3.1,Spanish-star-11-1,201,True,Unlock <b>star</b> at {time}.,Desbloquea la opción <b>Estrella de cine</b> a {time}.,Desbloquea la opción <b>Estrella de cine</b> a las {time}.
+V3.1,Hindi-crane-2-1,172,True,Place <i>crane</i> above {section}.,{section} के ऊपर <i>क्रेन</i> रखें।,<i>क्रेन</i> को {section} के ऊपर रखें।
+V2,Spanish-draft-5-1,148,True,Notify {admin} when <b>draft</b> is unavailable.,Notifica a {admin} cuando la opción <b>Corriente de aire</b> no esté disponible.,Avisa a {admin} cuando la opción <b>Corriente de aire</b> no esté disponible.
+V3.1,Hindi-star-0-0,63,False,Export <em>star</em> from {space} with comments.,{space} में <em>तारा</em> को समीक्षा करेंे के लिए Export करें।,{space} से <em>तारा</em> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-wave-10-0,110,False,Lock <b>wave</b> until {time}.,<b>लहर</b> को {time} से बढ़ ता बंद करें।,<b>लहर</b> को {time} तक लॉक रखें।
+V3.1,Spanish-sample-5-1,147,True,Notify {admin} when <i>sample</i> is unavailable.,Notifica a {admin} cuando la opción <i>Muestra estadística</i> no está disponible.,Avisa a {admin} cuando la opción <i>Muestra estadística</i> no esté disponible.
+V2,Spanish-wave-7-0,96,True,Find <em>wave</em> in the header of {document}.,Busca la opción <em>Ola</em> en la cabecera de {document}.,Busca la opción <em>Ola</em> en el encabezado de {document}.
+V2,Spanish-crane-4-0,123,True,Notify {admin} when <b>crane</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Grulla</b>.,Avisa a {admin} cuando la opción <b>Grulla</b> esté disponible.
+V3.1,Spanish-draft-3-0,184,False,Place <strong>draft</strong> below {section}.,Plaza la opción <strong>Borrador</strong> debajo de {section}.,Coloca la opción <strong>Borrador</strong> debajo de {section}.
+V3.1,Spanish-match-2-0,167,False,Place <b>match</b> above {section}.,Plaza la opción <b>Partido</b> arriba de {section}.,Coloca la opción <b>Partido</b> encima de {section}.
+V2,Hindi-sample-11-1,207,False,Unlock <strong>sample</strong> at {time}.,{time} में <strong>नमूना समूह</strong> खोलें।,{time} पर <strong>नमूना समूह</strong> को अनलॉक करें।
+V3.1,Spanish-star-1-0,71,True,Export <strong>star</strong> from {space} without comments.,Exporta la opción <strong>Estrella</strong> de {space} sin comentarios.,Exporta la opción <strong>Estrella</strong> de {space} sin comentarios.
+V3.1,Hindi-crane-0-1,65,False,Export <strong>crane</strong> from {space} with comments.,{space} में <strong>क्रेन</strong> को समीक्षा करेंे के लिए सहेजाजक तथा सहेजें।,{space} से <strong>क्रेन</strong> को टिप्पणियों सहित निर्यात करें।
+V2,Spanish-star-0-1,59,True,Export <strong>star</strong> from {space} with comments.,Exporta la opción <strong>Estrella de cine</strong> de {space} con comentarios.,Exporta la opción <strong>Estrella de cine</strong> de {space} con comentarios.
+V2,Spanish-wave-2-0,167,False,Place <strong>wave</strong> above {section}.,Plaza la opción <strong>Ola</strong> arriba de {section}.,Coloca la opción <strong>Ola</strong> encima de {section}.
+V3.1,Spanish-draft-9-0,9,False,Back up <b>draft</b> daily for {client}.,Guarda una copia de seguridad de la opción <b>Borrador</b> para {client}.,Haz una copia de seguridad de la opción <b>Borrador</b> a diario para {client}.
+V3.1,Spanish-match-0-1,59,True,Export <strong>match</strong> from {space} with comments.,Exporta la opción <strong>Coincidencia</strong> de {space} con comentarios.,Exporta la opción <strong>Coincidencia</strong> de {space} con comentarios.
+V2,Hindi-sample-7-0,98,False,Find <i>sample</i> in the header of {document}.,{document} में <i>ध्वनि नमूना</i> खोजें।,{document} के शीर्षलेख में <i>ध्वनि नमूना</i> खोजें।
+V3.1,Spanish-crane-6-0,90,True,Find <strong>crane</strong> in the footer of {document}.,Busca la opción <strong>Grulla</strong> en la pie de {document}.,Busca la opción <strong>Grulla</strong> en el pie de página de {document}.
+V2,Spanish-sample-0-0,59,True,Export <strong>sample</strong> from {space} with comments.,Exporta la opción <strong>Muestra de audio</strong> de {space} con comentarios.,Exporta la opción <strong>Muestra de audio</strong> de {space} con comentarios.
+V3.1,Spanish-draft-11-0,201,True,Unlock <em>draft</em> at {time}.,Desbloquea la opción <em>Borrador</em> a {time}.,Desbloquea la opción <em>Borrador</em> a las {time}.
+V3.1,Spanish-wave-5-0,147,True,Notify {admin} when <i>wave</i> is unavailable.,Notifica a {admin} cuando la opción <i>Ola</i> no está disponible.,Avisa a {admin} cuando la opción <i>Ola</i> no esté disponible.
+V3.1,Spanish-match-1-1,71,True,Export <strong>match</strong> from {space} without comments.,Exporta la opción <strong>Coincidencia</strong> de {space} sin comentarios.,Exporta la opción <strong>Coincidencia</strong> de {space} sin comentarios.
+V3.1,Spanish-wave-4-0,123,True,Notify {admin} when <i>wave</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Ola</i>.,Avisa a {admin} cuando la opción <i>Ola</i> esté disponible.
+V2,Spanish-star-5-1,148,True,Notify {admin} when <em>star</em> is unavailable.,Notifica a {admin} cuando la opción <em>Estrella de cine</em> no esté disponible.,Avisa a {admin} cuando la opción <em>Estrella de cine</em> no esté disponible.
+V2,Hindi-draft-0-1,61,False,Export <em>draft</em> from {space} with comments.,{space} में <em>हवा का झोंका</em> एक्ट करें।,{space} से <em>हवा का झोंका</em> को टिप्पणियों सहित निर्यात करें।
+V3.1,Hindi-sample-4-0,135,False,Notify {admin} when <b>sample</b> is available.,{admin} को <b>ध्वनि नमूना</b> को हो साझा हुएँ।,<b>ध्वनि नमूना</b> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-wave-3-0,184,False,Place <strong>wave</strong> below {section}.,Plaza la opción <strong>Ola</strong> debajo de {section}.,Coloca la opción <strong>Ola</strong> debajo de {section}.
+V3.1,Hindi-match-9-0,17,False,Back up <i>match</i> daily for {client}.,{client} के लिए <i>मैच</i> को दिना को साथ रखें।,{client} के लिए रोज़ <i>मैच</i> का बैकअप लें।
+V2,Spanish-draft-9-1,4,True,Back up <b>draft</b> daily for {client}.,Guarda una copia de <b>Corriente de aire</b> diaria para {client}.,Haz una copia de seguridad de la opción <b>Corriente de aire</b> a diario para {client}.
+V3.1,Hindi-sample-2-1,181,False,Place <strong>sample</strong> above {section}.,{section} से <strong>नमूना समूह</strong> को रखें।,<strong>नमूना समूह</strong> को {section} के ऊपर रखें।
+V3.1,Hindi-draft-8-1,43,False,Back up <strong>draft</strong> once for {client}.,{client} के लिए <strong>हवा का झोंका</strong> एक पूर्वा सहेजें।,{client} के लिए एक बार <strong>हवा का झोंका</strong> का बैकअप लें।
+V3.1,Spanish-wave-1-1,71,True,Export <em>wave</em> from {space} without comments.,Exporta la opción <em>Onda</em> de {space} sin comentarios.,Exporta la opción <em>Onda</em> de {space} sin comentarios.
+V2,Spanish-match-3-1,184,False,Place <b>match</b> below {section}.,Plaza la opción <b>Coincidencia</b> debajo de {section}.,Coloca la opción <b>Coincidencia</b> debajo de {section}.
+V2,Hindi-crane-11-0,207,False,Unlock <i>crane</i> at {time}.,{time} में <i>सारस</i> खोलें।,{time} पर <i>सारस</i> को अनलॉक करें।
+V3.1,Spanish-sample-9-1,2,False,Back up <strong>sample</strong> daily for {client}.,Guarda la opción <strong>Muestra estadística</strong> diariamente para {client}.,Haz una copia de seguridad de la opción <strong>Muestra estadística</strong> a diario para {client}.
+V2,Hindi-sample-0-1,61,False,Export <b>sample</b> from {space} with comments.,{space} में <b>नमूना समूह</b> एक्ट करें।,{space} से <b>नमूना समूह</b> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-star-2-1,177,False,Place <strong>star</strong> above {section}.,{section} से <strong>फ़िल्म सितारा</strong> की तुलने में ले जाएँ।,<strong>फ़िल्म सितारा</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-star-4-1,121,True,Notify {admin} when <em>star</em> is available.,Notifica a {admin} cuando está disponible la opción <em>Estrella de cine</em>.,Avisa a {admin} cuando la opción <em>Estrella de cine</em> esté disponible.
+V2,Spanish-star-5-0,148,True,Notify {admin} when <em>star</em> is unavailable.,Notifica a {admin} cuando la opción <em>Estrella</em> no esté disponible.,Avisa a {admin} cuando la opción <em>Estrella</em> no esté disponible.
+V3.1,Spanish-crane-7-1,96,True,Find <strong>crane</strong> in the header of {document}.,Busca la opción <strong>Grúa</strong> en la cabecera de {document}.,Busca la opción <strong>Grúa</strong> en el encabezado de {document}.
+V3.1,Spanish-star-9-1,2,False,Back up <em>star</em> daily for {client}.,Guarda la opción <em>Estrella de cine</em> diariamente para {client}.,Haz una copia de seguridad de la opción <em>Estrella de cine</em> a diario para {client}.
+V3.1,Spanish-crane-7-0,96,True,Find <strong>crane</strong> in the header of {document}.,Busca la opción <strong>Grulla</strong> en la cabecera de {document}.,Busca la opción <strong>Grulla</strong> en el encabezado de {document}.
+V2,Hindi-draft-11-0,208,False,Unlock <b>draft</b> at {time}.,{time} से <b>मसौदा</b> बादलें।,{time} पर <b>मसौदा</b> को अनलॉक करें।
+V2,Hindi-match-7-1,98,False,Find <em>match</em> in the header of {document}.,{document} में <em>मिलान</em> खोजें।,{document} के शीर्षलेख में <em>मिलान</em> खोजें।
+V3.1,Hindi-sample-0-1,70,False,Export <b>sample</b> from {space} with comments.,{space} में <b>नमूना समूह</b> को सहेजेजे में।,{space} से <b>नमूना समूह</b> को टिप्पणियों सहित निर्यात करें।
+V2,Spanish-sample-7-0,96,True,Find <b>sample</b> in the header of {document}.,Busca la opción <b>Muestra de audio</b> en la cabecera de {document}.,Busca la opción <b>Muestra de audio</b> en el encabezado de {document}.
+V3.1,Spanish-match-6-0,89,True,Find <b>match</b> in the footer of {document}.,Busca la opción <b>Partido</b> en el pie de {document}.,Busca la opción <b>Partido</b> en el pie de página de {document}.
+V3.1,Spanish-crane-0-0,59,True,Export <b>crane</b> from {space} with comments.,Exporta la opción <b>Grulla</b> de {space} con comentarios.,Exporta la opción <b>Grulla</b> de {space} con comentarios.
+V3.1,Hindi-match-10-1,103,False,Lock <strong>match</strong> until {time}.,<strong>मिलान</strong> को {time} के बाद बंद करें।,<strong>मिलान</strong> को {time} तक लॉक रखें।
+V3.1,Spanish-star-0-0,59,True,Export <strong>star</strong> from {space} with comments.,Exporta la opción <strong>Estrella</strong> de {space} con comentarios.,Exporta la opción <strong>Estrella</strong> de {space} con comentarios.
+V2,Spanish-crane-6-0,88,True,Find <strong>crane</strong> in the footer of {document}.,Busca la opción <strong>Grulla</strong> en el pie de página de {document}.,Busca la opción <strong>Grulla</strong> en el pie de página de {document}.
+V2,Hindi-wave-2-1,176,False,Place <strong>wave</strong> above {section}.,{section} से <strong>तरंग</strong> की तुलना करें।,<strong>तरंग</strong> को {section} के ऊपर रखें।
+V2,Hindi-match-1-1,75,False,Export <b>match</b> from {space} without comments.,"{space} में <b>मिलान</b> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <b>मिलान</b> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Spanish-wave-1-0,71,True,Export <em>wave</em> from {space} without comments.,Exporta la opción <em>Ola</em> de {space} sin comentarios.,Exporta la opción <em>Ola</em> de {space} sin comentarios.
+V3.1,Hindi-sample-7-0,97,True,Find <i>sample</i> in the header of {document}.,{document} के हीडर में <i>ध्वनि नमूना</i> खोजें।,{document} के शीर्षलेख में <i>ध्वनि नमूना</i> खोजें।
+V3.1,Hindi-draft-7-1,97,True,Find <i>draft</i> in the header of {document}.,{document} के हीडर में <i>हवा का झोंका</i> खोजें।,{document} के शीर्षलेख में <i>हवा का झोंका</i> खोजें।
+V2,Spanish-wave-1-1,71,True,Export <em>wave</em> from {space} without comments.,Exporta la opción <em>Onda</em> de {space} sin comentarios.,Exporta la opción <em>Onda</em> de {space} sin comentarios.
+V2,Hindi-wave-4-1,133,False,Notify {admin} when <strong>wave</strong> is available.,{admin} को <strong>तरंग</strong> को तुलने करें।,<strong>तरंग</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-wave-9-1,22,False,Back up <strong>wave</strong> daily for {client}.,{client} के लिए <strong>तरंग</strong> दरेजी बाक अप कीते हैं।,{client} के लिए रोज़ <strong>तरंग</strong> का बैकअप लें।
+V3.1,Hindi-draft-11-1,205,False,Unlock <b>draft</b> at {time}.,<b>हवा का झोंका</b> को {time} से अनिकल करें।,{time} पर <b>हवा का झोंका</b> को अनलॉक करें।
+V2,Hindi-wave-5-1,162,False,Notify {admin} when <strong>wave</strong> is unavailable.,{admin} को <strong>तरंग</strong> नहीं मिले जाए।,<strong>तरंग</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-match-2-1,178,False,Place <em>match</em> above {section}.,{section} से <em>मिलान</em> की तुलने में है।,<em>मिलान</em> को {section} के ऊपर रखें।
+V3.1,Hindi-wave-2-1,181,False,Place <strong>wave</strong> above {section}.,{section} से <strong>तरंग</strong> को रखें।,<strong>तरंग</strong> को {section} के ऊपर रखें।
+V3.1,Hindi-wave-2-0,181,False,Place <strong>wave</strong> above {section}.,{section} से <strong>लहर</strong> को रखें।,<strong>लहर</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-match-0-0,59,True,Export <strong>match</strong> from {space} with comments.,Exporta la opción <strong>Partido</strong> de {space} con comentarios.,Exporta la opción <strong>Partido</strong> de {space} con comentarios.
+V3.1,Spanish-crane-9-0,9,False,Back up <em>crane</em> daily for {client}.,Guarda una copia de seguridad de la opción <em>Grulla</em> para {client}.,Haz una copia de seguridad de la opción <em>Grulla</em> a diario para {client}.
+V3.1,Hindi-match-3-0,188,False,Place <em>match</em> below {section}.,{section} में <em>मैच</em> को याहे पले जाएँ।,<em>मैच</em> को {section} के नीचे रखें।
+V3.1,Spanish-crane-5-1,147,True,Notify {admin} when <b>crane</b> is unavailable.,Notifica a {admin} cuando la opción <b>Grúa</b> no está disponible.,Avisa a {admin} cuando la opción <b>Grúa</b> no esté disponible.
+V2,Spanish-sample-9-1,9,False,Back up <strong>sample</strong> daily for {client}.,Guarda una copia de seguridad de la opción <strong>Muestra estadística</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra estadística</strong> a diario para {client}.
+V2,Hindi-draft-11-1,209,False,Unlock <b>draft</b> at {time}.,{time} से <b>हवा का झोंका</b> बाद़ान करें।,{time} पर <b>हवा का झोंका</b> को अनलॉक करें।
+V3.1,Spanish-wave-8-1,38,False,Back up <i>wave</i> once for {client}.,Guarda una copia de seguridad de la opción <i>Onda</i> para {client}.,Haz una copia de seguridad de la opción <i>Onda</i> una vez para {client}.
+V2,Hindi-sample-8-0,44,False,Back up <b>sample</b> once for {client}.,{client} के लिए <b>ध्वनि नमूना</b> एक प्रति रखें।,{client} के लिए एक बार <b>ध्वनि नमूना</b> का बैकअप लें।
+V3.1,Spanish-draft-10-1,99,True,Lock <em>draft</em> until {time}.,Bloquea la opción <em>Corriente de aire</em> hasta {time}.,Mantén la opción <em>Corriente de aire</em> bloqueada hasta {time}.
+V3.1,Spanish-sample-5-0,147,True,Notify {admin} when <i>sample</i> is unavailable.,Notifica a {admin} cuando la opción <i>Muestra de audio</i> no está disponible.,Avisa a {admin} cuando la opción <i>Muestra de audio</i> no esté disponible.
+V2,Spanish-crane-7-1,96,True,Find <strong>crane</strong> in the header of {document}.,Busca la opción <strong>Grúa</strong> en la cabecera de {document}.,Busca la opción <strong>Grúa</strong> en el encabezado de {document}.
+V3.1,Hindi-star-1-0,79,False,Export <em>star</em> from {space} without comments.,{space} में <em>तारा</em> को सहेजने से कोशिश करें।,{space} से <em>तारा</em> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Hindi-crane-9-1,14,False,Back up <b>crane</b> daily for {client}.,{client} के लिए <b>क्रेन</b> को दर्ज को प्रति रखें।,{client} के लिए रोज़ <b>क्रेन</b> का बैकअप लें।
+V2,Spanish-sample-6-1,88,True,Find <b>sample</b> in the footer of {document}.,Busca la opción <b>Muestra estadística</b> en el pie de página de {document}.,Busca la opción <b>Muestra estadística</b> en el pie de página de {document}.
+V2,Spanish-match-11-0,201,True,Unlock <b>match</b> at {time}.,Desbloquea la opción <b>Partido</b> a {time}.,Desbloquea la opción <b>Partido</b> a las {time}.
+V2,Hindi-draft-2-0,174,False,Place <strong>draft</strong> above {section}.,{section} से <strong>मसौदा</strong> की तहीँ प्रति रखें।,<strong>मसौदा</strong> को {section} के ऊपर रखें।
+V2,Hindi-sample-8-1,47,False,Back up <b>sample</b> once for {client}.,{client} के लिए <b>नमूना समूह</b> की एक बाक अप की प्रति रखें।,{client} के लिए एक बार <b>नमूना समूह</b> का बैकअप लें।
+V2,Hindi-draft-3-0,196,False,Place <strong>draft</strong> below {section}.,{section} से <strong>मसौदा</strong> बाद रखें।,<strong>मसौदा</strong> को {section} के नीचे रखें।
+V3.1,Spanish-wave-3-1,184,False,Place <strong>wave</strong> below {section}.,Plaza la opción <strong>Onda</strong> debajo de {section}.,Coloca la opción <strong>Onda</strong> debajo de {section}.
+V2,Spanish-sample-4-0,123,True,Notify {admin} when <i>sample</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Muestra de audio</i>.,Avisa a {admin} cuando la opción <i>Muestra de audio</i> esté disponible.
+V3.1,Hindi-crane-11-1,206,False,Unlock <i>crane</i> at {time}.,{time} में <i>क्रेन</i> को मुक़ाबूल करें।,{time} पर <i>क्रेन</i> को अनलॉक करें।
+V2,Spanish-star-10-1,101,False,Lock <b>star</b> until {time}.,Cierra la opción <b>Estrella de cine</b> hasta {time}.,Mantén la opción <b>Estrella de cine</b> bloqueada hasta {time}.
+V2,Spanish-match-2-1,167,False,Place <b>match</b> above {section}.,Plaza la opción <b>Coincidencia</b> arriba de {section}.,Coloca la opción <b>Coincidencia</b> encima de {section}.
+V2,Spanish-sample-2-1,170,True,Place <i>sample</i> above {section}.,Posiciona la opción <i>Muestra estadística</i> encima de {section}.,Coloca la opción <i>Muestra estadística</i> encima de {section}.
+V2,Hindi-star-11-0,207,False,Unlock <strong>star</strong> at {time}.,{time} में <strong>तारा</strong> खोलें।,{time} पर <strong>तारा</strong> को अनलॉक करें।
+V2,Hindi-sample-10-1,117,False,Lock <strong>sample</strong> until {time}.,{time} को दरिका करें <strong>नमूना समूह</strong>।,<strong>नमूना समूह</strong> को {time} तक लॉक रखें।
+V2,Spanish-star-10-0,100,False,Lock <b>star</b> until {time}.,Cierra la opción <b>Estrella</b> hasta que {time}.,Mantén la opción <b>Estrella</b> bloqueada hasta {time}.
+V3.1,Hindi-star-1-1,78,False,Export <em>star</em> from {space} without comments.,{space} में <em>फ़िल्म सितारा</em> को समस्याहीन के रूप में एक्ट करें।,{space} से <em>फ़िल्म सितारा</em> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Hindi-wave-5-0,150,False,Notify {admin} when <strong>wave</strong> is unavailable.,<strong>लहर</strong> को उपलेहन करेंे के लिए {admin} को नोटिफिकेशन दें।,<strong>लहर</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-crane-8-0,41,False,Back up <b>crane</b> once for {client}.,<b>सारस</b> को {client} के लिए एक पूर्वाहे की में साहेजा करें।,{client} के लिए एक बार <b>सारस</b> का बैकअप लें।
+V3.1,Hindi-star-10-1,105,False,Lock <strong>star</strong> until {time}.,<strong>फ़िल्म सितारा</strong> को {time} से जाह़र्या हटाएँ।,<strong>फ़िल्म सितारा</strong> को {time} तक लॉक रखें।
+V3.1,Hindi-crane-10-0,111,False,Lock <i>crane</i> until {time}.,<i>सारस</i> को {time} से बढ़ते का पूर्व में लॉक करें।,<i>सारस</i> को {time} तक लॉक रखें।
+V3.1,Hindi-sample-0-0,68,False,Export <b>sample</b> from {space} with comments.,{space} में <b>ध्वनि नमूना</b> को सहेजावे के लिए।,{space} से <b>ध्वनि नमूना</b> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-match-10-1,117,False,Lock <strong>match</strong> until {time}.,{time} को दरिका करें <strong>मिलान</strong>।,<strong>मिलान</strong> को {time} तक लॉक रखें।
+V2,Hindi-draft-4-1,142,False,Notify {admin} when <em>draft</em> is available.,{admin} को <em>हवा का झोंका</em> बाद नोटिफिकेशन दिजाएँ।,<em>हवा का झोंका</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-draft-1-1,71,True,Export <b>draft</b> from {space} without comments.,Exporta la opción <b>Corriente de aire</b> de {space} sin comentarios.,Exporta la opción <b>Corriente de aire</b> de {space} sin comentarios.
+V2,Hindi-draft-1-1,72,False,Export <em>draft</em> from {space} without comments.,{space} को <em>हवा का झोंका</em> एक्ट करें जाँचें।,{space} से <em>हवा का झोंका</em> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-star-8-0,42,False,Back up <b>star</b> once for {client}.,{client} के लिए <b>तारा</b> एक पुष्टि करें।,{client} के लिए एक बार <b>तारा</b> का बैकअप लें।
+V3.1,Hindi-wave-0-0,66,False,Export <i>wave</i> from {space} with comments.,{space} में <i>लहर</i> को समीक्षा करें।,{space} से <i>लहर</i> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-sample-7-1,98,False,Find <i>sample</i> in the header of {document}.,{document} में <i>नमूना समूह</i> खोजें।,{document} के शीर्षलेख में <i>नमूना समूह</i> खोजें।
+V3.1,Hindi-sample-11-1,203,False,Unlock <strong>sample</strong> at {time}.,<strong>नमूना समूह</strong> को {time} में बंदोबस्त करें।,{time} पर <strong>नमूना समूह</strong> को अनलॉक करें।
+V2,Spanish-star-9-1,1,False,Back up <em>star</em> daily for {client}.,Guarda la opción <em>Estrella de cine</em> cada {client}.,Haz una copia de seguridad de la opción <em>Estrella de cine</em> a diario para {client}.
+V2,Hindi-star-8-1,42,False,Back up <b>star</b> once for {client}.,{client} के लिए <b>फ़िल्म सितारा</b> एक पुष्टि करें।,{client} के लिए एक बार <b>फ़िल्म सितारा</b> का बैकअप लें।
+V3.1,Hindi-sample-2-0,172,True,Place <strong>sample</strong> above {section}.,{section} के ऊपर <strong>ध्वनि नमूना</strong> रखें।,<strong>ध्वनि नमूना</strong> को {section} के ऊपर रखें।
+V2,Hindi-match-7-0,98,False,Find <em>match</em> in the header of {document}.,{document} में <em>मैच</em> खोजें।,{document} के शीर्षलेख में <em>मैच</em> खोजें।
+V3.1,Hindi-match-7-0,97,True,Find <em>match</em> in the header of {document}.,{document} के हीडर में <em>मैच</em> खोजें।,{document} के शीर्षलेख में <em>मैच</em> खोजें।
+V2,Spanish-match-10-0,101,False,Lock <b>match</b> until {time}.,Cierra la opción <b>Partido</b> hasta {time}.,Mantén la opción <b>Partido</b> bloqueada hasta {time}.
+V2,Hindi-star-9-0,20,False,Back up <b>star</b> daily for {client}.,{client} के लिए <b>तारा</b> दरेज़ी में बैकअप लेएँ।,{client} के लिए रोज़ <b>तारा</b> का बैकअप लें।
+V2,Hindi-match-11-1,207,False,Unlock <strong>match</strong> at {time}.,{time} में <strong>मिलान</strong> खोलें।,{time} पर <strong>मिलान</strong> को अनलॉक करें।
+V3.1,Hindi-wave-1-0,82,False,Export <i>wave</i> from {space} without comments.,{space} में <i>लहर</i> को साझा करें।,{space} से <i>लहर</i> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-crane-4-0,144,False,Notify {admin} when <em>crane</em> is available.,{admin} को <em>सारस</em> बादले जाँचें।,<em>सारस</em> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-wave-4-1,123,True,Notify {admin} when <i>wave</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Onda</i>.,Avisa a {admin} cuando la opción <i>Onda</i> esté disponible.
+V3.1,Hindi-draft-6-1,94,True,Find <i>draft</i> in the footer of {document}.,{document} के फुटर में <i>हवा का झोंका</i> खोजें।,{document} के पादलेख में <i>हवा का झोंका</i> खोजें।
+V3.1,Spanish-crane-3-1,184,False,Place <strong>crane</strong> below {section}.,Plaza la opción <strong>Grúa</strong> debajo de {section}.,Coloca la opción <strong>Grúa</strong> debajo de {section}.
+V3.1,Hindi-star-7-1,97,True,Find <i>star</i> in the header of {document}.,{document} के हीडर में <i>फ़िल्म सितारा</i> खोजें।,{document} के शीर्षलेख में <i>फ़िल्म सितारा</i> खोजें।
+V3.1,Hindi-sample-8-0,53,False,Back up <b>sample</b> once for {client}.,{client} के लिए <b>ध्वनि नमूना</b> को एक पूर्वाजात के लिए सहेजने के लिए।,{client} के लिए एक बार <b>ध्वनि नमूना</b> का बैकअप लें।
+V2,Spanish-crane-0-1,59,True,Export <b>crane</b> from {space} with comments.,Exporta la opción <b>Grúa</b> de {space} con comentarios.,Exporta la opción <b>Grúa</b> de {space} con comentarios.
+V2,Spanish-star-4-1,123,True,Notify {admin} when <em>star</em> is available.,Notifica a {admin} cuando esté disponible la opción <em>Estrella de cine</em>.,Avisa a {admin} cuando la opción <em>Estrella de cine</em> esté disponible.
+V2,Hindi-match-2-0,177,False,Place <em>match</em> above {section}.,{section} से <em>मैच</em> की तुलने में ले जाएँ।,<em>मैच</em> को {section} के ऊपर रखें।
+V2,Hindi-crane-5-0,166,False,Notify {admin} when <em>crane</em> is unavailable.,{admin} को <em>सारस</em> बादल नहीं मिले जाएँ।,<em>सारस</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-crane-3-0,195,False,Place <i>crane</i> below {section}.,{section} से <i>सारस</i> डालें।,<i>सारस</i> को {section} के नीचे रखें।
+V3.1,Spanish-star-7-1,96,True,Find <i>star</i> in the header of {document}.,Busca la opción <i>Estrella de cine</i> en la cabecera de {document}.,Busca la opción <i>Estrella de cine</i> en el encabezado de {document}.
+V2,Spanish-star-11-1,201,True,Unlock <b>star</b> at {time}.,Desbloquea la opción <b>Estrella de cine</b> a {time}.,Desbloquea la opción <b>Estrella de cine</b> a las {time}.
+V2,Hindi-star-5-0,162,False,Notify {admin} when <strong>star</strong> is unavailable.,{admin} को <strong>तारा</strong> नहीं मिले जाए।,<strong>तारा</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Spanish-sample-11-1,201,True,Unlock <b>sample</b> at {time}.,Desbloquea la opción <b>Muestra estadística</b> a {time}.,Desbloquea la opción <b>Muestra estadística</b> a las {time}.
+V3.1,Spanish-crane-2-1,168,False,Place <strong>crane</strong> above {section}.,Plaza la opción <strong>Grúa</strong> sobre {section}.,Coloca la opción <strong>Grúa</strong> encima de {section}.
+V2,Hindi-crane-1-0,74,False,Export <strong>crane</strong> from {space} without comments.,"{space} में <strong>सारस</strong> एक्ट करें, कॉमेंट्स नहीं हीए।",{space} से <strong>सारस</strong> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-match-3-1,186,False,Place <em>match</em> below {section}.,{section} में <em>मिलान</em> की Placे करें।,<em>मिलान</em> को {section} के नीचे रखें।
+V2,Hindi-wave-3-1,195,False,Place <strong>wave</strong> below {section}.,{section} से <strong>तरंग</strong> डालें।,<strong>तरंग</strong> को {section} के नीचे रखें।
+V3.1,Hindi-crane-11-0,206,False,Unlock <i>crane</i> at {time}.,{time} में <i>सारस</i> को मुक़ाबूल करें।,{time} पर <i>सारस</i> को अनलॉक करें।
+V2,Hindi-crane-1-1,75,False,Export <strong>crane</strong> from {space} without comments.,"{space} में <strong>क्रेन</strong> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <strong>क्रेन</strong> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Hindi-draft-0-0,67,False,Export <em>draft</em> from {space} with comments.,{space} में <em>मसौदा</em> को सहेजावते के लिए।,{space} से <em>मसौदा</em> को टिप्पणियों सहित निर्यात करें।
+V3.1,Spanish-sample-7-0,96,True,Find <b>sample</b> in the header of {document}.,Busca la opción <b>Muestra de audio</b> en la cabecera de {document}.,Busca la opción <b>Muestra de audio</b> en el encabezado de {document}.
+V3.1,Hindi-draft-8-0,52,False,Back up <strong>draft</strong> once for {client}.,{client} के लिए <strong>मसौदा</strong> को एक पूर्वा हटाव दें।,{client} के लिए एक बार <strong>मसौदा</strong> का बैकअप लें।
+V3.1,Spanish-star-7-0,96,True,Find <i>star</i> in the header of {document}.,Busca la opción <i>Estrella</i> en la cabecera de {document}.,Busca la opción <i>Estrella</i> en el encabezado de {document}.
+V2,Hindi-sample-5-1,153,False,Notify {admin} when <b>sample</b> is unavailable.,{admin} को <b>नमूना समूह</b> की तुलना करें जाएँ जा को नहीं हो सका।,<b>नमूना समूह</b> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-sample-1-0,77,False,Export <b>sample</b> from {space} without comments.,{space} में <b>ध्वनि नमूना</b> एक्ट करें।,{space} से <b>ध्वनि नमूना</b> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-crane-7-0,98,False,Find <i>crane</i> in the header of {document}.,{document} में <i>सारस</i> खोजें।,{document} के शीर्षलेख में <i>सारस</i> खोजें।
+V2,Hindi-star-3-1,198,False,Place <strong>star</strong> below {section}.,{section} से <strong>फ़िल्म सितारा</strong> ले जाएँ।,<strong>फ़िल्म सितारा</strong> को {section} के नीचे रखें।
+V2,Hindi-match-3-0,186,False,Place <em>match</em> below {section}.,{section} में <em>मैच</em> की Placे करें।,<em>मैच</em> को {section} के नीचे रखें।
+V3.1,Hindi-match-1-1,87,False,Export <b>match</b> from {space} without comments.,{space} से <b>मिलान</b> को सहेजेँ।,{space} से <b>मिलान</b> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-crane-5-1,148,True,Notify {admin} when <b>crane</b> is unavailable.,Notifica a {admin} cuando la opción <b>Grúa</b> no esté disponible.,Avisa a {admin} cuando la opción <b>Grúa</b> no esté disponible.
+V2,Hindi-match-6-1,95,False,Find <em>match</em> in the footer of {document}.,{document} में <em>मिलान</em> खोजें।,{document} के पादलेख में <em>मिलान</em> खोजें।
+V3.1,Spanish-star-5-1,147,True,Notify {admin} when <em>star</em> is unavailable.,Notifica a {admin} cuando la opción <em>Estrella de cine</em> no está disponible.,Avisa a {admin} cuando la opción <em>Estrella de cine</em> no esté disponible.
+V3.1,Spanish-match-5-1,147,True,Notify {admin} when <i>match</i> is unavailable.,Notifica a {admin} cuando la opción <i>Coincidencia</i> no está disponible.,Avisa a {admin} cuando la opción <i>Coincidencia</i> no esté disponible.
+V2,Hindi-match-4-1,139,False,Notify {admin} when <em>match</em> is available.,{admin} को <em>मिलान</em> कोट्त करें।,<em>मिलान</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-draft-6-0,95,False,Find <i>draft</i> in the footer of {document}.,{document} में <i>मसौदा</i> खोजें।,{document} के पादलेख में <i>मसौदा</i> खोजें।
+V2,Hindi-wave-7-0,98,False,Find <strong>wave</strong> in the header of {document}.,{document} में <strong>लहर</strong> खोजें।,{document} के शीर्षलेख में <strong>लहर</strong> खोजें।
+V2,Hindi-crane-9-0,25,False,Back up <b>crane</b> daily for {client}.,{client} के लिए <b>सारस</b> दिन बाद अपडेट करें।,{client} के लिए रोज़ <b>सारस</b> का बैकअप लें।
+V3.1,Hindi-star-9-0,14,False,Back up <b>star</b> daily for {client}.,{client} के लिए <b>तारा</b> को दर्ज को प्रति रखें।,{client} के लिए रोज़ <b>तारा</b> का बैकअप लें।
+V2,Spanish-match-5-0,148,True,Notify {admin} when <i>match</i> is unavailable.,Notifica a {admin} cuando la opción <i>Partido</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Partido</i> no esté disponible.
+V2,Spanish-star-8-1,33,False,Back up <em>star</em> once for {client}.,Copia los datos de la opción <em>Estrella de cine</em> para {client}.,Haz una copia de seguridad de la opción <em>Estrella de cine</em> una vez para {client}.
+V3.1,Hindi-wave-11-1,202,False,Unlock <b>wave</b> at {time}.,<b>तरंग</b> को {time} में अनिकल करें।,{time} पर <b>तरंग</b> को अनलॉक करें।
+V2,Spanish-draft-5-0,148,True,Notify {admin} when <b>draft</b> is unavailable.,Notifica a {admin} cuando la opción <b>Borrador</b> no esté disponible.,Avisa a {admin} cuando la opción <b>Borrador</b> no esté disponible.
+V3.1,Spanish-star-6-1,88,True,Find <i>star</i> in the footer of {document}.,Busca la opción <i>Estrella de cine</i> en el pie de página de {document}.,Busca la opción <i>Estrella de cine</i> en el pie de página de {document}.
+V2,Hindi-match-4-0,140,False,Notify {admin} when <em>match</em> is available.,{admin} को <em>मैच</em> कोट्ते जाँचें।,<em>मैच</em> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-crane-0-1,61,False,Export <strong>crane</strong> from {space} with comments.,{space} में <strong>क्रेन</strong> एक्ट करें।,{space} से <strong>क्रेन</strong> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-wave-5-0,162,False,Notify {admin} when <strong>wave</strong> is unavailable.,{admin} को <strong>लहर</strong> नहीं मिले जाए।,<strong>लहर</strong> उपलब्ध न होने पर {admin} को सूचित करें।
+V2,Hindi-crane-2-0,176,False,Place <i>crane</i> above {section}.,{section} से <i>सारस</i> की तुलना करें।,<i>सारस</i> को {section} के ऊपर रखें।
+V3.1,Spanish-draft-5-1,147,True,Notify {admin} when <b>draft</b> is unavailable.,Notifica a {admin} cuando la opción <b>Corriente de aire</b> no está disponible.,Avisa a {admin} cuando la opción <b>Corriente de aire</b> no esté disponible.
+V2,Spanish-draft-10-1,101,False,Lock <em>draft</em> until {time}.,Cierra la opción <em>Corriente de aire</em> hasta {time}.,Mantén la opción <em>Corriente de aire</em> bloqueada hasta {time}.
+V3.1,Hindi-wave-6-0,94,True,Find <strong>wave</strong> in the footer of {document}.,{document} के फुटर में <strong>लहर</strong> खोजें।,{document} के पादलेख में <strong>लहर</strong> खोजें।
+V3.1,Spanish-crane-4-0,123,True,Notify {admin} when <b>crane</b> is available.,Notifica a {admin} cuando esté disponible la opción <b>Grulla</b>.,Avisa a {admin} cuando la opción <b>Grulla</b> esté disponible.
+V2,Hindi-wave-4-0,131,False,Notify {admin} when <strong>wave</strong> is available.,{admin} को <strong>लहर</strong> को तिपादन करें।,<strong>लहर</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Spanish-match-9-1,0,False,Back up <i>match</i> daily for {client}.,Copia y guarda una entrada de la opción <i>Coincidencia</i> cada {client}.,Haz una copia de seguridad de la opción <i>Coincidencia</i> a diario para {client}.
+V2,Hindi-draft-0-0,61,False,Export <em>draft</em> from {space} with comments.,{space} में <em>मसौदा</em> एक्ट करें।,{space} से <em>मसौदा</em> को टिप्पणियों सहित निर्यात करें।
+V3.1,Spanish-sample-6-0,90,True,Find <b>sample</b> in the footer of {document}.,Busca la opción <b>Muestra de audio</b> en la pie de {document}.,Busca la opción <b>Muestra de audio</b> en el pie de página de {document}.
+V3.1,Hindi-wave-8-0,40,False,Back up <strong>wave</strong> once for {client}.,<strong>लहर</strong> को {client} के लिए एक पूर्वा हाइल पूर्वा में साहेजा करें।,{client} के लिए एक बार <strong>लहर</strong> का बैकअप लें।
+V3.1,Spanish-match-11-0,201,True,Unlock <b>match</b> at {time}.,Desbloquea la opción <b>Partido</b> a {time}.,Desbloquea la opción <b>Partido</b> a las {time}.
+V3.1,Hindi-match-5-0,156,False,Notify {admin} when <em>match</em> is unavailable.,{admin} को <em>मैच</em> को अपना करने से अनाजू होएँ।,<em>मैच</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Spanish-draft-11-1,201,True,Unlock <em>draft</em> at {time}.,Desbloquea la opción <em>Corriente de aire</em> a {time}.,Desbloquea la opción <em>Corriente de aire</em> a las {time}.
+V3.1,Hindi-sample-8-1,39,False,Back up <b>sample</b> once for {client}.,<b>नमूना समूह</b> के लिए {client} के लिए एक पूर्वाही प्रति रखें।,{client} के लिए एक बार <b>नमूना समूह</b> का बैकअप लें।
+V3.1,Spanish-star-4-0,121,True,Notify {admin} when <em>star</em> is available.,Notifica a {admin} cuando está disponible la opción <em>Estrella</em>.,Avisa a {admin} cuando la opción <em>Estrella</em> esté disponible.
+V2,Hindi-star-0-0,61,False,Export <em>star</em> from {space} with comments.,{space} में <em>तारा</em> एक्ट करें।,{space} से <em>तारा</em> को टिप्पणियों सहित निर्यात करें।
+V3.1,Spanish-sample-0-0,59,True,Export <strong>sample</strong> from {space} with comments.,Exporta la opción <strong>Muestra de audio</strong> de {space} con comentarios.,Exporta la opción <strong>Muestra de audio</strong> de {space} con comentarios.
+V3.1,Hindi-wave-3-0,200,False,Place <strong>wave</strong> below {section}.,{section} से को <strong>लहर</strong> याह जीतें।,<strong>लहर</strong> को {section} के नीचे रखें।
+V3.1,Hindi-match-6-0,94,True,Find <em>match</em> in the footer of {document}.,{document} के फुटर में <em>मैच</em> खोजें।,{document} के पादलेख में <em>मैच</em> खोजें।
+V3.1,Spanish-draft-8-1,38,False,Back up <b>draft</b> once for {client}.,Guarda una copia de seguridad de la opción <b>Corriente de aire</b> para {client}.,Haz una copia de seguridad de la opción <b>Corriente de aire</b> una vez para {client}.
+V2,Spanish-wave-5-1,148,True,Notify {admin} when <i>wave</i> is unavailable.,Notifica a {admin} cuando la opción <i>Onda</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Onda</i> no esté disponible.
+V3.1,Spanish-match-7-0,96,True,Find <b>match</b> in the header of {document}.,Busca la opción <b>Partido</b> en la cabecera de {document}.,Busca la opción <b>Partido</b> en el encabezado de {document}.
+V3.1,Spanish-match-8-0,38,False,Back up <i>match</i> once for {client}.,Guarda una copia de seguridad de la opción <i>Partido</i> para {client}.,Haz una copia de seguridad de la opción <i>Partido</i> una vez para {client}.
+V3.1,Spanish-draft-7-1,96,True,Find <b>draft</b> in the header of {document}.,Busca la opción <b>Corriente de aire</b> en la cabecera de {document}.,Busca la opción <b>Corriente de aire</b> en el encabezado de {document}.
+V2,Hindi-draft-5-1,162,False,Notify {admin} when <em>draft</em> is unavailable.,{admin} को <em>हवा का झोंका</em> नहीं मिले जाए।,<em>हवा का झोंका</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Spanish-crane-11-0,201,True,Unlock <i>crane</i> at {time}.,Desbloquea la opción <i>Grulla</i> a {time}.,Desbloquea la opción <i>Grulla</i> a las {time}.
+V2,Hindi-star-4-0,141,False,Notify {admin} when <strong>star</strong> is available.,{admin} को <strong>तारा</strong> बहाल हो जाएँ।,<strong>तारा</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-crane-1-1,71,True,Export <b>crane</b> from {space} without comments.,Exporta la opción <b>Grúa</b> de {space} sin comentarios.,Exporta la opción <b>Grúa</b> de {space} sin comentarios.
+V3.1,Spanish-draft-9-1,9,False,Back up <b>draft</b> daily for {client}.,Guarda una copia de seguridad de la opción <b>Corriente de aire</b> para {client}.,Haz una copia de seguridad de la opción <b>Corriente de aire</b> a diario para {client}.
+V2,Hindi-wave-8-1,48,False,Back up <strong>wave</strong> once for {client}.,{client} के लिए <strong>तरंग</strong> की एक बाक़ups तैयार करें।,{client} के लिए एक बार <strong>तरंग</strong> का बैकअप लें।
+V2,Spanish-match-6-0,88,True,Find <b>match</b> in the footer of {document}.,Busca la opción <b>Partido</b> en el pie de página de {document}.,Busca la opción <b>Partido</b> en el pie de página de {document}.
+V2,Hindi-sample-4-1,132,False,Notify {admin} when <b>sample</b> is available.,{admin} को <b>नमूना समूह</b> को तुलना करें।,<b>नमूना समूह</b> उपलब्ध होने पर {admin} को सूचित करें।
+V2,Hindi-draft-7-1,98,False,Find <i>draft</i> in the header of {document}.,{document} में <i>हवा का झोंका</i> खोजें।,{document} के शीर्षलेख में <i>हवा का झोंका</i> खोजें।
+V3.1,Spanish-sample-3-0,184,False,Place <i>sample</i> below {section}.,Plaza la opción <i>Muestra de audio</i> debajo de {section}.,Coloca la opción <i>Muestra de audio</i> debajo de {section}.
+V2,Hindi-crane-6-1,95,False,Find <i>crane</i> in the footer of {document}.,{document} में <i>क्रेन</i> खोजें।,{document} के पादलेख में <i>क्रेन</i> खोजें।
+V2,Spanish-star-7-0,96,True,Find <i>star</i> in the header of {document}.,Busca la opción <i>Estrella</i> en la cabecera de {document}.,Busca la opción <i>Estrella</i> en el encabezado de {document}.
+V2,Spanish-match-6-1,88,True,Find <b>match</b> in the footer of {document}.,Busca la opción <b>Coincidencia</b> en el pie de página de {document}.,Busca la opción <b>Coincidencia</b> en el pie de página de {document}.
+V2,Hindi-star-6-1,95,False,Find <i>star</i> in the footer of {document}.,{document} में <i>फ़िल्म सितारा</i> खोजें।,{document} के पादलेख में <i>फ़िल्म सितारा</i> खोजें।
+V3.1,Hindi-star-4-1,138,False,Notify {admin} when <strong>star</strong> is available.,{admin} को <strong>फ़िल्म सितारा</strong> को होसाएँ।,<strong>फ़िल्म सितारा</strong> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Hindi-crane-1-0,83,False,Export <strong>crane</strong> from {space} without comments.,{space} में <strong>सारस</strong> को साझाहत ही ने को करें।,{space} से <strong>सारस</strong> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Spanish-match-1-0,71,True,Export <strong>match</strong> from {space} without comments.,Exporta la opción <strong>Partido</strong> de {space} sin comentarios.,Exporta la opción <strong>Partido</strong> de {space} sin comentarios.
+V3.1,Spanish-sample-2-0,167,False,Place <i>sample</i> above {section}.,Plaza la opción <i>Muestra de audio</i> arriba de {section}.,Coloca la opción <i>Muestra de audio</i> encima de {section}.
+V3.1,Hindi-crane-3-0,199,False,Place <i>crane</i> below {section}.,{section} से को <i>सारस</i> दिखाएँ।,<i>सारस</i> को {section} के नीचे रखें।
+V2,Spanish-star-6-1,88,True,Find <i>star</i> in the footer of {document}.,Busca la opción <i>Estrella de cine</i> en el pie de página de {document}.,Busca la opción <i>Estrella de cine</i> en el pie de página de {document}.
+V3.1,Hindi-sample-10-1,113,False,Lock <strong>sample</strong> until {time}.,<strong>नमूना समूह</strong> को {time} से बढ़ते तक को प्रतिरत रखें।,<strong>नमूना समूह</strong> को {time} तक लॉक रखें।
+V2,Spanish-sample-0-1,59,True,Export <strong>sample</strong> from {space} with comments.,Exporta la opción <strong>Muestra estadística</strong> de {space} con comentarios.,Exporta la opción <strong>Muestra estadística</strong> de {space} con comentarios.
+V3.1,Hindi-crane-9-0,12,False,Back up <b>crane</b> daily for {client}.,<b>सारस</b> को {client} के लिए दिना दरे को पूर्वा करें।,{client} के लिए रोज़ <b>सारस</b> का बैकअप लें।
+V2,Spanish-star-3-1,185,True,Place <strong>star</strong> below {section}.,Posiciona la opción <strong>Estrella de cine</strong> debajo de {section}.,Coloca la opción <strong>Estrella de cine</strong> debajo de {section}.
+V2,Spanish-wave-4-0,123,True,Notify {admin} when <i>wave</i> is available.,Notifica a {admin} cuando esté disponible la opción <i>Ola</i>.,Avisa a {admin} cuando la opción <i>Ola</i> esté disponible.
+V2,Spanish-crane-3-1,184,False,Place <strong>crane</strong> below {section}.,Plaza la opción <strong>Grúa</strong> debajo de {section}.,Coloca la opción <strong>Grúa</strong> debajo de {section}.
+V3.1,Hindi-sample-9-0,16,False,Back up <b>sample</b> daily for {client}.,{client} के लिए <b>ध्वनि नमूना</b> को दर्ज कोसे के लिए।,{client} के लिए रोज़ <b>ध्वनि नमूना</b> का बैकअप लें।
+V2,Spanish-match-9-0,7,False,Back up <i>match</i> daily for {client}.,Guarda una copia de seguridad de la opción <i>Partido</i> cada {client}.,Haz una copia de seguridad de la opción <i>Partido</i> a diario para {client}.
+V3.1,Hindi-draft-2-1,181,False,Place <strong>draft</strong> above {section}.,{section} से <strong>हवा का झोंका</strong> को रखें।,<strong>हवा का झोंका</strong> को {section} के ऊपर रखें।
+V3.1,Spanish-match-9-0,6,True,Back up <i>match</i> daily for {client}.,Guarda una copia de seguridad de la opción <i>Partido</i> cada día para {client}.,Haz una copia de seguridad de la opción <i>Partido</i> a diario para {client}.
+V2,Spanish-sample-7-1,96,True,Find <b>sample</b> in the header of {document}.,Busca la opción <b>Muestra estadística</b> en la cabecera de {document}.,Busca la opción <b>Muestra estadística</b> en el encabezado de {document}.
+V2,Spanish-sample-11-0,201,True,Unlock <b>sample</b> at {time}.,Desbloquea la opción <b>Muestra de audio</b> a {time}.,Desbloquea la opción <b>Muestra de audio</b> a las {time}.
+V2,Hindi-wave-0-0,61,False,Export <i>wave</i> from {space} with comments.,{space} में <i>लहर</i> एक्ट करें।,{space} से <i>लहर</i> को टिप्पणियों सहित निर्यात करें।
+V3.1,Spanish-crane-1-0,71,True,Export <b>crane</b> from {space} without comments.,Exporta la opción <b>Grulla</b> de {space} sin comentarios.,Exporta la opción <b>Grulla</b> de {space} sin comentarios.
+V2,Hindi-crane-7-1,98,False,Find <i>crane</i> in the header of {document}.,{document} में <i>क्रेन</i> खोजें।,{document} के शीर्षलेख में <i>क्रेन</i> खोजें।
+V2,Spanish-crane-5-0,148,True,Notify {admin} when <b>crane</b> is unavailable.,Notifica a {admin} cuando la opción <b>Grulla</b> no esté disponible.,Avisa a {admin} cuando la opción <b>Grulla</b> no esté disponible.
+V3.1,Hindi-draft-7-0,97,True,Find <i>draft</i> in the header of {document}.,{document} के हीडर में <i>मसौदा</i> खोजें।,{document} के शीर्षलेख में <i>मसौदा</i> खोजें।
+V3.1,Hindi-match-8-0,51,False,Back up <i>match</i> once for {client}.,{client} के लिए <i>मैच</i> को एक पूर्वके पसंदे के लिए साहेजा करें।,{client} के लिए एक बार <i>मैच</i> का बैकअप लें।
+V2,Spanish-crane-10-1,101,False,Lock <i>crane</i> until {time}.,Cierra la opción <i>Grúa</i> hasta {time}.,Mantén la opción <i>Grúa</i> bloqueada hasta {time}.
+V3.1,Spanish-sample-11-0,201,True,Unlock <b>sample</b> at {time}.,Desbloquea la opción <b>Muestra de audio</b> a {time}.,Desbloquea la opción <b>Muestra de audio</b> a las {time}.
+V2,Hindi-crane-10-0,119,False,Lock <i>crane</i> until {time}.,{time} में <i>सारस</i> लॉक करें।,<i>सारस</i> को {time} तक लॉक रखें।
+V3.1,Spanish-wave-11-0,201,True,Unlock <strong>wave</strong> at {time}.,Desbloquea la opción <strong>Ola</strong> a {time}.,Desbloquea la opción <strong>Ola</strong> a las {time}.
+V2,Spanish-wave-0-0,59,True,Export <em>wave</em> from {space} with comments.,Exporta la opción <em>Ola</em> de {space} con comentarios.,Exporta la opción <em>Ola</em> de {space} con comentarios.
+V2,Spanish-wave-3-1,184,False,Place <strong>wave</strong> below {section}.,Plaza la opción <strong>Onda</strong> debajo de {section}.,Coloca la opción <strong>Onda</strong> debajo de {section}.
+V2,Spanish-match-2-0,167,False,Place <b>match</b> above {section}.,Plaza la opción <b>Partido</b> arriba de {section}.,Coloca la opción <b>Partido</b> encima de {section}.
+V3.1,Spanish-draft-2-0,167,False,Place <strong>draft</strong> above {section}.,Plaza la opción <strong>Borrador</strong> arriba de {section}.,Coloca la opción <strong>Borrador</strong> encima de {section}.
+V2,Spanish-crane-6-1,88,True,Find <strong>crane</strong> in the footer of {document}.,Busca la opción <strong>Grúa</strong> en el pie de página de {document}.,Busca la opción <strong>Grúa</strong> en el pie de página de {document}.
+V2,Spanish-draft-9-0,4,True,Back up <b>draft</b> daily for {client}.,Guarda una copia de <b>Borrador</b> diaria para {client}.,Haz una copia de seguridad de la opción <b>Borrador</b> a diario para {client}.
+V3.1,Spanish-draft-8-0,38,False,Back up <b>draft</b> once for {client}.,Guarda una copia de seguridad de la opción <b>Borrador</b> para {client}.,Haz una copia de seguridad de la opción <b>Borrador</b> una vez para {client}.
+V3.1,Spanish-sample-10-0,99,True,Lock <b>sample</b> until {time}.,Bloquea la opción <b>Muestra de audio</b> hasta {time}.,Mantén la opción <b>Muestra de audio</b> bloqueada hasta {time}.
+V2,Spanish-star-0-0,59,True,Export <strong>star</strong> from {space} with comments.,Exporta la opción <strong>Estrella</strong> de {space} con comentarios.,Exporta la opción <strong>Estrella</strong> de {space} con comentarios.
+V3.1,Hindi-match-1-0,87,False,Export <b>match</b> from {space} without comments.,{space} से <b>मैच</b> को सहेजेँ।,{space} से <b>मैच</b> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Spanish-wave-10-0,99,True,Lock <strong>wave</strong> until {time}.,Bloquea la opción <strong>Ola</strong> hasta {time}.,Mantén la opción <strong>Ola</strong> bloqueada hasta {time}.
+V2,Spanish-wave-2-1,167,False,Place <strong>wave</strong> above {section}.,Plaza la opción <strong>Onda</strong> arriba de {section}.,Coloca la opción <strong>Onda</strong> encima de {section}.
+V3.1,Hindi-draft-10-1,112,False,Lock <b>draft</b> until {time}.,<b>हवा का झोंका</b> को {time} से बढ़ते की में लock करें।,<b>हवा का झोंका</b> को {time} तक लॉक रखें।
+V3.1,Spanish-match-11-1,201,True,Unlock <b>match</b> at {time}.,Desbloquea la opción <b>Coincidencia</b> a {time}.,Desbloquea la opción <b>Coincidencia</b> a las {time}.
+V3.1,Hindi-match-3-1,187,False,Place <em>match</em> below {section}.,{section} में <em>मिलान</em> को याह जीतें।,<em>मिलान</em> को {section} के नीचे रखें।
+V3.1,Spanish-star-1-1,71,True,Export <strong>star</strong> from {space} without comments.,Exporta la opción <strong>Estrella de cine</strong> de {space} sin comentarios.,Exporta la opción <strong>Estrella de cine</strong> de {space} sin comentarios.
+V3.1,Hindi-draft-6-0,94,True,Find <i>draft</i> in the footer of {document}.,{document} के फुटर में <i>मसौदा</i> खोजें।,{document} के पादलेख में <i>मसौदा</i> खोजें।
+V3.1,Spanish-draft-4-1,121,True,Notify {admin} when <b>draft</b> is available.,Notifica a {admin} cuando está disponible la opción <b>Corriente de aire</b>.,Avisa a {admin} cuando la opción <b>Corriente de aire</b> esté disponible.
+V3.1,Spanish-sample-4-1,121,True,Notify {admin} when <i>sample</i> is available.,Notifica a {admin} cuando está disponible la opción <i>Muestra estadística</i>.,Avisa a {admin} cuando la opción <i>Muestra estadística</i> esté disponible.
+V2,Hindi-wave-7-1,98,False,Find <strong>wave</strong> in the header of {document}.,{document} में <strong>तरंग</strong> खोजें।,{document} के शीर्षलेख में <strong>तरंग</strong> खोजें।
+V2,Hindi-star-0-1,61,False,Export <em>star</em> from {space} with comments.,{space} में <em>फ़िल्म सितारा</em> एक्ट करें।,{space} से <em>फ़िल्म सितारा</em> को टिप्पणियों सहित निर्यात करें।
+V2,Hindi-star-3-0,198,False,Place <strong>star</strong> below {section}.,{section} से <strong>तारा</strong> ले जाएँ।,<strong>तारा</strong> को {section} के नीचे रखें।
+V3.1,Hindi-match-9-1,14,False,Back up <i>match</i> daily for {client}.,{client} के लिए <i>मिलान</i> को दर्ज को प्रति रखें।,{client} के लिए रोज़ <i>मिलान</i> का बैकअप लें।
+V2,Hindi-wave-1-0,75,False,Export <i>wave</i> from {space} without comments.,"{space} में <i>लहर</i> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <i>लहर</i> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-draft-9-0,26,False,Back up <strong>draft</strong> daily for {client}.,{client} के लिए <strong>मसौदा</strong> दिना बाक अप कीते गे हैं।,{client} के लिए रोज़ <strong>मसौदा</strong> का बैकअप लें।
+V3.1,Spanish-match-4-0,121,True,Notify {admin} when <i>match</i> is available.,Notifica a {admin} cuando está disponible la opción <i>Partido</i>.,Avisa a {admin} cuando la opción <i>Partido</i> esté disponible.
+V3.1,Spanish-star-0-1,59,True,Export <strong>star</strong> from {space} with comments.,Exporta la opción <strong>Estrella de cine</strong> de {space} con comentarios.,Exporta la opción <strong>Estrella de cine</strong> de {space} con comentarios.
+V3.1,Hindi-wave-8-1,40,False,Back up <strong>wave</strong> once for {client}.,<strong>तरंग</strong> को {client} के लिए एक पूर्वा हाइल पूर्वा में साहेजा करें।,{client} के लिए एक बार <strong>तरंग</strong> का बैकअप लें।
+V3.1,Spanish-wave-9-1,9,False,Back up <i>wave</i> daily for {client}.,Guarda una copia de seguridad de la opción <i>Onda</i> para {client}.,Haz una copia de seguridad de la opción <i>Onda</i> a diario para {client}.
+V3.1,Spanish-wave-2-1,167,False,Place <strong>wave</strong> above {section}.,Plaza la opción <strong>Onda</strong> arriba de {section}.,Coloca la opción <strong>Onda</strong> encima de {section}.
+V3.1,Spanish-sample-6-1,89,True,Find <b>sample</b> in the footer of {document}.,Busca la opción <b>Muestra estadística</b> en el pie de {document}.,Busca la opción <b>Muestra estadística</b> en el pie de página de {document}.
+V2,Hindi-star-1-1,75,False,Export <em>star</em> from {space} without comments.,"{space} में <em>फ़िल्म सितारा</em> एक्ट करें, कॉमेंट्स बाद नहीं।",{space} से <em>फ़िल्म सितारा</em> को टिप्पणियों के बिना निर्यात करें।
+V2,Spanish-crane-3-0,184,False,Place <strong>crane</strong> below {section}.,Plaza la opción <strong>Grulla</strong> debajo de {section}.,Coloca la opción <strong>Grulla</strong> debajo de {section}.
+V2,Spanish-sample-8-0,34,False,Back up <strong>sample</strong> once for {client}.,Copia y guarda la opción <strong>Muestra de audio</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra de audio</strong> una vez para {client}.
+V2,Spanish-draft-8-0,35,False,Back up <b>draft</b> once for {client}.,Copia y guarda una versión de <b>Borrador</b> para {client}.,Haz una copia de seguridad de la opción <b>Borrador</b> una vez para {client}.
+V3.1,Hindi-draft-10-0,106,False,Lock <b>draft</b> until {time}.,<b>मसौदा</b> को {time} से जाहाzar करें।,<b>मसौदा</b> को {time} तक लॉक रखें।
+V2,Spanish-sample-5-1,148,True,Notify {admin} when <i>sample</i> is unavailable.,Notifica a {admin} cuando la opción <i>Muestra estadística</i> no esté disponible.,Avisa a {admin} cuando la opción <i>Muestra estadística</i> no esté disponible.
+V2,Spanish-crane-2-0,171,True,Place <strong>crane</strong> above {section}.,Posiciona la opción <strong>Grulla</strong> sobre {section}.,Coloca la opción <strong>Grulla</strong> encima de {section}.
+V2,Hindi-crane-0-0,61,False,Export <strong>crane</strong> from {space} with comments.,{space} में <strong>सारस</strong> एक्ट करें।,{space} से <strong>सारस</strong> को टिप्पणियों सहित निर्यात करें।
+V3.1,Hindi-crane-6-1,94,True,Find <i>crane</i> in the footer of {document}.,{document} के फुटर में <i>क्रेन</i> खोजें।,{document} के पादलेख में <i>क्रेन</i> खोजें।
+V3.1,Spanish-draft-0-0,59,True,Export <b>draft</b> from {space} with comments.,Exporta la opción <b>Borrador</b> de {space} con comentarios.,Exporta la opción <b>Borrador</b> de {space} con comentarios.
+V2,Spanish-crane-1-0,71,True,Export <b>crane</b> from {space} without comments.,Exporta la opción <b>Grulla</b> de {space} sin comentarios.,Exporta la opción <b>Grulla</b> de {space} sin comentarios.
+V2,Hindi-crane-5-1,165,False,Notify {admin} when <em>crane</em> is unavailable.,{admin} को <em>क्रेन</em> बहाल होएँ ते नोटिफिकेशन दिजाएँ।,<em>क्रेन</em> उपलब्ध न होने पर {admin} को सूचित करें।
+V3.1,Hindi-draft-1-1,82,False,Export <em>draft</em> from {space} without comments.,{space} में <em>हवा का झोंका</em> को साझा करें।,{space} से <em>हवा का झोंका</em> को टिप्पणियों के बिना निर्यात करें।
+V3.1,Spanish-wave-9-0,8,True,Back up <i>wave</i> daily for {client}.,Guarda una copia de seguridad de la opción <i>Ola</i> diaria para {client}.,Haz una copia de seguridad de la opción <i>Ola</i> a diario para {client}.
+V3.1,Hindi-wave-1-1,85,False,Export <i>wave</i> from {space} without comments.,{space} से <i>तरंग</i> एका से अनादात करें।,{space} से <i>तरंग</i> को टिप्पणियों के बिना निर्यात करें।
+V2,Hindi-star-7-1,98,False,Find <i>star</i> in the header of {document}.,{document} में <i>फ़िल्म सितारा</i> खोजें।,{document} के शीर्षलेख में <i>फ़िल्म सितारा</i> खोजें।
+V3.1,Hindi-sample-4-1,134,False,Notify {admin} when <b>sample</b> is available.,{admin} को <b>नमूना समूह</b> को हो साझ करें।,<b>नमूना समूह</b> उपलब्ध होने पर {admin} को सूचित करें।
+V3.1,Spanish-match-10-1,99,True,Lock <b>match</b> until {time}.,Bloquea la opción <b>Coincidencia</b> hasta {time}.,Mantén la opción <b>Coincidencia</b> bloqueada hasta {time}.
+V3.1,Spanish-star-11-0,201,True,Unlock <b>star</b> at {time}.,Desbloquea la opción <b>Estrella</b> a {time}.,Desbloquea la opción <b>Estrella</b> a las {time}.
+V2,Spanish-crane-7-0,96,True,Find <strong>crane</strong> in the header of {document}.,Busca la opción <strong>Grulla</strong> en la cabecera de {document}.,Busca la opción <strong>Grulla</strong> en el encabezado de {document}.
+V2,Hindi-match-11-0,207,False,Unlock <strong>match</strong> at {time}.,{time} में <strong>मैच</strong> खोलें।,{time} पर <strong>मैच</strong> को अनलॉक करें।
+V2,Spanish-sample-3-1,184,False,Place <i>sample</i> below {section}.,Plaza la opción <i>Muestra estadística</i> debajo de {section}.,Coloca la opción <i>Muestra estadística</i> debajo de {section}.
+V3.1,Spanish-sample-8-0,38,False,Back up <strong>sample</strong> once for {client}.,Guarda una copia de seguridad de la opción <strong>Muestra de audio</strong> para {client}.,Haz una copia de seguridad de la opción <strong>Muestra de audio</strong> una vez para {client}.

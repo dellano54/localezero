@@ -1,0 +1,11 @@
+{
+  "rows": 4736,
+  "counts": {
+    "v1": 1280,
+    "markup": 1440,
+    "json": 576,
+    "prose": 864,
+    "two_terms": 576
+  },
+  "sha256": "cd402f6f14e717f48ee326952b5ecbb3b564744b1b950e095adbe21d509989d0"
+}
