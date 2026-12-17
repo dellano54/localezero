@@ -1,4 +1,23 @@
-__pycache__/
+﻿__pycache__/
+*.pyc
 *.safetensors
 *.tgz
 .env
+.env.*
+.DS_Store
+Thumbs.db
+
+# local caches / outputs
+runs/
+vendor/
+.kaggle-model/
+.kaggle-upload/
+*.zip
+
+# editor
+.vscode/
+.idea/
+
+# local social/media drafts
+LocaleZero-LinkedIn.png
+_tmp_*.py

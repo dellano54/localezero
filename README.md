@@ -1,65 +1,153 @@
-# LocaleZero-2B — glossary-aware UI localization with a 2B open model
+# LocaleZero
 
-**Dellano Samuel Fernandez** (solo) · Adaptive Intelligence Challenge, HackCulture · submitted **17 December 2026** (deadline 17 Dec 2026, 23:59 IST)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
+![Base model](https://img.shields.io/badge/base-Qwen3.5--2B-111827)
+![Adapter](https://img.shields.io/badge/adapter-LoRA-0f766e)
+![License](https://img.shields.io/badge/license-Apache--2.0-1f6feb)
+![Task](https://img.shields.io/badge/task-glossary--aware%20UI%20localization-6d5bd0)
 
-> **Status:** released on Hugging Face and Kaggle, with source and documentation on GitHub. Kaggle notebook publication and the HackCulture form remain.
+LocaleZero is a small LoRA adaptation of [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) for **glossary-aware UI localization**. It translates UI strings while respecting product terminology, context, placeholders, markup, and formatting constraints.
 
-**LocaleZero-2B** is a set of LoRA adapters for [`Qwen/Qwen3.5-2B`](https://huggingface.co/Qwen/Qwen3.5-2B) (Apache-2.0) that teach a 2B model to localize UI strings against an unfamiliar company glossary — picking the right sense of an ambiguous term from product context while preserving HTML tags, inline code, placeholders, variables, ICU syntax, JSON/XML keys and style instructions. Hindi and Spanish are the primary targets.
+This repository contains the full reproducibility package: training data lineage, Adaption Labs training records, benchmark generation scripts, the local judge harness, official score outputs, and release-ready model/dataset cards.
 
-**Public releases:** [Hugging Face model](https://huggingface.co/dme5245/localezero-2b) · [Hugging Face dataset](https://huggingface.co/datasets/dme5245/localezero-dataset) · [Kaggle model](https://www.kaggle.com/models/machinet5/localezero-2b) · [GitHub repository](https://github.com/dellano54/localezero)
+## Releases
 
-## Official IFMTBench results (local Qwen3.5-35B-A3B judge)
+| Platform | Link | What it contains |
+|---|---|---|
+| Hugging Face model | [dme5245/localezero-2b](https://huggingface.co/dme5245/localezero-2b) | Recommended V5 adapter (root) + V3.1/V4 ablations, model card, scores |
+| Hugging Face dataset | [dme5245/localezero-dataset](https://huggingface.co/datasets/dme5245/localezero-dataset) | V1-V5 training data, held-out suites, lexicons, manifests, provenance |
+| Kaggle model | [machinet5/localezero-2b](https://www.kaggle.com/models/machinet5/localezero-2b) | V5 / V4 / V3.1 PyTorch PEFT adapter variations |
+| Kaggle dataset | [machinet5/localezero-kaggle-input](https://www.kaggle.com/datasets/machinet5/localezero-kaggle-input) | Packaged benchmark input bundle |
+| GitHub | [dellano54/localezero](https://github.com/dellano54/localezero) | Source, data, harness, reports, release staging |
 
-Evaluator: Tencent `run_eval.py`, unmodified. Splits: `single` 4,506 rows, `multi` 2,838 rows, `pilot` 84 rows. Judge: local **Qwen3.5-35B-A3B** (bf16, offline, greedy, 256 new tokens) through `scripts/judge_server.py`; greedy policy decoding with `enable_thinking=False`.
+## Results
+
+Official IFMTBench evaluation was run with Tencent's unmodified `run_eval.py`. Generation and local-judge scoring ran on a **1x NVIDIA RTX PRO 6000 Blackwell GPU machine**. The judge was a local **Qwen3.5-35B-A3B** OpenAI-compatible endpoint (greedy, `enable_thinking=False`, 256 max new tokens).
+
+> Scores are from a disclosed local judge for internal comparison. They are **not** directly comparable to published IFMTBench leaderboard numbers.
+
+### Overall
 
 | Model | Pilot (84) | Single (4,506) | Multi (2,838) |
 |---|---:|---:|---:|
-| base `Qwen/Qwen3.5-2B` | 78.57 | 57.03 | 27.80 |
-| V3.1 | 78.10 | 61.04 | 31.87 |
-| V4 | 82.62 | 60.92 | 32.15 |
-| **V5 (recommended)** | **84.05** | **67.08** | **44.42** |
+| Base Qwen3.5-2B | 78.57 | 57.03 | 27.80 |
+| LocaleZero V3.1 | 78.10 | 61.04 | 31.87 |
+| LocaleZero V4 | 82.62 | 60.92* | 32.15 |
+| **LocaleZero V5 (recommended)** | **84.05** | **67.08** | **44.42** |
 
-V5 vs base: **+5.48 / +10.05 / +16.64** points. Coverage: 21,852 / 21,853 rows scored (one V4/single item unscored). Raw scores: [`submission/official_scores_local.json`](submission/official_scores_local.json).
+\*V4 single scored 4,505/4,506 rows (one unscored). V5 scored every evaluated row.
 
-These are **disclosed local-judge scores**, not the published IFMTBench leaderboard judge; do not compare them to leaderboard numbers. See the limitations in the submission write-up.
+**V5 gain over base:** +5.48 (pilot), +10.05 (single), +16.62 (multi) points.
 
-## Submission documents
+<p align="center">
+  <img src="docs/assets/benchmark-overall.png" alt="Overall IFMTBench scores" width="920" />
+</p>
 
-| File | Purpose |
+### Single-constraint breakdown
+
+The largest gains are in glossary-constrained and context-aware translation, while format-preservation categories remain strong.
+
+<p align="center">
+  <img src="docs/assets/benchmark-single-breakdown.png" alt="Single-constraint IFMTBench breakdown" width="980" />
+</p>
+
+### Multi-constraint breakdown
+
+V5 improves most where glossary constraints are combined with context, style, and structured-data requirements.
+
+<p align="center">
+  <img src="docs/assets/benchmark-multi-breakdown.png" alt="Multi-constraint IFMTBench breakdown" width="960" />
+</p>
+
+### Improvement over base
+
+<p align="center">
+  <img src="docs/assets/benchmark-delta.png" alt="V5 improvement over base" width="760" />
+</p>
+
+Raw score artifact: [`submission/official_scores_local.json`](submission/official_scores_local.json).
+
+## Task
+
+Input is a UI localization instruction containing source text plus constraints (glossary, context, format/style rules). Output is the localized string.
+
+```text
+Translate the following UI string from English to Hindi.
+Context: A saved-items button in a sidebar.
+Glossary: translate 'Favorites' as 'पसंद'.
+Source: Favorites
+```
+
+Expected behavior: pick the glossary sense that matches context, keep UI brevity, and preserve placeholders/tags/structure.
+
+## Training (Adaption Labs)
+
+All model training runs were executed on **Adaption Labs AutoScientist** using the same LoRA recipe over `Qwen/Qwen3.5-2B`. The V5 dataset also includes rows generated through **Adaption Labs Invent** and filtered locally before training.
+
+### Common training recipe
+
+| Setting | Value |
 |---|---|
-| [`submission/SUBMISSION.md`](submission/SUBMISSION.md) | Full write-up: problem, data, training, evaluation, limitations, reproducibility, rubric mapping |
-| [`submission/SUBMISSION_SHORT.md`](submission/SUBMISSION_SHORT.md) | 330-word HackCulture submission copy |
-| [`submission/MODEL_CARD.md`](submission/MODEL_CARD.md) | Hugging Face model card (V5 recommended; V3.1/V4 ablations) |
-| [`submission/DATASET_CARD.md`](submission/DATASET_CARD.md) | Hugging Face dataset card (V1–V5 data, provenance, filters, hashes) |
-| [`submission/RELEASE_CHECKLIST.md`](submission/RELEASE_CHECKLIST.md) | Exact publish/upload steps + submission checklist |
-| [`submission/official_scores_local.json`](submission/official_scores_local.json) | Raw official-evaluator score rows |
+| Base model | `Qwen/Qwen3.5-2B` |
+| Method | LoRA |
+| Rank / alpha / dropout | 16 / 32 / 0.05 |
+| Target modules | `k_proj, up_proj, o_proj, q_proj, down_proj, v_proj, gate_proj` |
+| Learning rate / scheduler | `1e-4`, cosine |
+| Batch / warmup / weight decay | 8 / 0.05 / 0.01 |
+| Train on inputs | false |
+| Loss / epochs | SFT / 3 |
 
-Upload-ready staging lives in `release/model/localezero-2b` (V5 at root, `v3.1/`, `v4/`, model card, scores) and `release/dataset/localezero` (training sets, held-out suites, lexicons, manifests, provenance, dataset card). Rebuild with `python scripts/stage_release.py`.
+### Per-run record
 
-## Repo map
+| Version | Dataset | Rows | Adaption run | Result | Notes |
+|---|---|---:|---|---|---|
+| V1 (control) | `train.jsonl` | 1,280 | `3a1044aa-d933-43e2-908a-c013d5b7dc46` | completed | Initial glossary-aware Hindi/Spanish baseline. |
+| V2 | `LocaleZero-v2.jsonl` | 4,736 | `180b0e60-e6a6-4e0a-91a3-d4989b3fe5ac` | completed | Expanded coverage / harder constraints. |
+| V3 (failed) | `LocaleZero-v3-candidate.jsonl` | 4,736 | `b143775b-fa7c-4960-ad9f-b14323d59d22` | failed | Under-trained; replaced by V3.1 rerun. |
+| V3.1 | `LocaleZero-v3-candidate.jsonl` | 4,736 | `c4ba60ad-9c1f-4baf-bd10-6e3a1b4a4b94` | succeeded | Verified recipe retrain. Eval loss 0.00932, win rate 0.9515 (Adaption run metrics). |
+| V4 | `LocaleZero-v4-ifmt.jsonl` | 5,888 | `ebfa6a9c-6935-4fe7-9909-bed150c88df1` | succeeded | Added 1,152 format/contrast rows. Win rate 0.9365. |
+| V5 (attempt 1) | `LocaleZero-v5-ifmt.jsonl` | 8,144 | `3bb33086-a637-4962-a20f-7625830879b4` | failed | Pre-start failure. |
+| V5 (final) | `LocaleZero-v5-ifmt.jsonl` | 8,144 | `9167e8d0-a5e6-4ab5-8c2f-4d1f9df7040b` | succeeded | Final recommended model. Eval loss 0.1763, win rate 0.8333, 63 steps, 3 epochs. |
 
-| Path | Contents |
-|---|---|
-| `build.py`, `build_v2.py`, `build_v3.py`, `build_v4.py`, `scripts/build_v5.py` | V1–V5 dataset builders and validation |
-| `data/` | Frozen datasets (`LocaleZero-v5-ifmt.jsonl` 8,144 rows is final), held-out suites, lexicons, manifests, `v5-report.json` |
-| `scripts/run_bench_gpu.py` | Offline GPU generation for base / V3.1 / V4 / V5 across local, fresh, external, pilot and full splits |
-| `scripts/judge_server.py`, `scripts/judge_and_score.py` | Local OpenAI-compatible judge server + one-shot background start, health wait, md5 check, official scoring, `official_scores_local.json` |
-| `scripts/score_official.py`, `scripts/upload_adaption.py`, `scripts/fetch_adaption.py` | Official-evaluator API wrapper and Adaption dataset helpers |
-| `scripts/build_kaggle_bundle.py`, `build_kaggle_notebook.py`, `LocaleZero-Kaggle.ipynb` | Kaggle input/notebook packaging. Generation and scoring ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine. The checked-in notebook still has the earlier online API-judge Part 3; the local-judge flow actually used is `scripts/judge_server.py` + `scripts/judge_and_score.py` |
-| `LocaleZero-V5.zip`, `LocaleZero-V4.zip`, `LocaleZero-V3.1.zip`, `LocaleZero-V2.zip`, `LocaleZero-V3.zip` | LoRA adapter archives (PEFT) |
-| `reports/`, `docs/` | Per-version run records, score CSVs, design/audit notes, older README checkpoint (`docs/checkpoint-2026-12-12.md`) |
-| `submission/`, `release/` | Write-up, cards, score file, and upload-ready staging |
+### V5 data generation (Adaption Invent)
 
-## Quick use
+V5 adds 2,256 accepted rows (from 2,300 requested, 49 rejected by local validation) on top of V4 (5,888 rows), for a total of 8,144 rows.
+
+| Invent job | Purpose | Output rows used |
+|---|---|---:|
+| `64193034-90a7-4eca-a3c4-cb40d0a7d5fb` | Format-preserving localization | 800 |
+| `b4e3dfa5-856c-485b-965a-9e484fc75bbf` | Glossary/style constraints | 800 |
+| `8dee31da-0f0c-4387-8ec6-2c031373059d` | Broader IFMT-style coverage | 656 |
+
+V5 processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
+
+Training/provenance records are included in [`reports/`](reports/), [`docs/`](docs/), and [`release/dataset/localezero/provenance/`](release/dataset/localezero/provenance/).
+
+## Evaluation harness
+
+The evaluation stack is intentionally simple and reproducible:
+
+1. **Generation** (`scripts/run_bench_gpu.py`): loads base Qwen3.5-2B once, applies each LoRA adapter, generates deterministic outputs (`do_sample=False`, `enable_thinking=False`) for local/fresh/external/pilot/single/multi splits.
+2. **Judge server** (`scripts/judge_server.py`): serves local Qwen3.5-35B-A3B behind an OpenAI-compatible `/v1/chat/completions` endpoint for the official evaluator.
+3. **Scoring** (`scripts/judge_and_score.py`): hashes inputs (`md5 = sha256(input)` as used by this run), checks coverage, runs Tencent's unmodified `run_eval.py`, and writes summaries/details plus `official_scores_local.json`.
+
+Hardware used for reported generation/scoring: **1x NVIDIA RTX PRO 6000 Blackwell GPU machine**.
+
+## Quickstart (inference)
+
+```bash
+pip install -r requirements.txt
+```
 
 ```python
 from peft import PeftModel
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 base_id = "Qwen/Qwen3.5-2B"
-adapter = "dme5245/localezero-2b"          # V5 at repo root; V3.1 at v3.1/; V4 at v4/
-tok = AutoTokenizer.from_pretrained(base_id, padding_side="left")
-model = AutoModelForImageTextToText.from_pretrained(base_id, dtype="bfloat16", device_map="auto").eval()
+adapter = "dme5245/localezero-2b"  # V5 at repo root; V3.1 at v3.1/; V4 at v4/
+
+tok = AutoTokenizer.from_pretrained(base_id)
+model = AutoModelForImageTextToText.from_pretrained(base_id, torch_dtype="auto", device_map="auto")
 model = PeftModel.from_pretrained(model, adapter)
 
 messages = [{"role": "user", "content": (
@@ -68,32 +156,114 @@ messages = [{"role": "user", "content": (
     "Glossary: translate 'Favorites' as 'पसंद'.\n"
     "Source: Favorites"
 )}]
+
 text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, enable_thinking=False)
 inputs = tok(text, return_tensors="pt").to(model.device)
 out = model.generate(**inputs, do_sample=False, max_new_tokens=256)
 print(tok.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True))
 ```
 
-## Reproduce scoring (1× RTX PRO 6000 Blackwell GPU machine)
+## Reproduce
+
+### 1. Environment
 
 ```bash
-# after Part 1 cache + Part 2 generation exist under /kaggle/working/localezero
-python /kaggle/working/localezero/scripts/judge_server.py \
-  --model /kaggle/input/models/qwen-lm/qwen-3-5/transformers/qwen3.5-35b-a3b/1 \
-  --port 8877 --batch-size 16 --max-new-tokens 256   # (judge_and_score.py starts this for you)
-python /kaggle/working/localezero/scripts/judge_and_score.py
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-`judge_and_score.py` writes `inputs_hashed_{single,multi}.jsonl` (md5 = sha256(input)), starts the judge in the background (log: `runs/kaggle/judge_server.log`), waits up to 30 min for `/health`, asserts md5 coverage, scores every label/split with unmodified `run_eval.py` into `runs/kaggle/scored_local/<label>/<split>/`, and saves `runs/kaggle/official_scores_local.json`.
+### 2. Data
 
-## Caveats
+The final training set is included:
 
-- Local **Qwen3.5-35B-A3B** judge (same model family as the policy), greedy, 256 new tokens — internal scores, not leaderboard-comparable.
-- Training data is synthetic (author templates + Adaption Invent outputs), not native-speaker certified.
-- One V4/single item (of 4,506) was unscored; all other rows scored.
-- Earlier 84-pilot under a Qwen3.5-4B judge (V3.1 81.67% → V4 87.62%) is a different run/judge — kept separate in `submission/SUBMISSION.md` §7.5.
-- `LocaleZero-Kaggle.ipynb` in git still references the Adaption API judge in Part 3; the executed local-judge flow is the judge scripts above.
+- `data/LocaleZero-v5-ifmt.jsonl` (8,144 rows)
+- held-out: `data/test.jsonl`, `data/dev.jsonl`, `data/v3-holdout.jsonl`
+- lexicons: `data/lexicon.tsv`, `data/lexicon-v2.tsv`
+- manifests/provenance: `data/manifest*.json`, `data/v5-report.json`, `reports/`
 
-## Links
+Rebuild V5 from local inputs:
 
-[Adaptive Intelligence Challenge](https://hackculture.io/hackathons/adaptive-intelligence-challenge) · [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) · [IFMTBench](https://huggingface.co/datasets/tencent/IFMTBench) · [WMT 2026 hard-example study](https://aclanthology.org/2026.wmt-main.116/)
+```bash
+python scripts/build_v5.py
+```
+
+### 3. Generate benchmark outputs
+
+```bash
+python scripts/run_bench_gpu.py \
+  --base-model Qwen/Qwen3.5-2B \
+  --adapters V5=LocaleZero-V5.zip V4=LocaleZero-V4.zip V3.1=LocaleZero-V3.1.zip \
+  --out runs/kaggle/generation
+```
+
+### 4. Run local judge + official scoring
+
+```bash
+python scripts/judge_server.py --model /path/to/Qwen3.5-35B-A3B --port 8877 --batch-size 16 --max-new-tokens 256
+python scripts/judge_and_score.py
+```
+
+`judge_and_score.py` writes hashed inputs, validates response coverage, runs `run_eval.py`, and saves:
+- `runs/kaggle/scored_local/<label>/<split>/eval_summary.json`
+- `runs/kaggle/scored_local/<label>/<split>/eval_details.jsonl`
+- `runs/kaggle/official_scores_local.json`
+
+### 5. Regenerate charts
+
+```bash
+python scripts/make_benchmark_charts.py
+```
+
+## Repository layout
+
+```text
+.
+├── README.md
+├── LICENSE
+├── CITATION.cff
+├── requirements.txt
+├── data/                       # Training/held-out data, lexicons, manifests, V5 report
+├── docs/                       # Plans/audit/notes + generated benchmark charts
+│   └── assets/
+├── scripts/                    # Build, generation, judge, scoring, packaging, chart scripts
+├── reports/                    # Run summaries and evaluation records
+├── release/                    # HF/Kaggle-ready model + dataset staging
+├── submission/                 # Submission write-up, model/data cards, checklist, scores
+├── build.py ... build_v4.py    # V1-V4 dataset builders
+└── *.ipynb                     # Experiment/notebook records
+```
+
+## Evaluation notes
+
+- **Judge:** local Qwen3.5-35B-A3B, greedy, no thinking, 256 max new tokens.
+- **Metric:** official IFMTBench `run_eval.py` aggregate/constraint scores.
+- **Coverage:** 21,852 / 21,853 rows scored overall; one V4 single row unscored.
+- **Hardware:** 1x NVIDIA RTX PRO 6000 Blackwell GPU machine for generation and local-judge scoring.
+- **Caveat:** local-judge scores are for controlled comparison in this project and should not be compared to public leaderboard numbers.
+
+## Limitations
+
+- Training data is synthetic/adapted and may miss real-world localization edge cases.
+- The local judge shares model family with the evaluated base; use it as an internal consistency signal, not a final human evaluation.
+- Coverage is strongest for the included Hindi/Spanish UI terminology and V5 constraint patterns.
+- The model targets UI localization constraints, not general literary translation quality.
+
+## License
+
+- Code/data packaging in this repository: Apache-2.0 (`LICENSE`).
+- Base model: Qwen3.5-2B (upstream license applies).
+- Third-party benchmark/evaluator: IFMTBench / Tencent (upstream terms apply).
+
+## Citation
+
+```bibtex
+@misc{localezero2026,
+  title        = {LocaleZero: Glossary-Aware UI Localization LoRA for Qwen3.5-2B},
+  author       = {Fernandez, Dellano Samuel},
+  year         = {2026},
+  howpublished = {Hugging Face, Kaggle, and GitHub release},
+  url          = {https://github.com/dellano54/localezero}
+}
+```

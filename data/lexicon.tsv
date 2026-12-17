@@ -1,0 +1,56 @@
+train|port|shipping map|बंदरगाह|Puerto marítimo|network settings|पोर्ट|Puerto de red
+train|key|music theory|स्वर|Tonalidad|keyboard settings|कुंजी|Tecla
+train|tab|browser settings|टैब|Pestaña|café bills|बकाया बिल|Cuenta pendiente
+train|profile|social network|प्रोफ़ाइल|Perfil de usuario|terrain analysis|ऊँचाई का प्रोफ़ाइल|Perfil topográfico
+train|volume|sound mixer|आवाज़ का स्तर|Volumen de audio|solid geometry|आयतन|Volumen geométrico
+train|track|music player|ऑडियो ट्रैक|Pista de audio|railway planner|रेल पटरी|Vía férrea
+train|channel|TV guide|चैनल|Canal de televisión|waterway map|जलमार्ग|Canal navegable
+train|address|contact directory|पता|Dirección postal|conference program|संबोधन|Discurso
+train|file|document manager|फ़ाइल|Archivo|workshop inventory|रेती|Lima
+train|post|blog editor|पोस्ट|Publicación|vacancies board|पद|Puesto de trabajo
+train|cell|spreadsheet|सेल|Celda|battery monitor|बैटरी सेल|Pila
+train|note|music score editor|संगीत स्वर|Nota musical|cash register|बैंकनोट|Billete
+train|capital|investment tracker|पूँजी|Capital financiero|geography quiz|राजधानी|Capital del país
+train|table|restaurant bookings|मेज़|Mesa|data editor|तालिका|Tabla
+train|field|farm management|खेत|Parcela|form builder|फ़ील्ड|Campo del formulario
+train|screen|device repair|स्क्रीन|Pantalla|window fittings|जाली|Mosquitera
+train|pitch|cricket grounds|पिच|Terreno de juego|audio tuner|सुर की ऊँचाई|Altura del sonido
+train|ring|jewelry store|अंगूठी|Anillo|phone settings|घंटी|Tono de llamada
+train|board|circuit designer|सर्किट बोर्ड|Placa de circuito|corporate governance|निदेशक मंडल|Consejo de administración
+train|scale|map settings|पैमाना|Escala cartográfica|warehouse weighing|तराज़ू|Báscula
+train|frame|video timeline|फ़्रेम|Fotograma|art supplies|चौखटा|Marco
+train|bank|river survey|किनारा|Orilla|payments portal|बैंक|Banco
+train|root|math exercise|मूल|Raíz matemática|garden planner|जड़|Raíz vegetal
+train|filter|photo editor|फ़िल्टर|Filtro de imagen|water treatment|जल फ़िल्टर|Filtro de agua
+train|branch|store locator|शाखा|Sucursal|orchard map|डाली|Rama
+train|ticket|help desk|सहायता अनुरोध|Solicitud de soporte|concert booking|टिकट|Entrada
+train|mouse|device settings|माउस|Ratón de ordenador|wildlife guide|चूहा|Ratón de campo
+train|spring|season calendar|वसंत|Primavera|mountain map|झरना|Manantial
+train|court|tennis reservation|टेनिस कोर्ट|Pista de tenis|case directory|अदालत|Tribunal
+train|date|calendar|तारीख|Fecha|grocery inventory|खजूर|Dátil
+train|period|school timetable|कक्षा अवधि|Hora de clase|punctuation settings|पूर्ण विराम|Punto
+train|fan|appliance remote|पंखा|Ventilador|music community|प्रशंसक|Admirador
+train|clip|video library|वीडियो अंश|Fragmento de vídeo|office supplies|पेपर क्लिप|Sujetapapeles
+train|seal|wildlife catalog|सील|Foca|official documents|मुहर|Sello
+train|jam|traffic alerts|जाम|Atasco|breakfast menu|मुरब्बा|Mermelada
+train|coach|sports roster|प्रशिक्षक|Entrenador|train reservation|डिब्बा|Vagón
+train|bill|legislative tracker|विधेयक|Proyecto de ley|restaurant orders|बिल|Cuenta
+train|service|tennis statistics|सर्विस|Saque|maintenance log|रखरखाव|Mantenimiento
+train|line|call center|फ़ोन लाइन|Línea telefónica|poetry editor|पंक्ति|Verso
+train|space|astronomy guide|अंतरिक्ष|Espacio exterior|storage monitor|खाली जगह|Espacio libre
+dev|light|smart home|बत्ती|Lámpara|photo studio|प्रकाश|Iluminación
+dev|model|product comparison|मॉडल नंबर|Modelo de producto|fashion catalog|फ़ैशन मॉडल|Modelo de moda
+dev|plane|flight tracker|विमान|Avión|geometry lesson|समतल|Plano
+dev|case|customer support|मामला|Caso|phone accessories|कवर|Funda
+test|plant|botanical catalog|पौधा|Planta vegetal|manufacturing map|कारखाना|Fábrica
+test|pool|swim club|स्विमिंग पूल|Piscina|cloud computing|संसाधन समूह|Grupo de recursos
+test|card|greeting designer|शुभकामना कार्ड|Tarjeta de felicitación|payments app|भुगतान कार्ड|Tarjeta de pago
+test|margin|page layout|हाशिया|Margen de página|profit analytics|लाभ मार्जिन|Margen de beneficio
+test|bar|music notation|ताल खंड|Compás|chart designer|दंड|Barra del gráfico
+test|course|learning portal|पाठ्यक्रम|Curso|restaurant menu|व्यंजन|Plato
+test|plot|real estate|भूखंड|Parcela de terreno|novel outline|कथानक|Trama
+test|speaker|conference agenda|वक्ता|Ponente|audio output|स्पीकर|Altavoz
+test|route|navigation app|मार्ग|Ruta de viaje|web framework|रूट|Ruta web
+test|sheet|laundry inventory|चादर|Sábana|spreadsheet editor|कार्यपत्रक|Hoja de cálculo
+test|lead|sales pipeline|संभावित ग्राहक|Cliente potencial|chemistry glossary|सीसा|Plomo
+test|letter|alphabet game|अक्षर|Letra|postal archive|पत्र|Carta

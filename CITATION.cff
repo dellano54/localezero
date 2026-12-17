@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use LocaleZero, please cite this release."
+title: "LocaleZero: Glossary-Aware UI Localization LoRA for Qwen3.5-2B"
+type: software
+authors:
+  - family-names: Fernandez
+    given-names: Dellano Samuel
+date-released: 2026-12-17
+license: Apache-2.0
+repository-code: "https://github.com/dellano54/localezero"
+url: "https://huggingface.co/dme5245/localezero-2b"
