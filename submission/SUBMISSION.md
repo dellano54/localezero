@@ -13,6 +13,7 @@
 |---|---|---|
 | Model (HF, LoRA adapters V5 + V3.1 + V4) | [`dme5245/localezero-2b`](https://huggingface.co/dme5245/localezero-2b) | staged in `release/model/localezero-2b` |
 | Dataset (HF, training data + provenance) | [`dme5245/localezero-dataset`](https://huggingface.co/datasets/dme5245/localezero-dataset) | staged in `release/dataset/localezero` |
+| Kaggle model (V5 + V3.1 + V4 variations) | [`machinet5/localezero-2b`](https://www.kaggle.com/models/machinet5/localezero-2b) | public on Kaggle |
 | Kaggle notebook (reproducible input/notebook packaging) | `TBD` | benchmark generation/scoring ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine |
 | Kaggle dataset (input bundle) | [`machinet5/localezero-kaggle-input`](https://www.kaggle.com/datasets/machinet5/localezero-kaggle-input) | `LocaleZero-Kaggle-input.zip` built |
 | GitHub repo | [`dellano54/localezero`](https://github.com/dellano54/localezero) | public, commit `c844851` |

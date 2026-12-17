@@ -136,6 +136,7 @@ The adapters were trained with `enable_thinking=False`, greedy decoding and left
 ## Files, environment and citation
 
 - Framework versions: PEFT 0.15.1; PyTorch CUDA; Transformers 5.x; Adaption AutoScientist; IFMTBench evaluator (pinned commit `b3e25e3…`, Tencent).
+- Kaggle model release: [machinet5/localezero-2b](https://www.kaggle.com/models/machinet5/localezero-2b) (V5, V3.1, V4 variations).
 - Related artifacts: training dataset, build scripts, judge server, score file, and write-up linked from the repository/model card.
 - Base model: Qwen3.5-2B (Qwen Team, 2026) — cite `@misc{qwen3.5, ...}` per the Qwen model card. Benchmark: IFMTBench / WMT 2026 hard-example study (`https://aclanthology.org/2026.wmt-main.116/`).
 

@@ -12,7 +12,7 @@ UI localization fails for reasons fluency cannot fix: the same English term need
 
 **How I used Adaption.** Five datasets uploaded to Data (1,280 → 8,144 rows), six AutoScientist runs (including a diagnosed under-trained failure, V3, repaired by V3.1), four Invent generations (a Hindi pilot plus format, gloss/style and broad IFMT datasets), and a verified shared recipe (LoRA r=16, α=32, 3 epochs, lr 1e-4, 63 steps). Training recorded 0 credits on the voucher.
 
-**Open release.** All LoRA adapters (V5 recommended; V3.1/V4 ablations), training data with provenance and hashes, scripts, judge server, notebook, raw score file, and model/dataset cards.
+**Open release.** All LoRA adapters (V5 recommended; V3.1/V4 ablations), training data with provenance and hashes, scripts, judge server, notebook, raw score file, model/dataset cards, and public Kaggle model variations: https://www.kaggle.com/models/machinet5/localezero-2b
 
 **Hardware.** Policy generation and local-judge scoring were run on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine.
 

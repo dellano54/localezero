@@ -2,9 +2,11 @@
 
 **Dellano Samuel Fernandez** (solo) · Adaptive Intelligence Challenge, HackCulture · submitted **17 December 2026** (deadline 17 Dec 2026, 23:59 IST)
 
-> **Status:** training, generation, local-judge scoring and release staging are complete. Hosting links (Hugging Face, Kaggle, GitHub) are the remaining step — see [submission/RELEASE_CHECKLIST.md](submission/RELEASE_CHECKLIST.md).
+> **Status:** released on Hugging Face and Kaggle, with source and documentation on GitHub. Kaggle notebook publication and the HackCulture form remain.
 
 **LocaleZero-2B** is a set of LoRA adapters for [`Qwen/Qwen3.5-2B`](https://huggingface.co/Qwen/Qwen3.5-2B) (Apache-2.0) that teach a 2B model to localize UI strings against an unfamiliar company glossary — picking the right sense of an ambiguous term from product context while preserving HTML tags, inline code, placeholders, variables, ICU syntax, JSON/XML keys and style instructions. Hindi and Spanish are the primary targets.
+
+**Public releases:** [Hugging Face model](https://huggingface.co/dme5245/localezero-2b) · [Hugging Face dataset](https://huggingface.co/datasets/dme5245/localezero-dataset) · [Kaggle model](https://www.kaggle.com/models/machinet5/localezero-2b) · [GitHub repository](https://github.com/dellano54/localezero)
 
 ## Official IFMTBench results (local Qwen3.5-35B-A3B judge)
 

@@ -15,6 +15,7 @@ hosting services (I cannot log in for you) and pasting the public links.
 - `release/model/localezero-2b/` — staged model repo: V5 adapter at root, `v3.1/`, `v4/`, model card, score file
 - `release/dataset/localezero/` — staged dataset repo: training sets V1–V5, held-out suites, lexicons, manifests, dataset card, provenance JSONs
 - `LocaleZero-Kaggle-input.zip` — Kaggle input bundle (datasets + adapters + scripts)
+- Kaggle model page — public V5/V3.1/V4 PyTorch variations at `https://www.kaggle.com/models/machinet5/localezero-2b`
 - `LocaleZero-Kaggle.ipynb` (packaged for Kaggle; benchmark generation/scoring actually ran on a 1× NVIDIA RTX PRO 6000 Blackwell GPU machine)
 - `reports/`, `docs/` — run records, judge/output files, design and audit notes
 
