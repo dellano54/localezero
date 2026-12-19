@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage upload-ready Hugging Face model + dataset folders under release/ (17 Dec 2026)."""
+"""Stage upload-ready Hugging Face model + dataset folders under runs/release/."""
 from __future__ import annotations
 
 import hashlib
@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REL = ROOT / "release"
+REL = ROOT / "runs" / "release" / "huggingface"
 SUB = ROOT / "submission"
 DATA = ROOT / "data"
 
@@ -57,10 +57,11 @@ def count_rows(path: Path) -> int:
 def main() -> None:
     model_dir = REL / "model" / "localezero-2b"
     dataset_dir = REL / "dataset" / "localezero"
-    if REL.exists():
-        shutil.rmtree(REL)
-    model_dir.mkdir(parents=True)
-    dataset_dir.mkdir(parents=True)
+    for name, expected in MODEL_EXPECTED.items():
+        if sha256(ROOT / name) != expected:
+            raise ValueError(f"{name} does not match the released archive checksum")
+    model_dir.mkdir(parents=True, exist_ok=True)
+    dataset_dir.mkdir(parents=True, exist_ok=True)
 
     # --- model repo: V5 at root, V3.1 and V4 in subfolders ---
     for zname, target in [
@@ -69,15 +70,18 @@ def main() -> None:
         ("LocaleZero-V4.zip", model_dir / "v4"),
     ]:
         zpath = ROOT / zname
-        got = sha256(zpath)
-        assert got == MODEL_EXPECTED[zname], f"{zname} sha256 drifted: {got}"
         target.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(zpath) as z:
             z.extractall(target)
         for need in ("adapter_config.json", "adapter_model.safetensors"):
             assert (target / need).exists(), f"missing {need} in {zname}"
-    shutil.copy2(SUB / "MODEL_CARD.md", model_dir / "README.md")
-    shutil.copy2(SUB / "official_scores_local.json", model_dir / "official_scores_local.json")
+    model_card = (SUB / "MODEL_CARD.md").read_text(encoding="utf-8")
+    (model_dir / "README.md").write_text(model_card.replace("../docs/assets/", "assets/"), encoding="utf-8")
+    shutil.copy2(ROOT / "reports" / "ifmtbench" / "overall.json", model_dir / "official_scores_local.json")
+    assets = model_dir / "assets"
+    assets.mkdir(exist_ok=True)
+    for chart in (ROOT / "docs" / "assets").glob("benchmark-*.png"):
+        shutil.copy2(chart, assets / chart.name)
 
     # --- dataset repo ---
     rows_report = {}
@@ -98,7 +102,7 @@ def main() -> None:
 
     # --- provenance (run records) ---
     prov = dataset_dir / "provenance"
-    prov.mkdir()
+    prov.mkdir(exist_ok=True)
     for src in [
         ROOT / "reports" / "v31" / "autoscientist.json",
         ROOT / "reports" / "v4" / "autoscientist.json",

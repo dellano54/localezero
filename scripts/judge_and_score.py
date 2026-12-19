@@ -13,9 +13,10 @@ from pathlib import Path
 import requests
 
 
-BASE = Path("/kaggle/working/localezero")
-OFFICIAL = BASE / "IFMTBench"
-RUN_OUT = BASE / "runs" / "kaggle"
+KAGGLE_ROOT = Path("/kaggle/working/localezero")
+BASE = KAGGLE_ROOT if KAGGLE_ROOT.is_dir() else Path(__file__).resolve().parents[1]
+OFFICIAL = Path(os.environ.get("IFMTBENCH_DIR", BASE / "IFMTBench")).resolve()
+RUN_OUT = Path(os.environ.get("LOCALEZERO_RUN_DIR", BASE / "runs" / "kaggle")).resolve()
 JUDGE_MODEL = "/kaggle/input/models/qwen-lm/qwen-3-5/transformers/qwen3.5-35b-a3b/1"
 JUDGE_PORT = 8877
 JUDGE_LOG = RUN_OUT / "judge_server.log"
@@ -199,7 +200,7 @@ def run_scoring() -> list[dict]:
 def main() -> None:
     if not (BASE / "scripts" / "judge_server.py").exists():
         raise SystemExit(
-            "Missing /kaggle/working/localezero/scripts/judge_server.py\n"
+            "Missing scripts/judge_server.py\n"
             "Run the Part 3 Cell 1a (write judge_server.py) first, then re-run this script."
         )
     ensure_hashed_inputs()

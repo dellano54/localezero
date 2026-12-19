@@ -277,7 +277,7 @@ def main() -> None:
     report["total"] = len(accepted)
     report["sha256"] = hashlib.sha256(out.read_bytes()).hexdigest()
     report["language_targets"] = dict(collections.Counter(target_language(r["prompt"]) or "other" for r in accepted))
-    (DATA / "v5-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    out.with_name("v5-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({k: report[k] for k in ("sources", "per_source_rows", "total", "language_targets", "rejected_reasons", "sha256")}, ensure_ascii=False, indent=2))
     print(f"wrote {out}")
 

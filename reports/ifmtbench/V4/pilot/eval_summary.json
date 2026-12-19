@@ -1,0 +1,36 @@
+{
+  "total_items": 84,
+  "scored_items": 84,
+  "overall_avg": 0.8262,
+  "single_constraint": {
+    "['机器翻译-代码标签保留翻译']": {
+      "count": 12,
+      "avg_score": 0.9167
+    },
+    "['机器翻译-术语表约束翻译']": {
+      "count": 12,
+      "avg_score": 0.6667
+    },
+    "['机器翻译-带上下文背景翻译']": {
+      "count": 12,
+      "avg_score": 0.55
+    },
+    "['机器翻译-结构化数据翻译']": {
+      "count": 12,
+      "avg_score": 0.9167
+    },
+    "['机器翻译-风格指令遵循']": {
+      "count": 12,
+      "avg_score": 0.7333
+    },
+    "['机器翻译-内联代码保留翻译']": {
+      "count": 12,
+      "avg_score": 1.0
+    },
+    "['机器翻译-布局保留翻译']": {
+      "count": 12,
+      "avg_score": 1.0
+    }
+  },
+  "multi_constraint": {}
+}

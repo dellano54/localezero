@@ -69,21 +69,21 @@ Supporting files: `lexicon.tsv`, `lexicon-v2.tsv`, `manifest*.json`, `v5-report.
 
 ## Schema
 
-Each row is instruction-tuning JSONL:
+The training files contain one JSON object per line.
 
 ```json
 {
-  "instruction": "Translate the following UI string from English to Hindi...",
-  "input": "",
-  "output": "..."
+  "prompt": "Translate from English to Spanish. Use «Guardar» for «Save». Source: Save",
+  "completion": "Guardar",
+  "source": "v4"
 }
 ```
 
-- `instruction`: task + source string + context/glossary/format constraints
-- `input`: empty (instruction contains full prompt)
-- `output`: localized target string
+Earlier training splits contain `prompt` and `completion`. V5 also includes a `source` label. Held-out suites include additional regression-test metadata alongside the prompt and completion.
 
 ## Data lineage
+
+[Training recipe and Adaption Labs runs](https://github.com/dellano54/localezero/blob/main/docs/training.md)
 
 | Version | Rows | Built from | Notes |
 |---|---:|---|---|
@@ -91,7 +91,7 @@ Each row is instruction-tuning JSONL:
 | V2 | 4,736 | `build_v2.py` | Expanded coverage and harder constraints. |
 | V3 candidate | 4,736 | `build_v3.py` | Prompt repair + rebalance (used by V3.1). |
 | V4 | 5,888 | `build_v4.py` | Added 1,152 format/contrast examples. |
-| V5 | 8,144 | `scripts/build_v5.py` | Added 2,256 accepted Adaption Invent rows (from 2,300 requested; 49 rejected by local validation). |
+| V5 | 8,144 | `scripts/build_v5.py` | Added 2,256 accepted Adaption Invent rows (from 2,300 requested; 44 rejected by local validation). |
 
 ## V5 generation (Adaption Labs Invent)
 
@@ -99,18 +99,18 @@ V5 combines V4 with Invent-generated rows that were filtered locally.
 
 | Invent job | Purpose | Rows used |
 |---|---|---:|
-| `64193034-90a7-4eca-a3c4-cb40d0a7d5fb` | Format-preserving localization | 800 |
-| `b4e3dfa5-856c-485b-965a-9e484fc75bbf` | Glossary/style constraints | 800 |
-| `8dee31da-0f0c-4387-8ec6-2c031373059d` | Broader IFMT-style coverage | 656 |
+| `64193034-90a7-4eca-a3c4-cb40d0a7d5fb` | Format-preserving localization | 394 |
+| `b4e3dfa5-856c-485b-965a-9e484fc75bbf` | Glossary/style constraints | 399 |
+| `8dee31da-0f0c-4387-8ec6-2c031373059d` | Broader IFMT-style coverage | 1,463 |
 
 Processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
 
 ## Validation / quality controls
 
-- JSONL parse + required fields (`instruction`, `output`)
+- JSONL parse + required fields (`prompt`, `completion`)
 - Duplicate filtering
 - Control/placeholder preservation checks in build pipeline
-- Local acceptance filter for Invent rows (49 rejected from 2,300)
+- Local acceptance filter for Invent rows (44 rejected from 2,300)
 - Held-out evaluation suites kept separate (`test.jsonl`, `dev.jsonl`, `v3-holdout.jsonl`)
 
 See `v5-report.json` and `provenance/` for build metadata.

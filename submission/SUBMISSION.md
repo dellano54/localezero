@@ -21,7 +21,7 @@ LocaleZero-2B is a small LoRA adaptation of `Qwen/Qwen3.5-2B` for glossary-aware
 ## Benchmark results (local judge, disclosed)
 
 Official evaluator: Tencent `run_eval.py` (unmodified).  
-Generation + local-judge scoring hardware: **1x NVIDIA RTX PRO 6000 Blackwell GPU machine**.  
+Generation + local-judge scoring hardware: **1× NVIDIA RTX PRO 6000 Blackwell GPU machine**.
 Judge: local `Qwen3.5-35B-A3B` (OpenAI-compatible endpoint), greedy, `enable_thinking=False`, 256 max new tokens.
 
 | Model | Pilot (84) | Single (4,506) | Multi (2,838) |
@@ -34,7 +34,7 @@ Judge: local `Qwen3.5-35B-A3B` (OpenAI-compatible endpoint), greedy, `enable_thi
 \*V4 single scored 4,505/4,506 rows. V5 scored every evaluated row.
 
 **V5 gain over base:** +5.48 / +10.05 / +16.62 points.  
-Raw scores: `submission/official_scores_local.json`.
+Raw scores: `reports/ifmtbench/overall.json`.
 
 > Internal comparison only. Not directly comparable to published IFMTBench leaderboard numbers.
 
@@ -52,16 +52,16 @@ Common recipe (all runs): Qwen/Qwen3.5-2B + LoRA (r=16, alpha=32, dropout=0.05),
 | V5 attempt 1 | 8,144 | `3bb33086-a637-4962-a20f-7625830879b4` | failed | Pre-start failure. |
 | V5 final | 8,144 | `9167e8d0-a5e6-4ab5-8c2f-4d1f9df7040b` | succeeded | Final model (eval loss 0.1763, win rate 0.8333). |
 
-V5 data generation (Adaption Invent): `64193034...` (800), `b4e3dfa5...` (800), `8dee31da...` (656) = 2,256 accepted rows (2,300 requested, 49 rejected). V5 processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
+V5 data generation (Adaption Invent): `64193034...` (800), `b4e3dfa5...` (800), `8dee31da...` (656) = 2,256 accepted rows (2,300 requested, 44 rejected). V5 processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
 
 ## Reproducibility
 
-- Data/build: `build.py`-`build_v4.py`, `scripts/build_v5.py`, `data/`, `reports/`
+- Data/build: `experiments/legacy/`, `scripts/build_v5.py`, `data/`, `reports/`
 - Generation: `scripts/run_bench_gpu.py`
 - Judge: `scripts/judge_server.py`
 - Official scoring: `scripts/judge_and_score.py` (uses Tencent `run_eval.py`)
 - Charts: `scripts/make_benchmark_charts.py`
-- Release staging: `scripts/stage_release.py`, `release/`
+- Release staging: `scripts/stage_release.py`, `runs/release/`
 
 ## Known limitations
 

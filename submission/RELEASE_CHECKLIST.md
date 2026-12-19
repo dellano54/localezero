@@ -6,9 +6,9 @@
 - GitHub: `dellano54/localezero`
 
 ## Artifacts
-- [x] Model adapters staged: `release/model/localezero-2b/` (V5 root, `v3.1/`, `v4/`)
-- [x] Dataset staged: `release/dataset/localezero/`
-- [x] Raw scores: `submission/official_scores_local.json`
+- [x] Model adapters staged: `runs/release/huggingface/model/localezero-2b/` (V5 root, `v3.1/`, `v4/`)
+- [x] Dataset staged: `runs/release/huggingface/dataset/localezero/`
+- [x] Raw scores: `reports/ifmtbench/overall.json`
 - [x] Model card: `submission/MODEL_CARD.md` / HF README
 - [x] Dataset card: `submission/DATASET_CARD.md` / HF README
 - [x] Benchmark charts: `docs/assets/*.png`
@@ -29,7 +29,7 @@
 
 ## Quality gates
 - [ ] No `TBD`/placeholder links in submission/model/dataset cards
-- [ ] Benchmark numbers match `submission/official_scores_local.json`
-- [ ] Hardware wording states: 1x NVIDIA RTX PRO 6000 Blackwell GPU machine
+- [ ] Benchmark numbers match `reports/ifmtbench/overall.json`
+- [ ] Hardware wording states: 1× NVIDIA RTX PRO 6000 Blackwell GPU machine
 - [ ] Judge caveat included (local judge, not leaderboard-comparable)
 - [ ] License visible on HF/Kaggle/GitHub

@@ -21,3 +21,11 @@ vendor/
 # local social/media drafts
 LocaleZero-LinkedIn.png
 _tmp_*.py
+
+# Generated release packages and local experiments
+/release/
+/.venv/
+/bench_cpu.py
+/lexicon.tsv
+/lexicon-v2.tsv
+/scripts/create_linkedin_post.py

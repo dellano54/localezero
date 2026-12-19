@@ -40,7 +40,7 @@ def main() -> None:
     v5 = ROOT / "LocaleZero-V5.zip"
     if v5.exists():
         entries["adapters/LocaleZero-V5.zip"] = v5
-    nb = ROOT / "LocaleZero-Kaggle.ipynb"
+    nb = ROOT / "notebooks" / "LocaleZero-Kaggle.ipynb"
     if nb.exists():
         entries["LocaleZero-Kaggle.ipynb"] = nb
 

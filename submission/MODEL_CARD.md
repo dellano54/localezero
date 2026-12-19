@@ -20,26 +20,6 @@ language:
   - es
 datasets:
   - dme5245/localezero-dataset
-model-index:
-  - name: LocaleZero-2B V5
-    results:
-      - task:
-          type: text-generation
-          name: IFMTBench (local judge)
-        dataset:
-          name: IFMTBench
-          type: tencent/IFMTBench
-          split: test
-        metrics:
-          - name: Pilot overall (84)
-            type: accuracy
-            value: 84.05
-          - name: Single-constraint overall (4506)
-            type: accuracy
-            value: 67.08
-          - name: Multi-constraint overall (2838)
-            type: accuracy
-            value: 44.42
 ---
 
 # LocaleZero-2B
@@ -60,11 +40,11 @@ LocaleZero-2B is a **LoRA adapter** for [Qwen/Qwen3.5-2B](https://huggingface.co
 | Kaggle model | [machinet5/localezero-2b](https://www.kaggle.com/models/machinet5/localezero-2b) |
 | Kaggle dataset | [machinet5/localezero-kaggle-input](https://www.kaggle.com/datasets/machinet5/localezero-kaggle-input) |
 | GitHub | [dellano54/localezero](https://github.com/dellano54/localezero) |
-| Raw scores | [`official_scores_local.json`](./official_scores_local.json) |
+| Raw scores | [Source summaries](https://github.com/dellano54/localezero/blob/main/reports/ifmtbench/) |
 
 ## Benchmark results
 
-Official IFMTBench evaluation used Tencent's unmodified `run_eval.py`. Generation and local-judge scoring ran on a **1x NVIDIA RTX PRO 6000 Blackwell GPU machine**. The judge was a local **Qwen3.5-35B-A3B** OpenAI-compatible endpoint (greedy, `enable_thinking=False`, 256 max new tokens).
+Official IFMTBench evaluation used Tencent's unmodified `run_eval.py`. Generation and local-judge scoring ran on a **1× NVIDIA RTX PRO 6000 Blackwell GPU machine**. The judge was a local **Qwen3.5-35B-A3B** OpenAI-compatible endpoint (greedy, `enable_thinking=False`, 256 max new tokens).
 
 > Scores are from a disclosed local judge for internal comparison. They are **not** directly comparable to published IFMTBench leaderboard numbers.
 
@@ -77,21 +57,15 @@ Official IFMTBench evaluation used Tencent's unmodified `run_eval.py`. Generatio
 
 \*V4 single scored 4,505/4,506 rows (one unscored). V5 scored every evaluated row.
 
-<p align="center">
-  <img src="assets/benchmark-overall.png" alt="Overall IFMTBench scores" width="900" />
-</p>
+![Overall IFMTBench scores](../docs/assets/benchmark-overall.png)
 
-<p align="center">
-  <img src="assets/benchmark-single-breakdown.png" alt="Single-constraint breakdown" width="960" />
-</p>
+![Single-constraint breakdown](../docs/assets/benchmark-single-breakdown.png)
 
-<p align="center">
-  <img src="assets/benchmark-multi-breakdown.png" alt="Multi-constraint breakdown" width="940" />
-</p>
+![Multi-constraint breakdown](../docs/assets/benchmark-multi-breakdown.png)
 
-<p align="center">
-  <img src="assets/benchmark-delta.png" alt="V5 improvement over base" width="740" />
-</p>
+![V5 improvement over base](../docs/assets/benchmark-delta.png)
+
+**V5 gain over base** · +5.48 pilot · +10.05 single · +16.62 multi points.
 
 ## Intended use
 
@@ -140,9 +114,9 @@ All training runs were executed on **Adaption Labs AutoScientist** using the sam
 
 | Invent job | Purpose | Rows used |
 |---|---|---:|
-| `64193034-90a7-4eca-a3c4-cb40d0a7d5fb` | Format-preserving localization | 800 |
-| `b4e3dfa5-856c-485b-965a-9e484fc75bbf` | Glossary/style constraints | 800 |
-| `8dee31da-0f0c-4387-8ec6-2c031373059d` | Broader IFMT-style coverage | 656 |
+| `64193034-90a7-4eca-a3c4-cb40d0a7d5fb` | Format-preserving localization | 394 |
+| `b4e3dfa5-856c-485b-965a-9e484fc75bbf` | Glossary/style constraints | 399 |
+| `8dee31da-0f0c-4387-8ec6-2c031373059d` | Broader IFMT-style coverage | 1,463 |
 
 V5 processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
 
@@ -151,9 +125,11 @@ V5 processed dataset: `e9a5d249-922e-4097-8cea-4a9241328de6`.
 - **Generation:** `scripts/run_bench_gpu.py` (deterministic, `do_sample=False`, `enable_thinking=False`).
 - **Judge:** `scripts/judge_server.py` (local Qwen3.5-35B-A3B, OpenAI-compatible endpoint).
 - **Scoring:** `scripts/judge_and_score.py` + Tencent's unmodified `run_eval.py`.
-- **Hardware:** 1x NVIDIA RTX PRO 6000 Blackwell GPU machine.
+- **Hardware:** 1× NVIDIA RTX PRO 6000 Blackwell GPU machine.
 
 ## How to use
+
+[Installation and inference](https://github.com/dellano54/localezero/blob/main/docs/inference.md) · [Reproduce the benchmark](https://github.com/dellano54/localezero/blob/main/docs/evaluation.md)
 
 ```python
 from peft import PeftModel
